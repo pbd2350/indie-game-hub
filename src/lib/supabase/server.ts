@@ -38,6 +38,16 @@ export function createBuildClient() {
     return null as any;
   }
 
+  // プレースホルダーや無効なURLの場合は null を返す（ビルドエラー回避）
+  try {
+    const parsed = new URL(url);
+    if (parsed.protocol !== 'http:' && parsed.protocol !== 'https:') {
+      return null as any;
+    }
+  } catch {
+    return null as any;
+  }
+
   return createSupabaseClient(url, key);
 }
 

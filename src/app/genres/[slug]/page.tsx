@@ -4,22 +4,30 @@ import { notFound } from 'next/navigation';
 import { ArrowLeft, Gamepad2 } from 'lucide-react';
 import { createClient, createBuildClient } from '@/lib/supabase/server';
 
+export const instant = false;
+
 export const generateStaticParams = async () => {
   const supabase = createBuildClient();
+  const fallback = [
+    { slug: 'action' },
+    { slug: 'rpg' },
+    { slug: 'shooting' },
+    { slug: 'puzzle' },
+    { slug: 'mystery' },
+    { slug: 'horror' },
+  ];
   if (!supabase) {
-    // 環境変数未設定時のフォールバック（ビルド時）
-    return [
-      { slug: 'action' },
-      { slug: 'rpg' },
-      { slug: 'shooting' },
-      { slug: 'puzzle' },
-      { slug: 'mystery' },
-      { slug: 'horror' },
-    ];
+    return fallback;
   }
-  const { data: genres } = await supabase.from('genres').select('slug');
-
-  return (genres || []).map((g: { slug: string }) => ({ slug: g.slug }));
+  try {
+    const { data: genres } = await supabase.from('genres').select('slug');
+    if (genres && genres.length > 0) {
+      return (genres as { slug: string }[]).map((g) => ({ slug: g.slug }));
+    }
+  } catch {
+    // DB未接続時はフォールバック
+  }
+  return fallback;
 };
 
 export default async function GenreDetailPage({

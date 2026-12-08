@@ -4,6 +4,8 @@ import { Search, Filter, SortAsc } from 'lucide-react';
 import { createClient, createBuildClient } from '@/lib/supabase/server';
 import { Game } from '@/types/database.types';
 
+export const instant = false;
+
 export default async function GamesPage() {
   const supabase = createBuildClient();
 
@@ -26,19 +28,38 @@ export default async function GamesPage() {
     );
   }
 
-  // 公開済みゲームを取得
-  const { data: games, error } = await supabase
+  let games: any[] = [];
+  let genres: any[] = [];
+
+  try {
+    // 公開済みゲームを取得
+    const { data: fetchedGames, error } = await supabase
     .from('games')
     .select('*, game_genres(genre_id), developers(name)')
     .eq('status', 'published')
     .order('created_at', { ascending: false });
 
-  if (error) {
-    console.error(error);
-  }
+    if (error) {
+      console.error(error);
+    }
+    games = fetchedGames || [];
 
-  // ジャンル一覧を取得
-  const { data: genres } = await supabase.from('genres').select('*').order('name');
+    // ジャンル一覧を取得
+    const { data: fetchedGenres } = await supabase.from('genres').select('*').order('name');
+    genres = fetchedGenres || [];
+  } catch {
+    // DB未接続時は空データでレンダリング
+    return (
+      <div className="space-y-8 px-4 py-8">
+        <header>
+          <h1 className="text-3xl font-bold text-gray-900">ゲーム一覧</h1>
+          <p className="text-gray-600">
+            データベースに接続できません。Supabaseの設定を確認してください。
+          </p>
+        </header>
+      </div>
+    );
+  }
 
   // プラットフォームの抽出（重複除去）
   const platforms = Array.from(

@@ -5,26 +5,34 @@ import { Gamepad2, Monitor, Smartphone, X, Link as LinkIcon, User, Clock, Tag } 
 import { cn } from '@/lib/utils';
 import { createClient, createBuildClient } from '@/lib/supabase/server';
 
+export const instant = false;
+
 export const generateStaticParams = async () => {
   const supabase = createBuildClient();
+  const fallback = [
+    { slug: 'neon-night-runner' },
+    { slug: 'puzzle-block-blast' },
+    { slug: 'mystery-room-escape' },
+    { slug: 'space-shooter' },
+    { slug: 'farm-story' },
+    { slug: 'horror-maze' },
+    { slug: 'incremental-click' },
+  ];
   if (!supabase) {
-    // 環境変数未設定時のフォールバック（ビルド時）
-    return [
-      { slug: 'neon-night-runner' },
-      { slug: 'puzzle-block-blast' },
-      { slug: 'mystery-room-escape' },
-      { slug: 'space-shooter' },
-      { slug: 'farm-story' },
-      { slug: 'horror-maze' },
-      { slug: 'incremental-click' },
-    ];
+    return fallback;
   }
-  const { data: games } = await supabase
-    .from('games')
-    .select('slug')
-    .eq('status', 'published');
-
-  return (games || []).map((game: { slug: string }) => ({ slug: game.slug }));
+  try {
+    const { data: games } = await supabase
+      .from('games')
+      .select('slug')
+      .eq('status', 'published');
+    if (games && games.length > 0) {
+      return (games as { slug: string }[]).map((game) => ({ slug: game.slug }));
+    }
+  } catch {
+    // DB未接続時はフォールバック
+  }
+  return fallback;
 };
 
 export default async function GameDetailPage({
