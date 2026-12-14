@@ -1,82 +1,28 @@
 import Link from 'next/link';
 import Image from 'next/image';
 import { notFound } from 'next/navigation';
-import { Gamepad2, Monitor, Smartphone, X, Link as LinkIcon, User, Clock, Tag } from 'lucide-react';
+import { Gamepad2, Monitor, Smartphone, X, Link as LinkIcon, User } from 'lucide-react';
 import { cn } from '@/lib/utils';
-import { createClient, createBuildClient } from '@/lib/supabase/server';
-
-export const instant = false;
+import { games, getGameBySlug, getRelatedGames } from '@/data/games';
 
 export const generateStaticParams = async () => {
-  const supabase = createBuildClient();
-  const fallback = [
-    { slug: 'neon-night-runner' },
-    { slug: 'puzzle-block-blast' },
-    { slug: 'mystery-room-escape' },
-    { slug: 'space-shooter' },
-    { slug: 'farm-story' },
-    { slug: 'horror-maze' },
-    { slug: 'incremental-click' },
-  ];
-  if (!supabase) {
-    return fallback;
-  }
-  try {
-    const { data: games } = await supabase
-      .from('games')
-      .select('slug')
-      .eq('status', 'published');
-    if (games && games.length > 0) {
-      return (games as { slug: string }[]).map((game) => ({ slug: game.slug }));
-    }
-  } catch {
-    // DB未接続時はフォールバック
-  }
-  return fallback;
+  return games.map((game) => ({ slug: game.slug }));
 };
 
 export default async function GameDetailPage({
   params,
 }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params;
-  const supabase = createBuildClient();
+  const game = getGameBySlug(slug);
 
-  if (!supabase) {
+  if (!game) {
     notFound();
   }
 
-  const { data: game, error } = await supabase
-    .from('games')
-    .select(`
-      *,
-      developers(*),
-      game_genres(genre_id, genres(*))
-    `)
-    .eq('slug', slug)
-    .eq('status', 'published')
-    .single();
+  const relatedGames = getRelatedGames(game.id);
 
-  if (error || !game) {
-    notFound();
-  }
-
-  // 関連ゲームを取得（同じジャンル、同じ制作者）
-  const genreIds = (game.game_genres || []).map((g: any) => g.genre_id);
-  const { data: relatedGames } = await supabase
-    .from('games')
-    .select('*, game_genres(genre_id)')
-    .eq('status', 'published')
-    .neq('id', game.id)
-    .limit(4);
-
-  const handleOutboundClick = () => {
-    // 統計記録はサーバーアクションやAPI経由で行う（MVPでは簡易的に実装）
-    console.log('Outbound click recorded:', game.id, game.official_url);
-    window.open(game.official_url, '_blank', 'noopener,noreferrer');
-  };
-
-  const platformList = (game.platform || []).filter(Boolean);
-  const languageList = (game.language || []).filter(Boolean);
+  const platformList = game.platform.filter(Boolean);
+  const languageList = game.language.filter(Boolean);
 
   return (
     <div className="space-y-8">
@@ -136,19 +82,19 @@ export default async function GameDetailPage({
 
               <div className="flex items-center gap-3 mb-6">
                 <span className="text-sm text-gray-500">制作者：</span>
-                <span className="text-sm font-medium text-gray-900">
-                  {game.developers?.name || '不明'}
-                </span>
+                <span className="text-sm font-medium text-gray-900">{game.developer}</span>
               </div>
 
               {/* 公式サイトで遊ぶボタン */}
-              <button
-                onClick={handleOutboundClick}
-                className="w-full lg:w-auto px-8 py-4 bg-indigo-600 text-white text-lg font-bold rounded-xl shadow-lg hover:bg-indigo-700 hover:shadow-xl transition-all flex items-center justify-center gap-2"
+              <a
+                href={game.official_url}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="block w-full lg:w-auto px-8 py-4 bg-indigo-600 text-white text-lg font-bold rounded-xl shadow-lg hover:bg-indigo-700 hover:shadow-xl transition-all flex items-center justify-center gap-2"
               >
                 <LinkIcon className="w-5 h-5" />
                 公式サイトで遊ぶ
-              </button>
+              </a>
 
               <p className="mt-4 text-sm text-gray-500">
                 クリック後、制作者の公式サイトへ移動します
@@ -174,26 +120,24 @@ export default async function GameDetailPage({
               </div>
               <div className="flex flex-col">
                 <dt className="text-gray-500 text-xs uppercase tracking-wider">プレイ人数</dt>
-                <dd className="text-gray-900">{game.player_count || '未設定'}</dd>
+                <dd className="text-gray-900">{game.player_count}</dd>
               </div>
               <div className="flex flex-col">
                 <dt className="text-gray-500 text-xs uppercase tracking-wider">料金区分</dt>
-                <dd className="text-gray-900">{game.price_type || '未設定'}</dd>
+                <dd className="text-gray-900">{game.price_type}</dd>
               </div>
             </dl>
           </div>
 
           {/* 詳細紹介 */}
-          {game.detail_description && (
-            <div className="prose prose-lg max-w-none text-gray-700">
-              <h2 className="text-lg font-bold text-gray-900 mb-3">詳細紹介</h2>
-              <div className="space-y-4">
-                {game.detail_description.split('\n\n').map((block: string, i: number) => (
-                  <p key={i} className="leading-relaxed">{block}</p>
-                ))}
-              </div>
+          <div className="prose prose-lg max-w-none text-gray-700">
+            <h2 className="text-lg font-bold text-gray-900 mb-3">詳細紹介</h2>
+            <div className="space-y-4">
+              {game.detail_description.split('\n\n').map((block: string, i: number) => (
+                <p key={i} className="leading-relaxed">{block}</p>
+              ))}
             </div>
-          )}
+          </div>
         </div>
 
         {/* 右：サイドバー */}
@@ -205,15 +149,13 @@ export default async function GameDetailPage({
               <div className="flex items-center gap-3">
                 <User className="w-4 h-4 text-gray-400" />
                 <div>
-                  <div className="font-medium text-gray-900">
-                    {game.developers?.name || '不明'}
-                  </div>
+                  <div className="font-medium text-gray-900">{game.developer}</div>
                   <div className="text-xs text-gray-500">制作者</div>
                 </div>
               </div>
-              {game.developers?.x_url && (
+              {game.developer_x && (
                 <a
-                  href={game.developers.x_url}
+                  href={game.developer_x}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="flex items-center gap-2 text-sm text-indigo-600 hover:underline"
@@ -221,9 +163,9 @@ export default async function GameDetailPage({
                   <X className="w-4 h-4" /> Xでフォロー
                 </a>
               )}
-              {game.developers?.website_url && (
+              {game.developer_website && (
                 <a
-                  href={game.developers.website_url}
+                  href={game.developer_website}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="flex items-center gap-2 text-sm text-indigo-600 hover:underline"
@@ -235,11 +177,11 @@ export default async function GameDetailPage({
           </div>
 
           {/* 関連ゲーム */}
-          {relatedGames && relatedGames.length > 0 && (
+          {relatedGames.length > 0 && (
             <div className="bg-white border border-gray-200 rounded-xl p-6">
               <h2 className="text-lg font-bold text-gray-900 mb-4">関連ゲーム</h2>
               <div className="space-y-3">
-                {relatedGames.map((related: any) => (
+                {relatedGames.map((related) => (
                   <Link
                     key={related.id}
                     href={`/games/${related.slug}`}
@@ -247,10 +189,8 @@ export default async function GameDetailPage({
                   >
                     <div className="w-12 h-8 bg-gray-100 rounded flex-shrink-0" />
                     <div>
-                      <div className="text-sm font-medium text-gray-900">
-                        {related.title}
-                      </div>
-                      <div className="text-xs text-gray-500">{related.genre || ''}</div>
+                      <div className="text-sm font-medium text-gray-900">{related.title}</div>
+                      <div className="text-xs text-gray-500">{related.genre}</div>
                     </div>
                   </Link>
                 ))}

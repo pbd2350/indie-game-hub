@@ -322,9 +322,41 @@ export type Json =
   | { [key: string]: Json }
   | Json[];
 
-export type Game = Database['public']['Tables']['games']['Row'];
+export type Game = Database['public']['Tables']['games']['Row'] & {
+  genre?: string;
+};
 export type Genre = Database['public']['Tables']['genres']['Row'];
 export type Developer = Database['public']['Tables']['developers']['Row'];
 export type Submission = Database['public']['Tables']['submissions']['Row'];
 export type FeaturedCollection = Database['public']['Tables']['featured_collections']['Row'];
 export type GameStatistic = Database['public']['Tables']['game_statistics']['Row'];
+
+// ゲームデータ用の拡張型（src/data/games.ts 用）
+export interface GameCardData {
+  id: string;
+  title: string;
+  slug: string;
+  description: string;
+  detail_description: string;
+  developer: string;
+  developer_x: string;
+  developer_website: string;
+  official_url: string;
+  x_url: string;
+  x_post_url: string | null;
+  thumbnail_url: string;
+  platform: string[];
+  player_count: string;
+  price_type: string;
+  language: string[];
+  controls: string;
+  is_featured: boolean;
+  is_new: boolean;
+  published_at: string;
+  related_games: Array<{
+    title: string;
+    slug: string;
+    genre: string;
+  }>;
+}
+

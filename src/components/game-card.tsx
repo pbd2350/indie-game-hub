@@ -1,8 +1,8 @@
 import Link from 'next/link';
 import Image from 'next/image';
-import { Gamepad2, Monitor, Smartphone } from 'lucide-react';
+import { Monitor, Smartphone } from 'lucide-react';
 import { cn } from '@/lib/utils';
-import { Game } from '@/types/database.types';
+import { Game } from '@/data/games';
 
 interface GameCardProps {
   game: Game;
@@ -59,7 +59,7 @@ export function GameCard({ game, variant = 'default' }: GameCardProps) {
                   <Monitor className="w-3 h-3" /> PC
                 </span>
               )}
-              {game.platform.includes('smartphone') && (
+              {game.platform.includes('スマートフォン') && (
                 <span className="flex items-center gap-1">
                   <Smartphone className="w-3 h-3" /> スマホ
                 </span>
