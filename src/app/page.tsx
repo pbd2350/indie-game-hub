@@ -3,14 +3,17 @@ import { GameCard } from '@/components/game-card';
 import { ArrowRight, Sparkles, TrendingUp } from 'lucide-react';
 import { games, genres } from '@/data/games';
 import { MyGamesSection } from '@/components/my-games-list';
+import { isAdultGame } from '@/lib/game-select';
 
-const newestGames = [...games].sort(
+// Adult-oriented games (hidden in kids mode) are not shown on the top page.
+const publicGames = games.filter((g) => !isAdultGame(g));
+const newestGames = [...publicGames].sort(
   (a, b) => b.published_at.localeCompare(a.published_at) || Number(b.id) - Number(a.id),
 );
-const featuredGames = games.filter((g) => g.is_featured);
+const featuredGames = publicGames.filter((g) => g.is_featured);
 const pickupGames = [...featuredGames, ...newestGames.filter((g) => !g.is_featured)].slice(0, 2);
 const newGames = newestGames.slice(0, 12);
-const popularGames = games.slice(0, 6);
+const popularGames = publicGames.slice(0, 6);
 
 export default function Home() {
   return (

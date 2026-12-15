@@ -4,6 +4,7 @@ import { useMemo, useSyncExternalStore } from 'react';
 import Link from 'next/link';
 import { GameCard } from '@/components/game-card';
 import type { Game } from '@/data/games';
+import { isAdultGame } from '@/lib/game-select';
 import {
   clearHistory,
   getEmptyFavorites,
@@ -28,11 +29,11 @@ export function MyGamesSection({ games }: { games: Game[] }) {
   const history = useSyncExternalStore(subscribeHistory, getHistorySnapshot, getEmptyHistory);
 
   const favoriteGames = useMemo(
-    () => bySlugs(games, favorites).slice(0, 6),
+    () => bySlugs(games, favorites).filter((g) => !isAdultGame(g)).slice(0, 6),
     [games, favorites],
   );
   const historyGames = useMemo(
-    () => bySlugs(games, history.map((e) => e.slug)).slice(0, 6),
+    () => bySlugs(games, history.map((e) => e.slug)).filter((g) => !isAdultGame(g)).slice(0, 6),
     [games, history],
   );
 
