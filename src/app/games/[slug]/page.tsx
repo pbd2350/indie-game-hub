@@ -3,6 +3,10 @@ import Image from 'next/image';
 import { notFound } from 'next/navigation';
 import { X, Link as LinkIcon, User } from 'lucide-react';
 import { games, getGameBySlug, getRelatedGames } from '@/data/games';
+import { FavoriteButton } from '@/components/favorite-button';
+import { ShareButtons } from '@/components/share-buttons';
+import { HistoryTracker } from '@/components/history-tracker';
+import { ReviewBox } from '@/components/review-box';
 
 export const generateStaticParams = async () => {
   return games.map((game) => ({ slug: game.slug }));
@@ -25,6 +29,7 @@ export default async function GameDetailPage({
 
   return (
     <div className="space-y-8">
+      <HistoryTracker slug={game.slug} title={game.title} />
       {/* パンくず */}
       <nav className="flex gap-2 text-sm text-gray-500">
         <Link href="/" className="hover:text-gray-700">
@@ -98,13 +103,18 @@ export default async function GameDetailPage({
               <p className="mt-4 text-sm text-gray-500">
                 クリック後、制作者の公式サイトへ移動します
               </p>
+
+              <div className="mt-4 flex flex-wrap items-center gap-2">
+                <FavoriteButton slug={game.slug} variant="detail" />
+                <ShareButtons title={game.title} slug={game.slug} />
+              </div>
             </div>
           </div>
 
           {/* ゲーム情報 */}
           <div className="bg-white border border-gray-200 rounded-xl p-6">
             <h2 className="text-lg font-bold text-gray-900 mb-4">ゲーム情報</h2>
-            <dl className="grid grid-cols-2 md:grid-cols-4 gap-4 text-sm">
+            <dl className="grid grid-cols-2 md:grid-cols-3 gap-4 text-sm">
               <div className="flex flex-col">
                 <dt className="text-gray-500 text-xs uppercase tracking-wider">対応端末</dt>
                 <dd className="text-gray-900">
@@ -116,6 +126,14 @@ export default async function GameDetailPage({
                 <dd className="text-gray-900">
                   {languageList.join('、') || '未設定'}
                 </dd>
+              </div>
+              <div className="flex flex-col">
+                <dt className="text-gray-500 text-xs uppercase tracking-wider">操作方法</dt>
+                <dd className="text-gray-900">{game.controls || '未設定'}</dd>
+              </div>
+              <div className="flex flex-col">
+                <dt className="text-gray-500 text-xs uppercase tracking-wider">ジャンル</dt>
+                <dd className="text-gray-900">{game.genre || 'その他'}</dd>
               </div>
               <div className="flex flex-col">
                 <dt className="text-gray-500 text-xs uppercase tracking-wider">プレイ人数</dt>
@@ -137,6 +155,9 @@ export default async function GameDetailPage({
               ))}
             </div>
           </div>
+
+          {/* 評価とメモ（この端末のみ） */}
+          <ReviewBox slug={game.slug} title={game.title} />
         </div>
 
         {/* 右：サイドバー */}
@@ -170,6 +191,16 @@ export default async function GameDetailPage({
                   className="flex items-center gap-2 text-sm text-indigo-600 hover:underline"
                 >
                   <LinkIcon className="w-4 h-4" /> 制作者サイト
+                </a>
+              )}
+              {game.x_post_url && (
+                <a
+                  href={game.x_post_url}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="flex items-center gap-2 text-sm text-indigo-600 hover:underline"
+                >
+                  <X className="w-4 h-4" /> 制作者の告知投稿を見る
                 </a>
               )}
             </div>

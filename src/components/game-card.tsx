@@ -3,6 +3,8 @@ import Image from 'next/image';
 import { Monitor, Smartphone } from 'lucide-react';
 import { cn } from '@/lib/utils';
 import { Game } from '@/data/games';
+import { FavoriteButton } from '@/components/favorite-button';
+import { isAdultGame } from '@/lib/game-select';
 
 interface GameCardProps {
   game: Game;
@@ -16,6 +18,7 @@ export function GameCard({ game, variant = 'default' }: GameCardProps) {
   return (
     <Link
       href={`/games/${game.slug}`}
+      data-adult={isAdultGame(game) || undefined}
       className={cn(
         'group block',
         isFeatured
@@ -42,6 +45,7 @@ export function GameCard({ game, variant = 'default' }: GameCardProps) {
             注目
           </span>
         )}
+        <FavoriteButton slug={game.slug} variant="card" />
       </div>
 
       <div className={cn('p-4', isFeatured ? 'p-6' : '')}>

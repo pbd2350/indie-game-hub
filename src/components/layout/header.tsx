@@ -2,20 +2,22 @@
 
 import Link from 'next/link';
 import { useState } from 'react';
-import { Menu, X, Search, Globe, Gamepad2, LayoutGrid, Star } from 'lucide-react';
-import { cn } from '@/lib/utils';
+import { Menu, X, Search } from 'lucide-react';
+import { KidsToggle } from '@/components/kids-toggle';
 
 export function Header() {
   const [menuOpen, setMenuOpen] = useState(false);
 
   const navItems = [
     { href: '/', label: 'ホーム' },
-    { href: '/games', label: 'ゲーム一覧' },
-    { href: '/new', label: '新着' },
+    { href: '/games', label: <>ゲーム<ruby>一覧<rt>いちらん</rt></ruby></> },
+    { href: '/new', label: <><ruby>新着<rt>しんちゃく</rt></ruby></> },
     { href: '/ranking', label: '人気ランキング' },
     { href: '/ranking/trending', label: '話題ランキング' },
     { href: '/genres', label: 'ジャンル' },
     { href: '/featured', label: '特集' },
+    { href: '/favorites', label: 'お気に入り' },
+    { href: '/kids', label: 'キッズ' },
     { href: '/submit', label: '掲載申請' },
     { href: '/about', label: 'サイトについて' },
   ];
@@ -34,8 +36,19 @@ export function Header() {
           <span className="tracking-tight">INDIE GAME HUB</span>
         </Link>
 
+        {/* Desktop Search */}
+        <form action="/games" method="get" className="relative hidden xl:block flex-1 max-w-xs mx-4">
+          <Search className="absolute left-3 top-1/2 -translate-y-1/2 w-4 h-4 text-gray-400" />
+          <input
+            type="text"
+            name="q"
+            placeholder="ゲームを検索..."
+            className="w-full pl-10 pr-4 py-2 border border-gray-200 rounded-lg text-gray-900 text-sm focus:ring-2 focus:ring-indigo-500 focus:border-transparent outline-none"
+          />
+        </form>
+
         {/* Desktop Navigation */}
-        <nav className="hidden md:flex items-center gap-1 text-sm font-medium text-gray-600">
+        <nav className="hidden lg:flex items-center gap-1 text-sm font-medium text-gray-600 ml-auto">
           {navItems.map((item) => (
             <Link
               key={item.href}
@@ -53,10 +66,12 @@ export function Header() {
           </Link>
         </nav>
 
+        <KidsToggle variant="header" />
+
         {/* Mobile menu toggle */}
         <button
           onClick={() => setMenuOpen(!menuOpen)}
-          className="md:hidden p-2 text-gray-600 hover:text-gray-900"
+          className="lg:hidden p-2 text-gray-600 hover:text-gray-900"
           aria-label="メニューを開く"
         >
           {menuOpen ? <X className="w-5 h-5" /> : <Menu className="w-5 h-5" />}
@@ -65,16 +80,17 @@ export function Header() {
 
       {/* Mobile Menu */}
       {menuOpen && (
-        <div className="md:hidden border-t border-gray-200 bg-white">
+        <div className="lg:hidden border-t border-gray-200 bg-white">
           <div className="px-4 py-4 space-y-2">
-            <div className="relative">
+            <form action="/games" method="get" className="relative">
               <Search className="absolute left-3 top-1/2 -translate-y-1/2 w-4 h-4 text-gray-400" />
               <input
                 type="text"
+                name="q"
                 placeholder="ゲームを検索..."
                 className="w-full pl-10 pr-4 py-2 border border-gray-200 rounded-lg text-gray-900 focus:ring-2 focus:ring-indigo-500 focus:border-transparent outline-none"
               />
-            </div>
+            </form>
             {navItems.map((item) => (
               <Link
                 key={item.href}

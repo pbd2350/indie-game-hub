@@ -24,3 +24,17 @@ body {
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
 }
+
+/* Kids mode: larger text, bigger touch targets, hide adult-oriented cards */
+html.kids-mode {
+  font-size: 18px;
+}
+
+html.kids-mode [data-adult="true"] {
+  display: none !important;
+}
+
+html.kids-mode button,
+html.kids-mode select {
+  min-height: 44px;
+}

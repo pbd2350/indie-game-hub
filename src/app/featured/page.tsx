@@ -1,6 +1,9 @@
 import Link from 'next/link';
-import { GameCard } from '@/components/game-card';
-import { Star, LayoutGrid } from 'lucide-react';
+import { Star } from 'lucide-react';
+import { games } from '@/data/games';
+import { isHonkakuIndie } from '@/lib/game-select';
+
+const honkakuGameCount = games.filter(isHonkakuIndie).length;
 
 const collections = [
   {
@@ -26,6 +29,14 @@ const collections = [
     thumbnail_url: 'https://images.unsplash.com/photo-1596445261222-94109a2fd159?w=600&auto=format&fit=crop',
     game_count: 6,
     slug: 'hidden-gems',
+  },
+  {
+    id: '4',
+    title: '本格インディー特集',
+    description: 'シミュレーション／RPG／シューティングから、作り込みのある作品を厳選',
+    thumbnail_url: 'https://images.unsplash.com/photo-1542751371-adc38448a05e?w=600&auto=format&fit=crop',
+    game_count: honkakuGameCount,
+    slug: 'honkaku-indie',
   },
 ];
 

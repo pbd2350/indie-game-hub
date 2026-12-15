@@ -1,7 +1,8 @@
 import Link from 'next/link';
 import { GameCard } from '@/components/game-card';
-import { ArrowRight, Sparkles, TrendingUp, LayoutList } from 'lucide-react';
+import { ArrowRight, Sparkles, TrendingUp } from 'lucide-react';
 import { games, genres } from '@/data/games';
+import { MyGamesSection } from '@/components/my-games-list';
 
 const featuredGames = games.filter((g) => g.is_featured);
 const newGames = games.filter((g) => g.is_new);
@@ -21,16 +22,20 @@ export default function Home() {
             日本の個人・小規模チームが制作したブラウザゲームを集めた発見サイト。
             制作者の公式サイトで気軽に遊べます。
           </p>
-          <div className="flex flex-col sm:flex-row gap-4">
+          <form action="/games" method="get" className="flex flex-col sm:flex-row gap-4">
             <input
               type="text"
+              name="q"
               placeholder="ゲームを検索..."
               className="flex-1 px-5 py-3 rounded-xl text-gray-900 focus:ring-2 focus:ring-indigo-400 focus:outline-none"
             />
-            <button className="px-8 py-3 rounded-xl bg-indigo-400 text-white font-semibold hover:bg-indigo-300 hover:text-gray-900 transition-colors">
+            <button
+              type="submit"
+              className="px-8 py-3 rounded-xl bg-indigo-400 text-white font-semibold hover:bg-indigo-300 hover:text-gray-900 transition-colors"
+            >
               検索
             </button>
-          </div>
+          </form>
           <div className="mt-8 flex flex-wrap gap-3">
             {genres.slice(0, 4).map((g) => (
               <Link
@@ -44,6 +49,8 @@ export default function Home() {
           </div>
         </div>
       </section>
+
+      <MyGamesSection games={games} />
 
       {/* ピックアップ */}
       <section>
@@ -65,7 +72,7 @@ export default function Home() {
         <div className="flex items-center justify-between mb-6">
           <div className="flex items-center gap-2">
             <Sparkles className="w-5 h-5 text-indigo-500" />
-            <h2 className="text-2xl font-bold text-gray-900">新着ゲーム</h2>
+            <h2 className="text-2xl font-bold text-gray-900"><ruby>新着<rt>しんちゃく</rt></ruby>ゲーム</h2>
           </div>
           <Link href="/new" className="text-sm text-indigo-600 hover:underline">
             一覧を見る {<ArrowRight className="w-3 h-3 ml-1" />}
@@ -83,7 +90,7 @@ export default function Home() {
         <div className="flex items-center justify-between mb-6">
           <div className="flex items-center gap-2">
             <TrendingUp className="w-5 h-5 text-amber-500" />
-            <h2 className="text-2xl font-bold text-gray-900">人気ゲーム</h2>
+            <h2 className="text-2xl font-bold text-gray-900"><ruby>人気<rt>にんき</rt></ruby>ゲーム</h2>
           </div>
           <Link href="/ranking" className="text-sm text-indigo-600 hover:underline">
             ランキングを見る {<ArrowRight className="w-3 h-3 ml-1" />}

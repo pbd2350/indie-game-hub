@@ -1,14 +1,16 @@
 'use client';
 
 import Link from 'next/link';
-import { useState, useEffect } from 'react';
+import { useSyncExternalStore } from 'react';
+
+const emptySubscribe = () => () => {};
 
 export function Footer() {
-  const [year, setYear] = useState<number>(2026);
-
-  useEffect(() => {
-    setYear(new Date().getFullYear());
-  }, []);
+  const year = useSyncExternalStore(
+    emptySubscribe,
+    () => new Date().getFullYear(),
+    () => 2026,
+  );
   return (
     <footer className="border-t border-gray-200 bg-gray-900 text-gray-300 mt-auto">
       <div className="max-w-7xl mx-auto px-4 py-12 lg:px-8">
@@ -48,6 +50,21 @@ export function Footer() {
               <li>
                 <Link href="/genres" className="hover:text-indigo-400 transition-colors">
                   ジャンルから探す
+                </Link>
+              </li>
+              <li>
+                <Link href="/favorites" className="hover:text-indigo-400 transition-colors">
+                  お気に入り
+                </Link>
+              </li>
+              <li>
+                <Link href="/history" className="hover:text-indigo-400 transition-colors">
+                  最近見たゲーム
+                </Link>
+              </li>
+              <li>
+                <Link href="/kids" className="hover:text-indigo-400 transition-colors">
+                  小学生におすすめ
                 </Link>
               </li>
             </ul>

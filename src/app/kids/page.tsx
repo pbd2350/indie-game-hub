@@ -1,0 +1,32 @@
+import { games } from '@/data/games';
+import { GameCard } from '@/components/game-card';
+import { KidsToggle } from '@/components/kids-toggle';
+import { isKidSuitable } from '@/lib/game-select';
+
+export default function KidsPage() {
+  const kidGames = games.filter(isKidSuitable);
+
+  return (
+    <div className="space-y-8">
+      <header className="space-y-4">
+        <h1 className="text-3xl font-bold text-gray-900">
+          <ruby>小学生<rt>しょうがくせい</rt></ruby>におすすめ
+        </h1>
+        <p className="text-gray-600 leading-relaxed">
+          ホラーなどの大人向け作品を除き、公式サイトへのリンクとゲームの説明がある作品を集めています（全{ kidGames.length }作品）。
+          キッズモードをオンにすると、文字が大きくなり、大人向け作品が一覧から隠れます。
+        </p>
+        <KidsToggle variant="page" />
+        <p className="text-sm text-gray-500">
+          ※選出はジャンルとタイトル・説明文による自動判定です。各ゲームの内容は公式サイトで確認してください。
+        </p>
+      </header>
+
+      <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4">
+        {kidGames.map((game) => (
+          <GameCard key={game.id} game={game} />
+        ))}
+      </div>
+    </div>
+  );
+}
