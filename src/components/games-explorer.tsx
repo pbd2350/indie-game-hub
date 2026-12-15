@@ -5,8 +5,8 @@ import { usePathname, useRouter, useSearchParams } from 'next/navigation';
 import { Search, Filter, SortAsc } from 'lucide-react';
 import { GameCard } from '@/components/game-card';
 import type { Game, Genre } from '@/data/games';
-import { isAdultGame } from '@/lib/game-select';
-import { getEmptyKids, getKidsSnapshot, subscribeKids } from '@/lib/user-data';
+import { isAdultGame, isStrictExcluded } from '@/lib/game-select';
+import { getEmptyKidsLevel, getKidsLevelSnapshot, subscribeKids } from '@/lib/user-data';
 
 type PlatformFilter = 'all' | 'pc' | 'sp';
 type PriceFilter = 'all' | 'free' | 'paid';
@@ -39,7 +39,9 @@ export function GamesExplorer({ games, genres }: { games: Game[]; genres: Genre[
   const [platform, setPlatform] = useState<PlatformFilter>(() => initialPlatform(searchParams.get('platform')));
   const [price, setPrice] = useState<PriceFilter>(() => initialPrice(searchParams.get('price')));
   const [sort, setSort] = useState<SortOrder>(() => initialSort(searchParams.get('sort')));
-  const kidsMode = useSyncExternalStore(subscribeKids, getKidsSnapshot, getEmptyKids);
+  const kidsLevel = useSyncExternalStore(subscribeKids, getKidsLevelSnapshot, getEmptyKidsLevel);
+  const kidsMode = kidsLevel >= 1;
+  const [filtersOpen, setFiltersOpen] = useState(false);
 
   // Keep the URL in sync so filtered views can be shared/bookmarked
   // and the top/header search (GET /games?q=...) lands here.
@@ -67,7 +69,8 @@ export function GamesExplorer({ games, genres }: { games: Game[]; genres: Genre[
     const genreName = genreSlug === 'all' ? null : genres.find((g) => g.slug === genreSlug)?.name ?? null;
 
     const result = games.filter((game) => {
-      if (kidsMode && isAdultGame(game)) return false;
+      if (kidsLevel >= 1 && isAdultGame(game)) return false;
+      if (kidsLevel >= 2 && isStrictExcluded(game)) return false;
       if (q) {
         const haystack = `${game.title} ${game.description} ${game.developer}`.toLowerCase();
         if (!haystack.includes(q)) return false;
@@ -90,7 +93,7 @@ export function GamesExplorer({ games, genres }: { games: Game[]; genres: Genre[
       return [...result].sort((a, b) => a.title.localeCompare(b.title, 'ja'));
     }
     return result;
-  }, [games, genres, query, genreSlug, platform, price, sort, kidsMode]);
+  }, [games, genres, query, genreSlug, platform, price, sort, kidsLevel]);
 
   const hasActiveFilters =
     query.trim() !== '' || genreSlug !== 'all' || platform !== 'all' || price !== 'all' || sort !== 'recommended';
@@ -126,7 +129,7 @@ export function GamesExplorer({ games, genres }: { games: Game[]; genres: Genre[
               type="text"
               value={query}
               onChange={(e) => setQuery(e.target.value)}
-              placeholder="タイトル・説明・制作者で検索..."
+              placeholder="ゲームを検索..."
               className="w-full pl-10 pr-4 py-2.5 border border-gray-300 rounded-lg text-gray-900 focus:ring-2 focus:ring-indigo-500 focus:border-transparent outline-none"
             />
           </div>
@@ -148,6 +151,18 @@ export function GamesExplorer({ games, genres }: { games: Game[]; genres: Genre[
 
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-8">
         <aside className="lg:col-span-3 space-y-6">
+          <button
+            type="button"
+            onClick={() => setFiltersOpen(!filtersOpen)}
+            aria-expanded={filtersOpen}
+            className="flex min-h-[44px] w-full items-center justify-between rounded-lg border border-gray-300 bg-white px-4 py-2.5 text-sm font-medium text-gray-700 lg:hidden"
+          >
+            <span className="flex items-center gap-2">
+              <Filter className="w-4 h-4" /> フィルター{hasActiveFilters ? '（条件あり）' : ''}
+            </span>
+            <span>{filtersOpen ? '閉じる' : '開く'}</span>
+          </button>
+          <div className={filtersOpen ? 'space-y-6' : 'hidden space-y-6 lg:block'}>
           <div>
             <h3 className="text-sm font-semibold text-gray-900 mb-3 flex items-center gap-2">
               <Filter className="w-4 h-4" /> ジャンル
@@ -205,12 +220,15 @@ export function GamesExplorer({ games, genres }: { games: Game[]; genres: Genre[
               条件をすべてクリア
             </button>
           )}
+          </div>
         </aside>
 
         <div className="lg:col-span-9">
           {kidsMode && (
             <p className="mb-4 text-sm text-amber-700 bg-amber-50 border border-amber-200 rounded-lg px-4 py-3">
-              キッズモード中：大人向け作品を非表示にしています。
+              {kidsLevel >= 2
+                ? 'キッズ厳格モード中：大人向け作品と下ネタ系タイトルを非表示にしています。'
+                : 'キッズモード中：大人向け作品を非表示にしています。'}
             </p>
           )}
           <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4">

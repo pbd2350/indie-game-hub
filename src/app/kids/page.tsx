@@ -14,7 +14,7 @@ export default function KidsPage() {
         </h1>
         <p className="text-gray-600 leading-relaxed">
           ホラーなどの大人向け作品を除き、公式サイトへのリンクとゲームの説明がある作品を集めています（全{ kidGames.length }作品）。
-          キッズモードをオンにすると、文字が大きくなり、大人向け作品が一覧から隠れます。
+          キッズモードをオンにすると、文字が大きくなり、大人向け作品が一覧から隠れます。もう一度押すと厳格モードになり、下ネタ系のタイトル（うんこ・フン・鼻の角栓・埋没毛を含む作品）も隠れます。
         </p>
         <KidsToggle variant="page" />
         <p className="text-sm text-gray-500">

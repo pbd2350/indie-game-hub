@@ -26,6 +26,13 @@ export function isKidSuitable(game: Game): boolean {
   return !isAdultGame(game) && hasOfficialUrl(game) && hasDescription(game);
 }
 
+/** Strict kids mode additionally hides these titles (scatology / body-horror themes). */
+const STRICT_TITLE_RE = /うんこ|フン|鼻の角栓|埋没毛/;
+
+export function isStrictExcluded(game: Pick<Game, 'title'>): boolean {
+  return STRICT_TITLE_RE.test(game.title);
+}
+
 /** "Serious/honkaku indie" selection: simulation/RPG/shooting with a description and a play link. */
 const HONKAKU_GENRES = ['シミュレーション', 'RPG', 'シューティング'];
 

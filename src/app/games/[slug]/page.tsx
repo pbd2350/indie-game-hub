@@ -1,5 +1,5 @@
 import Link from 'next/link';
-import Image from 'next/image';
+import type { ReactNode } from 'react';
 import { notFound } from 'next/navigation';
 import { X, Link as LinkIcon, User } from 'lucide-react';
 import { games, getGameBySlug, getRelatedGames } from '@/data/games';
@@ -7,6 +7,73 @@ import { FavoriteButton } from '@/components/favorite-button';
 import { ShareButtons } from '@/components/share-buttons';
 import { HistoryTracker } from '@/components/history-tracker';
 import { ReviewBox } from '@/components/review-box';
+import { GameTile } from '@/components/game-tile';
+import { withFurigana } from '@/lib/furigana';
+
+/** Renders the markdown-ish detail text (## headings, - lists, 1. lists) as HTML. */
+function DetailDescription({ text }: { text: string }) {
+  const elements: ReactNode[] = [];
+  let listItems: string[] = [];
+  let listOrdered = false;
+
+  const flushList = () => {
+    if (listItems.length === 0) return;
+    const items = listItems;
+    const key = elements.length;
+    if (listOrdered) {
+      elements.push(
+        <ol key={key} className="list-decimal space-y-1 pl-6 leading-relaxed">
+          {items.map((item, i) => (
+            <li key={i}>{item}</li>
+          ))}
+        </ol>,
+      );
+    } else {
+      elements.push(
+        <ul key={key} className="list-disc space-y-1 pl-6 leading-relaxed">
+          {items.map((item, i) => (
+            <li key={i}>{item}</li>
+          ))}
+        </ul>,
+      );
+    }
+    listItems = [];
+  };
+
+  for (const rawLine of text.split('\n')) {
+    const line = rawLine.trim();
+    if (!line) {
+      flushList();
+      continue;
+    }
+    if (line.startsWith('## ')) {
+      flushList();
+      elements.push(
+        <h3 key={elements.length} className="text-lg font-bold text-gray-900 mt-2">
+          {line.slice(3)}
+        </h3>,
+      );
+    } else if (line.startsWith('- ')) {
+      if (listItems.length > 0 && listOrdered) flushList();
+      listOrdered = false;
+      listItems.push(line.slice(2));
+    } else if (/^\d+\.\s/.test(line)) {
+      if (listItems.length > 0 && !listOrdered) flushList();
+      listOrdered = true;
+      listItems.push(line.replace(/^\d+\.\s/, ''));
+    } else {
+      flushList();
+      elements.push(
+        <p key={elements.length} className="leading-relaxed">
+          {line}
+        </p>,
+      );
+    }
+  }
+  flushList();
+
+  return <div className="space-y-4">{elements}</div>;
+}
 
 export const generateStaticParams = async () => {
   return games.map((game) => ({ slug: game.slug }));
@@ -47,23 +114,8 @@ export default async function GameDetailPage({
         {/* 左：メイン */}
         <div className="lg:col-span-8 space-y-6">
           <div className="flex flex-col lg:flex-row gap-6 items-start">
-            <div className="w-full lg:w-64 flex-shrink-0">
-              <div className="aspect-video bg-gray-100 rounded-xl overflow-hidden">
-                {game.thumbnail_url ? (
-                  <Image
-                    src={game.thumbnail_url}
-                    alt={game.title}
-                    fill
-                    className="object-cover"
-                    sizes="(max-width: 640px) 100vw, 50vw"
-                    priority
-                  />
-                ) : (
-                  <div className="w-full h-full bg-gray-200 flex items-center justify-center text-gray-400 text-sm">
-                    画像なし
-                  </div>
-                )}
-              </div>
+            <div className="w-full lg:w-80 flex-shrink-0">
+              <GameTile game={game} variant="detail" />
             </div>
 
             <div className="flex-1">
@@ -80,7 +132,7 @@ export default async function GameDetailPage({
                 )}
               </div>
               <h1 className="text-3xl md:text-4xl font-bold text-gray-900 mb-2">
-                {game.title}
+                {withFurigana(game.title)}
               </h1>
               <p className="text-lg text-gray-600 mb-4">{game.description}</p>
 
@@ -149,11 +201,7 @@ export default async function GameDetailPage({
           {/* 詳細紹介 */}
           <div className="prose prose-lg max-w-none text-gray-700">
             <h2 className="text-lg font-bold text-gray-900 mb-3">詳細紹介</h2>
-            <div className="space-y-4">
-              {game.detail_description.split('\n\n').map((block: string, i: number) => (
-                <p key={i} className="leading-relaxed">{block}</p>
-              ))}
-            </div>
+            <DetailDescription text={game.detail_description} />
           </div>
 
           {/* 評価とメモ（この端末のみ） */}

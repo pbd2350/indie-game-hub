@@ -4,9 +4,13 @@ import { ArrowRight, Sparkles, TrendingUp } from 'lucide-react';
 import { games, genres } from '@/data/games';
 import { MyGamesSection } from '@/components/my-games-list';
 
+const newestGames = [...games].sort(
+  (a, b) => b.published_at.localeCompare(a.published_at) || Number(b.id) - Number(a.id),
+);
 const featuredGames = games.filter((g) => g.is_featured);
-const newGames = games.filter((g) => g.is_new);
-const popularGames = games.slice(0, 3);
+const pickupGames = [...featuredGames, ...newestGames.filter((g) => !g.is_featured)].slice(0, 2);
+const newGames = newestGames.slice(0, 12);
+const popularGames = games.slice(0, 6);
 
 export default function Home() {
   return (
@@ -15,7 +19,7 @@ export default function Home() {
       <section className="relative overflow-hidden rounded-2xl bg-indigo-900 text-white p-8 md:p-16">
         <div className="absolute inset-0 opacity-20 bg-[url('https://images.unsplash.com/photo-1542751371-adc38448a05e?w=1920&q=80')] bg-cover bg-center" />
         <div className="relative z-10 max-w-4xl mx-auto">
-          <h1 className="text-3xl md:text-5xl font-bold leading-tight mb-6">
+          <h1 className="text-3xl md:text-4xl lg:text-5xl font-bold leading-tight mb-6 [text-wrap:balance]">
             まだ知らない、おもしろいゲームに出会おう。
           </h1>
           <p className="text-lg md:text-xl text-indigo-100 mb-8 max-w-xl">
@@ -27,7 +31,7 @@ export default function Home() {
               type="text"
               name="q"
               placeholder="ゲームを検索..."
-              className="flex-1 px-5 py-3 rounded-xl text-gray-900 focus:ring-2 focus:ring-indigo-400 focus:outline-none"
+              className="flex-1 px-5 py-3 rounded-xl bg-white text-gray-900 focus:ring-2 focus:ring-indigo-400 focus:outline-none"
             />
             <button
               type="submit"
@@ -61,7 +65,7 @@ export default function Home() {
           </Link>
         </div>
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-          {featuredGames.map((game) => (
+          {pickupGames.map((game) => (
             <GameCard key={game.id} game={game} variant="featured" />
           ))}
         </div>

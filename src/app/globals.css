@@ -38,3 +38,33 @@ html.kids-mode button,
 html.kids-mode select {
   min-height: 44px;
 }
+
+/* Strict kids mode additionally hides scatology/body themes */
+html.kids-strict [data-strict="true"] {
+  display: none !important;
+}
+
+/*
+ * Dark mode (toggled via .dark on <html>).
+ * The site uses hardcoded light utility classes throughout, so the
+ * dark theme remaps those utilities under html.dark instead of
+ * rewriting every component with dark: variants.
+ */
+html.dark {
+  color-scheme: dark;
+}
+html.dark .bg-white { background-color: #111827; }
+html.dark .bg-gray-50 { background-color: #030712; }
+html.dark .bg-gray-100 { background-color: #1f2937; }
+html.dark .bg-gray-200 { background-color: #374151; }
+html.dark .text-gray-900 { color: #f3f4f6; }
+html.dark .text-gray-800 { color: #e5e7eb; }
+html.dark .text-gray-700 { color: #d1d5db; }
+html.dark .text-gray-600 { color: #d1d5db; }
+html.dark .text-gray-500 { color: #9ca3af; }
+html.dark .text-gray-400 { color: #9ca3af; }
+html.dark .border-gray-100 { border-color: #1f2937; }
+html.dark .border-gray-200 { border-color: #374151; }
+html.dark .border-gray-300 { border-color: #4b5563; }
+html.dark .hover\:bg-gray-50:hover { background-color: #1f2937; }
+html.dark .hover\:bg-gray-100:hover { background-color: #1f2937; }

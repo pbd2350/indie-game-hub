@@ -4,6 +4,7 @@ import Link from 'next/link';
 import { useState } from 'react';
 import { Menu, X, Search } from 'lucide-react';
 import { KidsToggle } from '@/components/kids-toggle';
+import { DarkToggle } from '@/components/dark-toggle';
 
 export function Header() {
   const [menuOpen, setMenuOpen] = useState(false);
@@ -67,6 +68,7 @@ export function Header() {
         </nav>
 
         <KidsToggle variant="header" />
+        <DarkToggle />
 
         {/* Mobile menu toggle */}
         <button

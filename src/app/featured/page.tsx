@@ -4,31 +4,24 @@ import { games } from '@/data/games';
 import { isHonkakuIndie } from '@/lib/game-select';
 
 const honkakuGameCount = games.filter(isHonkakuIndie).length;
+const trendingGameCount = games.filter((g) => g.x_post_url).length;
 
 const collections = [
   {
     id: '1',
     title: '今週のおすすめ',
-    description: '運営者が厳選した、今週遊んでほしいゲーム',
+    description: '最近掲載された作品から、新しい順に10件を選びました',
     thumbnail_url: 'https://images.unsplash.com/photo-1542751371-adc38448a05e?w=600&auto=format&fit=crop',
-    game_count: 5,
+    game_count: 10,
     slug: 'weekly-recommend',
   },
   {
     id: '2',
     title: 'Xで話題になったゲーム',
-    description: 'SNSで反響のあった作品を集めました',
+    description: '制作者の告知投稿（XポストURL）が確認できた作品を集めました',
     thumbnail_url: 'https://images.unsplash.com/photo-1550745165-9bc0b252726f?w=600&auto=format&fit=crop',
-    game_count: 8,
+    game_count: trendingGameCount,
     slug: 'trending-on-x',
-  },
-  {
-    id: '3',
-    title: '隠れた名作',
-    description: 'まだ広く知られていない、だけどおもしろいゲーム',
-    thumbnail_url: 'https://images.unsplash.com/photo-1596445261222-94109a2fd159?w=600&auto=format&fit=crop',
-    game_count: 6,
-    slug: 'hidden-gems',
   },
   {
     id: '4',

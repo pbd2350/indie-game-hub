@@ -111,33 +111,80 @@ export function saveReview(slug: string, rating: number, comment: string): Revie
   return review;
 }
 
-// ----- kids mode -----
+// ----- kids mode (0=off, 1=normal, 2=strict) -----
+
+export type KidsLevel = 0 | 1 | 2;
+
+export function readKidsLevel(): KidsLevel {
+  if (typeof window === 'undefined') return 0;
+  try {
+    const v = window.localStorage.getItem(KIDS_KEY);
+    return v === '2' ? 2 : v === '1' ? 1 : 0;
+  } catch {
+    return 0;
+  }
+}
 
 export function readKidsMode(): boolean {
-  if (typeof window === 'undefined') return false;
-  try {
-    return window.localStorage.getItem(KIDS_KEY) === '1';
-  } catch {
-    return false;
-  }
+  return readKidsLevel() >= 1;
 }
 
-export function applyKidsMode(on: boolean): void {
+export function applyKidsMode(level: KidsLevel): void {
   if (typeof document !== 'undefined') {
-    document.documentElement.classList.toggle('kids-mode', on);
+    document.documentElement.classList.toggle('kids-mode', level >= 1);
+    document.documentElement.classList.toggle('kids-strict', level >= 2);
   }
 }
 
-export function setKidsMode(on: boolean): void {
+export function setKidsLevel(level: KidsLevel): void {
   if (typeof window !== 'undefined') {
     try {
-      window.localStorage.setItem(KIDS_KEY, on ? '1' : '0');
+      window.localStorage.setItem(KIDS_KEY, String(level));
     } catch {
       // ignore
     }
   }
-  applyKidsMode(on);
+  applyKidsMode(level);
   emit(KIDS_EVENT);
+}
+
+export function setKidsMode(on: boolean): void {
+  setKidsLevel(on ? 1 : 0);
+}
+
+// ----- dark mode (unset = follow OS) -----
+
+const DARK_KEY = 'igh:dark-mode';
+export const DARK_EVENT = 'igh:dark-changed';
+
+export function readDarkMode(): boolean {
+  if (typeof window === 'undefined') return false;
+  try {
+    const v = window.localStorage.getItem(DARK_KEY);
+    if (v === 'on') return true;
+    if (v === 'off') return false;
+  } catch {
+    // ignore
+  }
+  return window.matchMedia('(prefers-color-scheme: dark)').matches;
+}
+
+export function applyDarkMode(on: boolean): void {
+  if (typeof document !== 'undefined') {
+    document.documentElement.classList.toggle('dark', on);
+  }
+}
+
+export function setDarkMode(on: boolean): void {
+  if (typeof window !== 'undefined') {
+    try {
+      window.localStorage.setItem(DARK_KEY, on ? 'on' : 'off');
+    } catch {
+      // ignore
+    }
+  }
+  applyDarkMode(on);
+  emit(DARK_EVENT);
 }
 
 // ----- useSyncExternalStore support (stable snapshots) -----
@@ -196,3 +243,9 @@ export const getEmptyReviews = () => EMPTY_REVIEWS;
 
 export const getKidsSnapshot = () => readKidsMode();
 export const getEmptyKids = () => false;
+export const getKidsLevelSnapshot = () => readKidsLevel();
+export const getEmptyKidsLevel = (): KidsLevel => 0;
+
+export const subscribeDark = (cb: () => void) => subscribeTo(DARK_EVENT, cb);
+export const getDarkSnapshot = () => readDarkMode();
+export const getEmptyDark = () => false;

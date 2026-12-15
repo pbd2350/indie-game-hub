@@ -4,6 +4,7 @@ import './globals.css';
 import { Header } from '@/components/layout/header';
 import { Footer } from '@/components/layout/footer';
 import { KidsModeApplier } from '@/components/kids-toggle';
+import { DarkModeApplier } from '@/components/dark-toggle';
 
 const geistSans = Geist({
   variable: '--font-geist-sans',
@@ -31,6 +32,7 @@ export default function RootLayout({
     <html lang="ja" className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}>
       <body className="min-h-full flex flex-col bg-gray-50 text-gray-900">
         <KidsModeApplier />
+        <DarkModeApplier />
         <Header />
         <main className="flex-1">{children}</main>
         <Footer />
