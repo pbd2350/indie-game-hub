@@ -16,11 +16,44 @@ const geistMono = Geist_Mono({
   subsets: ['latin'],
 });
 
+const SITE_NAME = '暇つぶしブラウザゲーム';
+const SITE_DESCRIPTION =
+  '日本の個人・小規模チームが制作した無料ブラウザゲームを集めた発見サイト。スマホでも遊べる暇つぶしゲームをジャンル別・新着・人気から探せます。';
+
 export const metadata: Metadata = {
-  title: 'INDIE GAME HUB - 日本の個人制作ゲーム発見サイト',
-  description:
-    '日本の個人・小規模チームが制作したブラウザゲームを集めた発見サイト。まだ知らないおもしろいゲームに出会おう。',
-  keywords: 'インディーゲーム, ブラウザゲーム, 個人制作, 日本, ゲーム発見',
+  metadataBase: new URL('https://indie-game-hub.netlify.app'),
+  title: {
+    default: '暇つぶしブラウザゲーム｜無料で遊べる個人制作ゲーム集',
+    template: '%s｜暇つぶしブラウザゲーム',
+  },
+  description: SITE_DESCRIPTION,
+  keywords: 'ブラウザゲーム, 無料ゲーム, 暇つぶしゲーム, 個人制作ゲーム, インディーゲーム, スマホゲーム',
+  openGraph: {
+    type: 'website',
+    siteName: SITE_NAME,
+    locale: 'ja_JP',
+    url: '/',
+    title: '暇つぶしブラウザゲーム｜無料で遊べる個人制作ゲーム集',
+    description: SITE_DESCRIPTION,
+  },
+  twitter: {
+    card: 'summary',
+    title: '暇つぶしブラウザゲーム｜無料で遊べる個人制作ゲーム集',
+    description: SITE_DESCRIPTION,
+  },
+};
+
+const websiteSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'WebSite',
+  name: SITE_NAME,
+  url: 'https://indie-game-hub.netlify.app/',
+  inLanguage: 'ja',
+  potentialAction: {
+    '@type': 'SearchAction',
+    target: 'https://indie-game-hub.netlify.app/games?q={search_term_string}',
+    'query-input': 'required name=search_term_string',
+  },
 };
 
 export default function RootLayout({
@@ -31,6 +64,10 @@ export default function RootLayout({
   return (
     <html lang="ja" className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}>
       <body className="min-h-full flex flex-col bg-gray-50 text-gray-900">
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(websiteSchema) }}
+        />
         <KidsModeApplier />
         <DarkModeApplier />
         <Header />

@@ -1,10 +1,36 @@
 import Link from 'next/link';
+import type { Metadata } from 'next';
 import { GameCard } from '@/components/game-card';
 import { notFound } from 'next/navigation';
 import { ArrowLeft, Gamepad2 } from 'lucide-react';
 import { genres, games, gameGenres } from '@/data/games';
 
 export const instant = false;
+
+export async function generateMetadata({
+  params,
+}: {
+  params: Promise<{ slug: string }>;
+}): Promise<Metadata> {
+  const { slug } = await params;
+  const genre = genres.find((g) => g.slug === slug);
+  if (!genre) return {};
+
+  const description = `${genre.description}。${genre.name}ジャンルのブラウザゲームを無料で遊べます。`;
+  return {
+    title: `${genre.name}ゲーム一覧`,
+    description,
+    alternates: { canonical: `/genres/${genre.slug}` },
+    openGraph: {
+      title: `${genre.name}ゲーム一覧｜暇つぶしブラウザゲーム`,
+      description,
+      url: `/genres/${genre.slug}`,
+      siteName: '暇つぶしブラウザゲーム',
+      type: 'website',
+      locale: 'ja_JP',
+    },
+  };
+}
 
 export default async function GenreDetailPage({
   params,

@@ -9,7 +9,7 @@ export default function TermsPage() {
       <section>
         <h2 className="text-xl font-bold text-gray-900 mb-4">1. 規約の適用</h2>
         <p className="text-gray-700 leading-relaxed">
-          本規約は、INDIE GAME HUB（以下「本サイト」）の利用に関する条件を定めるものです。本サイトを利用することにより、本規約に同意したものとみなします。
+          本規約は、暇つぶしブラウザゲーム（以下「本サイト」）の利用に関する条件を定めるものです。本サイトを利用することにより、本規約に同意したものとみなします。
         </p>
       </section>
 

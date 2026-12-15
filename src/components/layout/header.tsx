@@ -2,7 +2,7 @@
 
 import Link from 'next/link';
 import { useState } from 'react';
-import { Menu, X, Search } from 'lucide-react';
+import { Menu, X, Search, Gamepad2 } from 'lucide-react';
 import { KidsToggle } from '@/components/kids-toggle';
 import { DarkToggle } from '@/components/dark-toggle';
 
@@ -31,10 +31,10 @@ export function Header() {
           href="/"
           className="flex items-center gap-2 font-bold text-xl text-gray-900"
         >
-          <div className="w-8 h-8 rounded-lg bg-indigo-600 flex items-center justify-center text-white font-bold">
-            G
+          <div className="w-8 h-8 rounded-lg bg-indigo-600 flex items-center justify-center text-white">
+            <Gamepad2 className="h-5 w-5" />
           </div>
-          <span className="tracking-tight">INDIE GAME HUB</span>
+          <span className="tracking-tight whitespace-nowrap text-lg md:text-xl">暇つぶしブラウザゲーム</span>
         </Link>
 
         {/* Desktop Search */}

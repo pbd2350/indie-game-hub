@@ -42,7 +42,7 @@ export default function SubmitPage() {
             <h1 className="text-3xl font-bold text-gray-900">ゲーム掲載申請</h1>
           </div>
           <p className="text-gray-600">
-            自分のゲームをINDIE GAME HUBに掲載申請できます。<br />
+            自分のゲームを暇つぶしブラウザゲームに掲載申請できます。<br />
             運営者が審査の上、承認された作品のみ公開されます。
           </p>
         </header>

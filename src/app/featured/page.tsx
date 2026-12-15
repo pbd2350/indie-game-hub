@@ -1,10 +1,19 @@
 import Link from 'next/link';
+import type { Metadata } from 'next';
 import { Star } from 'lucide-react';
 import { games } from '@/data/games';
 import { isHonkakuIndie } from '@/lib/game-select';
 
+export const metadata: Metadata = {
+  title: '特集',
+  description: 'テーマ別の無料ブラウザゲーム特集一覧です。診断ゲーム・スマホで遊べるゲーム・本格インディーなどを集めています。',
+  alternates: { canonical: '/featured' },
+};
+
 const honkakuGameCount = games.filter(isHonkakuIndie).length;
 const trendingGameCount = games.filter((g) => g.x_post_url).length;
+const diagnosisGameCount = games.filter((g) => /診断|当てます|年齢|何歳|占い/.test(`${g.title} ${g.description}`)).length;
+const smartphoneGameCount = games.filter((g) => g.platform.includes('スマートフォン')).length;
 
 const collections = [
   {
@@ -30,6 +39,22 @@ const collections = [
     thumbnail_url: 'https://images.unsplash.com/photo-1542751371-adc38448a05e?w=600&auto=format&fit=crop',
     game_count: honkakuGameCount,
     slug: 'honkaku-indie',
+  },
+  {
+    id: '5',
+    title: '診断ゲーム特集',
+    description: '年齢当て・誕生日当て・個性診断など、答えるだけで結果が分かるゲーム',
+    thumbnail_url: 'https://images.unsplash.com/photo-1542751371-adc38448a05e?w=600&auto=format&fit=crop',
+    game_count: diagnosisGameCount,
+    slug: 'diagnosis',
+  },
+  {
+    id: '6',
+    title: 'スマホで遊べる無料ゲーム',
+    description: 'スマートフォンのブラウザでそのまま遊べる作品を集めました',
+    thumbnail_url: 'https://images.unsplash.com/photo-1542751371-adc38448a05e?w=600&auto=format&fit=crop',
+    game_count: smartphoneGameCount,
+    slug: 'smartphone',
   },
 ];
 

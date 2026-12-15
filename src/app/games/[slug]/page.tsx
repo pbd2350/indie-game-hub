@@ -1,5 +1,6 @@
 import Link from 'next/link';
 import type { ReactNode } from 'react';
+import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 import { X, Link as LinkIcon, User } from 'lucide-react';
 import { games, getGameBySlug, getRelatedGames } from '@/data/games';
@@ -79,6 +80,35 @@ export const generateStaticParams = async () => {
   return games.map((game) => ({ slug: game.slug }));
 };
 
+export async function generateMetadata({
+  params,
+}: {
+  params: Promise<{ slug: string }>;
+}): Promise<Metadata> {
+  const { slug } = await params;
+  const game = getGameBySlug(slug);
+  if (!game) return {};
+
+  const description = game.description.slice(0, 120);
+  const isThin = game.description === game.title;
+
+  return {
+    title: game.title,
+    description,
+    alternates: { canonical: `/games/${game.slug}` },
+    // Thin pages (description is only the title repeated) stay out of search results.
+    robots: isThin ? { index: false, follow: true } : undefined,
+    openGraph: {
+      title: `${game.title}｜暇つぶしブラウザゲーム`,
+      description,
+      url: `/games/${game.slug}`,
+      siteName: '暇つぶしブラウザゲーム',
+      type: 'website',
+      locale: 'ja_JP',
+    },
+  };
+}
+
 export default async function GameDetailPage({
   params,
 }: { params: Promise<{ slug: string }> }) {
@@ -89,14 +119,60 @@ export default async function GameDetailPage({
     notFound();
   }
 
-  const relatedGames = getRelatedGames(game.id);
+  const relatedByData = getRelatedGames(game.id);
+  const sameGenreGames = games.filter(
+    (g) => g.id !== game.id && game.genre && g.genre === game.genre && !relatedByData.some((r) => r.slug === g.slug),
+  );
+  const relatedGames = [...relatedByData, ...sameGenreGames].slice(0, 4);
 
   const platformList = game.platform.filter(Boolean);
   const languageList = game.language.filter(Boolean);
 
+  const canonicalUrl = `https://indie-game-hub.netlify.app/games/${game.slug}`;
+  const videoGameSchema = {
+    '@context': 'https://schema.org',
+    '@type': 'VideoGame',
+    name: game.title,
+    description: game.description,
+    url: canonicalUrl,
+    inLanguage: 'ja',
+    ...(game.genre ? { genre: game.genre } : {}),
+    ...(platformList.length > 0 ? { gamePlatform: platformList } : {}),
+    ...(game.developer && game.developer !== '不明'
+      ? { author: { '@type': 'Person', name: game.developer } }
+      : {}),
+    ...(game.price_type === '無料'
+      ? {
+          offers: {
+            '@type': 'Offer',
+            price: 0,
+            priceCurrency: 'JPY',
+            availability: 'https://schema.org/InStock',
+          },
+        }
+      : {}),
+  };
+  const breadcrumbSchema = {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'ホーム', item: 'https://indie-game-hub.netlify.app/' },
+      { '@type': 'ListItem', position: 2, name: 'ゲーム一覧', item: 'https://indie-game-hub.netlify.app/games' },
+      { '@type': 'ListItem', position: 3, name: game.title, item: canonicalUrl },
+    ],
+  };
+
   return (
     <div className="space-y-8">
       <HistoryTracker slug={game.slug} title={game.title} />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(videoGameSchema) }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }}
+      />
       {/* パンくず */}
       <nav className="flex gap-2 text-sm text-gray-500">
         <Link href="/" className="hover:text-gray-700">

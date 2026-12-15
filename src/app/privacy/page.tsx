@@ -9,7 +9,7 @@ export default function PrivacyPage() {
       <section>
         <h2 className="text-xl font-bold text-gray-900 mb-4">1. 収集する情報</h2>
         <p className="text-gray-700 leading-relaxed">
-          INDIE GAME HUBでは、掲載申請フォームおよびお問い合わせフォームにおいて、以下の情報を収集する場合があります。
+          暇つぶしブラウザゲームでは、掲載申請フォームおよびお問い合わせフォームにおいて、以下の情報を収集する場合があります。
         </p>
         <ul className="list-disc pl-6 text-gray-700 space-y-2 mt-3">
           <li>ゲームタイトル、制作者名、公式URL、ゲームの説明</li>

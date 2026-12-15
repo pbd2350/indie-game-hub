@@ -1,7 +1,15 @@
+import type { Metadata } from 'next';
 import { games } from '@/data/games';
 import { GameCard } from '@/components/game-card';
 import { KidsToggle } from '@/components/kids-toggle';
 import { isKidSuitable } from '@/lib/game-select';
+
+export const metadata: Metadata = {
+  title: '小学生におすすめの無料ゲーム',
+  description:
+    'ホラーなどの大人向け作品を除き、公式サイトへのリンクとゲームの説明があるブラウザゲームを集めた、小学生向けのおすすめページです。',
+  alternates: { canonical: '/kids' },
+};
 
 export default function KidsPage() {
   const kidGames = games.filter(isKidSuitable);

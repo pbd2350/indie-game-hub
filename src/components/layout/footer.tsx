@@ -2,6 +2,7 @@
 
 import Link from 'next/link';
 import { useSyncExternalStore } from 'react';
+import { Gamepad2 } from 'lucide-react';
 
 const emptySubscribe = () => () => {};
 
@@ -17,11 +18,11 @@ export function Footer() {
         <div className="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-5 gap-8 mb-12">
           <div className="col-span-2 md:col-span-1">
             <div className="flex items-center gap-2 mb-4">
-              <div className="w-6 h-6 rounded bg-indigo-500 flex items-center justify-center text-white font-bold">
-                G
+              <div className="w-6 h-6 rounded bg-indigo-500 flex items-center justify-center text-white">
+                <Gamepad2 className="h-4 w-4" />
               </div>
               <span className="font-bold text-white text-lg tracking-tight">
-                INDIE GAME HUB
+                暇つぶしブラウザゲーム
               </span>
             </div>
             <p className="text-sm text-gray-400 max-w-xs">
@@ -131,7 +132,7 @@ export function Footer() {
 
         <div className="border-t border-gray-800 pt-8 flex flex-col md:flex-row justify-between items-center gap-4">
           <p className="text-xs text-gray-500">
-            © {year} INDIE GAME HUB
+            © {year} 暇つぶしブラウザゲーム
           </p>
           <div className="flex gap-4 text-xs text-gray-500">
             <span>ゲームの著作権は各制作者に帰属します。</span>

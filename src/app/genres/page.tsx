@@ -1,5 +1,12 @@
 import Link from 'next/link';
+import type { Metadata } from 'next';
 import { LayoutList, Gamepad2 } from 'lucide-react';
+
+export const metadata: Metadata = {
+  title: 'ジャンル一覧',
+  description: 'アクション・パズル・謎解きなど、ジャンル別に無料ブラウザゲームを探せる一覧ページです。',
+  alternates: { canonical: '/genres' },
+};
 
 const genres = [
   { name: 'アクション', slug: 'action', count: 12 },

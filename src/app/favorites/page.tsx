@@ -1,5 +1,11 @@
+import type { Metadata } from 'next';
 import { games } from '@/data/games';
 import { MyGamesPageList } from '@/components/my-games-list';
+
+export const metadata: Metadata = {
+  title: 'お気に入り',
+  robots: { index: false, follow: false },
+};
 
 export default function FavoritesPage() {
   return (

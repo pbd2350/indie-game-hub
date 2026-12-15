@@ -20,11 +20,10 @@ export default function Home() {
         <div className="absolute inset-0 opacity-20 bg-[url('https://images.unsplash.com/photo-1542751371-adc38448a05e?w=1920&q=80')] bg-cover bg-center" />
         <div className="relative z-10 max-w-4xl mx-auto">
           <h1 className="text-3xl md:text-4xl lg:text-5xl font-bold leading-tight mb-6 [text-wrap:balance]">
-            まだ知らない、おもしろいゲームに出会おう。
+            暇つぶしにぴったりな無料ブラウザゲーム集
           </h1>
           <p className="text-lg md:text-xl text-indigo-100 mb-8 max-w-xl">
-            日本の個人・小規模チームが制作したブラウザゲームを集めた発見サイト。
-            制作者の公式サイトで気軽に遊べます。
+            まだ知らない、おもしろいゲームに出会おう。日本の個人・小規模チームが制作したブラウザゲームを集め、制作者の公式サイトで気軽に遊べます。
           </p>
           <form action="/games" method="get" className="flex flex-col sm:flex-row gap-4">
             <input

@@ -1,5 +1,12 @@
+import type { Metadata } from 'next';
 import { games } from '@/data/games';
 import { GameCard } from '@/components/game-card';
+
+export const metadata: Metadata = {
+  title: 'Xで話題になったゲーム',
+  description: '制作者の告知投稿（XポストURL）が確認できた無料ブラウザゲームを集めた特集です。',
+  alternates: { canonical: '/featured/trending-on-x' },
+};
 
 export default function TrendingOnXPage() {
   const trendingGames = games

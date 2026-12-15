@@ -21,7 +21,7 @@ export function ShareButtons({ title, slug }: { title: string; slug: string }) {
 
   const path = `/games/${slug}`;
   const url = origin ? `${origin}${path}` : path;
-  const shareText = `「${title}」をINDIE GAME HUBで紹介`;
+  const shareText = `「${title}」を暇つぶしブラウザゲームで紹介`;
   const encodedUrl = encodeURIComponent(url);
   const encodedText = encodeURIComponent(shareText);
 

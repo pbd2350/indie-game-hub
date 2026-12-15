@@ -1,7 +1,14 @@
 import Link from 'next/link';
-import { GameCard } from '@/components/game-card';
+import type { Metadata } from 'next';
+import { GameTile } from '@/components/game-tile';
 import { Trophy, ArrowRight } from 'lucide-react';
 import { games } from '@/data/games';
+
+export const metadata: Metadata = {
+  title: '人気ランキング',
+  description: '暇つぶしブラウザゲームの人気ランキングです。',
+  alternates: { canonical: '/ranking' },
+};
 
 const popularGames = games.slice(0, 10);
 
@@ -33,11 +40,7 @@ export default function RankingPage() {
                 #{i + 1}
               </span>
               <div className="relative w-20 h-12 flex-shrink-0 bg-gray-100 rounded overflow-hidden">
-                <img
-                  src={game.thumbnail_url}
-                  alt={game.title}
-                  className="w-full h-full object-cover"
-                />
+                <GameTile game={game} variant="card" />
               </div>
               <div className="flex-1 min-w-0">
                 <h3 className="font-bold text-gray-900 leading-tight">{game.title}</h3>

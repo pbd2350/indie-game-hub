@@ -4,7 +4,7 @@ export default function AboutPage() {
       <header>
         <h1 className="text-3xl font-bold text-gray-900">サイトについて</h1>
         <p className="text-gray-600 mt-2">
-          INDIE GAME HUBは、日本の個人・小規模チームが制作したブラウザゲームを集めた発見サイトです。
+          暇つぶしブラウザゲームは、日本の個人・小規模チームが制作したブラウザゲームを集めた発見サイトです。
         </p>
       </header>
 

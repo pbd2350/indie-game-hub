@@ -41,7 +41,7 @@ export default function AdminLoginPage() {
               <Shield className="w-6 h-6 text-white" />
             </div>
             <h2 className="text-2xl font-bold text-gray-900">管理者ログイン</h2>
-            <p className="text-gray-600 text-sm mt-2">INDIE GAME HUB 管理画面</p>
+            <p className="text-gray-600 text-sm mt-2">暇つぶしブラウザゲーム 管理画面</p>
           </div>
 
           {error && (

@@ -1,6 +1,13 @@
+import type { Metadata } from 'next';
 import { games } from '@/data/games';
 import { GameCard } from '@/components/game-card';
 import { isHonkakuIndie } from '@/lib/game-select';
+
+export const metadata: Metadata = {
+  title: '本格インディー特集',
+  description: 'シミュレーション／RPG／シューティングから作り込みのある個人制作ゲームを集めた特集です。',
+  alternates: { canonical: '/featured/honkaku-indie' },
+};
 
 export default function HonkakuIndiePage() {
   const honkakuGames = games.filter(isHonkakuIndie);

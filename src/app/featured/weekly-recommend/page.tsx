@@ -1,5 +1,12 @@
+import type { Metadata } from 'next';
 import { games } from '@/data/games';
 import { GameCard } from '@/components/game-card';
+
+export const metadata: Metadata = {
+  title: '今週のおすすめ',
+  description: '最近掲載された無料ブラウザゲームから、掲載日が新しい順に10件を選んだ特集です。',
+  alternates: { canonical: '/featured/weekly-recommend' },
+};
 
 export default function WeeklyRecommendPage() {
   const weeklyGames = [...games]

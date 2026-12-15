@@ -1,7 +1,14 @@
 import Link from 'next/link';
+import type { Metadata } from 'next';
 import { GameCard } from '@/components/game-card';
-import { Sparkles, ArrowRight } from 'lucide-react';
+import { Sparkles } from 'lucide-react';
 import { games } from '@/data/games';
+
+export const metadata: Metadata = {
+  title: '新着ゲーム',
+  description: '最近掲載された無料ブラウザゲームの一覧です。',
+  alternates: { canonical: '/new' },
+};
 
 const newGames = games.filter((g) => g.is_new);
 
