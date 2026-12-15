@@ -4,7 +4,8 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
-    "build": "next build",
+    "validate": "node scripts/validate-games.mjs",
+    "build": "node scripts/validate-games.mjs && next build",
     "start": "next start",
     "lint": "eslint"
   },

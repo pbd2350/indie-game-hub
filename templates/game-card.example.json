@@ -1,0 +1,14 @@
+{
+  "_notes": "Copy this ONE object to the END of the games array in src/data/games.json, fill the required fields, delete this _notes key in your copy, then run: npm run validate",
+  "id": "202",
+  "title": "（ここにゲーム名）",
+  "slug": "example-game-slug",
+  "description": "一言で分かるゲームの説明（必須・タイトルとは変える）",
+  "developer": "制作者名",
+  "developer_x": "@x_handle",
+  "official_url": "https://example.com/game/",
+  "genre": "パズル",
+  "controls": "マウス / タッチ",
+  "x_post_url": null,
+  "detail_description": "（任意）省略時は description から自動生成されます。詳しい紹介文を書きたい場合のみ入れてください。"
+}
