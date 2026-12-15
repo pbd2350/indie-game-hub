@@ -1873,9 +1873,1752 @@ export const genres: Genre[] = [
 ];
 
 export const games: GameCard[] = [
-  // 1. 遊んだゲームで年齢がバレる！？
+  // 1. 推し履歴書分析
   {
     id: '1',
+    title: '推し履歴書分析',
+    slug: 'new-game-126',
+    description: '推し履歴書分析',
+    official_url: '',
+    developer: '不明',
+    developer_x: '',
+    genre: 'その他',
+    platform: ['PC', 'スマートフォン'],
+    price_type: '無料',
+    likes: null,
+    x_post_url: null,
+    thumbnail_url: 'https://images.unsplash.com/photo-1550684838-f340895590a8?w=800&auto=format&fit=crop',
+    controls: 'マウス / タッチ',
+    is_featured: false,
+    is_new: true,
+    published_at: '2026-12-10T00:00:00Z',
+    related_games: [],
+  },
+  // 2. 好きシチュまとメーカー
+  {
+    id: '2',
+    title: '好きシチュまとメーカー',
+    slug: 'new-game-127',
+    description: '好きシチュまとメーカー',
+    official_url: 'https://sukisityu.pages.dev/',
+    developer: 'スギ茶',
+    developer_x: 'sugi_tea_sugi',
+    genre: 'その他',
+    platform: ['PC', 'スマートフォン'],
+    price_type: '無料',
+    likes: null,
+    x_post_url: 'https://x.com/sugi_tea_sugi/status/2130997834405335298',
+    thumbnail_url: 'https://images.unsplash.com/photo-1550684838-f340895590a8?w=800&auto=format&fit=crop',
+    controls: 'マウス / タッチ',
+    is_featured: false,
+    is_new: true,
+    published_at: '2026-12-10T00:00:00Z',
+    related_games: [],
+  },
+  // 3. ゆびきり
+  {
+    id: '3',
+    title: 'ゆびきり',
+    slug: 'new-game-128',
+    description: 'ゆびきり',
+    official_url: '',
+    developer: '不明',
+    developer_x: '',
+    genre: 'その他',
+    platform: ['PC', 'スマートフォン'],
+    price_type: '無料',
+    likes: null,
+    x_post_url: null,
+    thumbnail_url: 'https://images.unsplash.com/photo-1550684838-f340895590a8?w=800&auto=format&fit=crop',
+    controls: 'マウス / タッチ',
+    is_featured: false,
+    is_new: true,
+    published_at: '2026-12-10T00:00:00Z',
+    related_games: [],
+  },
+  // 4. おべんとうシミュレーター
+  {
+    id: '4',
+    title: 'おべんとうシミュレーター',
+    slug: 'new-game-129',
+    description: 'おべんとうシミュレーター',
+    official_url: 'https://bentosimulator.kosukuma.com/',
+    developer: 'すのはら',
+    developer_x: 'sunohara_kos',
+    genre: 'その他',
+    platform: ['PC', 'スマートフォン'],
+    price_type: '無料',
+    likes: null,
+    x_post_url: 'https://x.com/sunohara_kos/status/2131660465256415688',
+    thumbnail_url: 'https://images.unsplash.com/photo-1550684838-f340895590a8?w=800&auto=format&fit=crop',
+    controls: 'マウス / タッチ',
+    is_featured: false,
+    is_new: true,
+    published_at: '2026-12-10T00:00:00Z',
+    related_games: [],
+  },
+  // 5. おえかき花火シミュレーター
+  {
+    id: '5',
+    title: 'おえかき花火シミュレーター',
+    slug: 'new-game-130',
+    description: 'おえかき花火シミュレーター',
+    official_url: 'https://fireworkssimulator.kosukuma.com/',
+    developer: 'すのはら',
+    developer_x: 'sunohara_kos',
+    genre: 'その他',
+    platform: ['PC', 'スマートフォン'],
+    price_type: '無料',
+    likes: null,
+    x_post_url: 'https://x.com/sunohara_kos/status/2131324049955680535',
+    thumbnail_url: 'https://images.unsplash.com/photo-1550684838-f340895590a8?w=800&auto=format&fit=crop',
+    controls: 'マウス / タッチ',
+    is_featured: false,
+    is_new: true,
+    published_at: '2026-12-10T00:00:00Z',
+    related_games: [],
+  },
+  // 6. 走り屋ハム
+  {
+    id: '6',
+    title: '走り屋ハム',
+    slug: 'new-game-131',
+    description: '走り屋ハム',
+    official_url: 'https://keifurukawafunnych.com/games/bakusou-hamster/',
+    developer: 'ふるかわけい',
+    developer_x: 'furukawakeigame',
+    genre: 'その他',
+    platform: ['PC', 'スマートフォン'],
+    price_type: '無料',
+    likes: null,
+    x_post_url: 'https://x.com/furukawakeigame/status/2132399193025384740',
+    thumbnail_url: 'https://images.unsplash.com/photo-1550684838-f340895590a8?w=800&auto=format&fit=crop',
+    controls: 'マウス / タッチ',
+    is_featured: false,
+    is_new: true,
+    published_at: '2026-12-10T00:00:00Z',
+    related_games: [],
+  },
+  // 7. 炙りブリュレ
+  {
+    id: '7',
+    title: '炙りブリュレ',
+    slug: 'new-game-132',
+    description: '炙りブリュレ',
+    official_url: 'https://hakairyuousinn.com/games/aburi-brulee/',
+    developer: 'Hakai Games',
+    developer_x: '',
+    genre: 'その他',
+    platform: ['PC', 'スマートフォン'],
+    price_type: '無料',
+    likes: null,
+    x_post_url: null,
+    thumbnail_url: 'https://images.unsplash.com/photo-1550684838-f340895590a8?w=800&auto=format&fit=crop',
+    controls: 'マウス / タッチ',
+    is_featured: false,
+    is_new: true,
+    published_at: '2026-12-10T00:00:00Z',
+    related_games: [],
+  },
+  // 8. なちゃっと水族館
+  {
+    id: '8',
+    title: 'なちゃっと水族館',
+    slug: 'new-game-133',
+    description: 'なちゃっと水族館',
+    official_url: 'https://cda-social.github.io/aquarium/',
+    developer: 'なちゃっと',
+    developer_x: 'nachat_dayo',
+    genre: 'その他',
+    platform: ['PC', 'スマートフォン'],
+    price_type: '無料',
+    likes: null,
+    x_post_url: 'https://x.com/nachat_dayo/status/2131971671066280271',
+    thumbnail_url: 'https://images.unsplash.com/photo-1550684838-f340895590a8?w=800&auto=format&fit=crop',
+    controls: 'マウス / タッチ',
+    is_featured: false,
+    is_new: true,
+    published_at: '2026-12-10T00:00:00Z',
+    related_games: [],
+  },
+  // 9. 深夜のコンビニで年齢確認
+  {
+    id: '9',
+    title: '深夜のコンビニで年齢確認',
+    slug: 'new-game-134',
+    description: '深夜のコンビニで年齢確認',
+    official_url: 'https://tom3games.com/play/age-check/',
+    developer: 'とも（@ktomo_dev）',
+    developer_x: 'ktomo_dev',
+    genre: 'その他',
+    platform: ['PC', 'スマートフォン'],
+    price_type: '無料',
+    likes: null,
+    x_post_url: null,
+    thumbnail_url: 'https://images.unsplash.com/photo-1550684838-f340895590a8?w=800&auto=format&fit=crop',
+    controls: 'マウス / タッチ',
+    is_featured: false,
+    is_new: true,
+    published_at: '2026-12-10T00:00:00Z',
+    related_games: [],
+  },
+  // 10. この一打、どこまで飛ぶ？
+  {
+    id: '10',
+    title: 'この一打、どこまで飛ぶ？',
+    slug: 'new-game-135',
+    description: 'この一打、どこまで飛ぶ？',
+    official_url: 'https://play.mk-lab.app/ichida/',
+    developer: 'ユウ（@yuaitech）',
+    developer_x: 'yuaitech',
+    genre: 'その他',
+    platform: ['PC', 'スマートフォン'],
+    price_type: '無料',
+    likes: null,
+    x_post_url: null,
+    thumbnail_url: 'https://images.unsplash.com/photo-1550684838-f340895590a8?w=800&auto=format&fit=crop',
+    controls: 'マウス / タッチ',
+    is_featured: false,
+    is_new: true,
+    published_at: '2026-12-10T00:00:00Z',
+    related_games: [],
+  },
+  // 11. Shuto Edenfall
+  {
+    id: '11',
+    title: 'Shuto Edenfall',
+    slug: 'new-game-136',
+    description: 'Shuto Edenfall',
+    official_url: 'https://shuto-edenfall.tokengremlin.chatgpt.site/',
+    developer: 'Token Gremlin',
+    developer_x: 'TokenGremlin',
+    genre: 'その他',
+    platform: ['PC', 'スマートフォン'],
+    price_type: '無料',
+    likes: null,
+    x_post_url: 'https://x.com/TokenGremlin/status/2132062028676112460',
+    thumbnail_url: 'https://images.unsplash.com/photo-1550684838-f340895590a8?w=800&auto=format&fit=crop',
+    controls: 'マウス / タッチ',
+    is_featured: false,
+    is_new: true,
+    published_at: '2026-12-10T00:00:00Z',
+    related_games: [],
+  },
+  // 12. HOLLOW WAKE 2.0
+  {
+    id: '12',
+    title: 'HOLLOW WAKE 2.0',
+    slug: 'new-game-137',
+    description: 'HOLLOW WAKE 2.0',
+    official_url: 'https://hollow-wake.tokengremlin.chatgpt.site/',
+    developer: 'Token Gremlin',
+    developer_x: 'TokenGremlin',
+    genre: 'その他',
+    platform: ['PC', 'スマートフォン'],
+    price_type: '無料',
+    likes: null,
+    x_post_url: 'https://x.com/TokenGremlin/status/2132350678731215344',
+    thumbnail_url: 'https://images.unsplash.com/photo-1550684838-f340895590a8?w=800&auto=format&fit=crop',
+    controls: 'マウス / タッチ',
+    is_featured: false,
+    is_new: true,
+    published_at: '2026-12-10T00:00:00Z',
+    related_games: [],
+  },
+  // 13. 長風（Changfeng）
+  {
+    id: '13',
+    title: '長風（Changfeng）',
+    slug: 'new-game-138',
+    description: '長風（Changfeng）',
+    official_url: 'https://changfeng-guizang.op7418.chatgpt.site/',
+    developer: '歸藏（@op7418）',
+    developer_x: 'op7418',
+    genre: 'その他',
+    platform: ['PC', 'スマートフォン'],
+    price_type: '無料',
+    likes: null,
+    x_post_url: null,
+    thumbnail_url: 'https://images.unsplash.com/photo-1550684838-f340895590a8?w=800&auto=format&fit=crop',
+    controls: 'マウス / タッチ',
+    is_featured: false,
+    is_new: true,
+    published_at: '2026-12-10T00:00:00Z',
+    related_games: [],
+  },
+  // 14. xQc Swarm
+  {
+    id: '14',
+    title: 'xQc Swarm',
+    slug: 'new-game-139',
+    description: 'xQc Swarm',
+    official_url: 'https://www.spawn.co/@sterlingcrispin/xqc-swarm',
+    developer: 'Sterling Crispin',
+    developer_x: '',
+    genre: 'その他',
+    platform: ['PC', 'スマートフォン'],
+    price_type: '無料',
+    likes: null,
+    x_post_url: null,
+    thumbnail_url: 'https://images.unsplash.com/photo-1550684838-f340895590a8?w=800&auto=format&fit=crop',
+    controls: 'マウス / タッチ',
+    is_featured: false,
+    is_new: true,
+    published_at: '2026-12-10T00:00:00Z',
+    related_games: [],
+  },
+  // 15. Asgard Flying Sim
+  {
+    id: '15',
+    title: 'Asgard Flying Sim',
+    slug: 'new-game-140',
+    description: 'Asgard Flying Sim',
+    official_url: 'https://app.usecrayon.ai/play/f4568d04-8de3-4553-b925-be558373ecc0',
+    developer: 'Aniket J（@aniketjart）',
+    developer_x: 'aniketjart',
+    genre: 'その他',
+    platform: ['PC', 'スマートフォン'],
+    price_type: '無料',
+    likes: null,
+    x_post_url: 'https://x.com/aniketjart/status/2132272999688737101',
+    thumbnail_url: 'https://images.unsplash.com/photo-1550684838-f340895590a8?w=800&auto=format&fit=crop',
+    controls: 'マウス / タッチ',
+    is_featured: false,
+    is_new: true,
+    published_at: '2026-12-10T00:00:00Z',
+    related_games: [],
+  },
+  // 16. Diablo風ゲーム
+  {
+    id: '16',
+    title: 'Diablo風ゲーム',
+    slug: 'new-game-141',
+    description: 'Diablo風ゲーム',
+    official_url: '',
+    developer: '不明',
+    developer_x: '',
+    genre: 'その他',
+    platform: ['PC', 'スマートフォン'],
+    price_type: '無料',
+    likes: null,
+    x_post_url: null,
+    thumbnail_url: 'https://images.unsplash.com/photo-1550684838-f340895590a8?w=800&auto=format&fit=crop',
+    controls: 'マウス / タッチ',
+    is_featured: false,
+    is_new: true,
+    published_at: '2026-12-10T00:00:00Z',
+    related_games: [],
+  },
+  // 17. リノカのピンボール
+  {
+    id: '17',
+    title: 'リノカのピンボール',
+    slug: 'new-game-142',
+    description: 'リノカのピンボール',
+    official_url: '',
+    developer: 'いりやん',
+    developer_x: '',
+    genre: 'その他',
+    platform: ['PC', 'スマートフォン'],
+    price_type: '無料',
+    likes: null,
+    x_post_url: null,
+    thumbnail_url: 'https://images.unsplash.com/photo-1550684838-f340895590a8?w=800&auto=format&fit=crop',
+    controls: 'マウス / タッチ',
+    is_featured: false,
+    is_new: true,
+    published_at: '2026-12-10T00:00:00Z',
+    related_games: [],
+  },
+  // 18. ネオンストライク
+  {
+    id: '18',
+    title: 'ネオンストライク',
+    slug: 'new-game-143',
+    description: 'ネオンストライク',
+    official_url: '',
+    developer: 'アソビノタネ',
+    developer_x: '',
+    genre: 'その他',
+    platform: ['PC', 'スマートフォン'],
+    price_type: '無料',
+    likes: null,
+    x_post_url: null,
+    thumbnail_url: 'https://images.unsplash.com/photo-1550684838-f340895590a8?w=800&auto=format&fit=crop',
+    controls: 'マウス / タッチ',
+    is_featured: false,
+    is_new: true,
+    published_at: '2026-12-10T00:00:00Z',
+    related_games: [],
+  },
+  // 19. MUSIC VIBES
+  {
+    id: '19',
+    title: 'MUSIC VIBES',
+    slug: 'new-game-144',
+    description: 'MUSIC VIBES',
+    official_url: '',
+    developer: 'ちくわ',
+    developer_x: '',
+    genre: 'その他',
+    platform: ['PC', 'スマートフォン'],
+    price_type: '無料',
+    likes: null,
+    x_post_url: null,
+    thumbnail_url: 'https://images.unsplash.com/photo-1550684838-f340895590a8?w=800&auto=format&fit=crop',
+    controls: 'マウス / タッチ',
+    is_featured: false,
+    is_new: true,
+    published_at: '2026-12-10T00:00:00Z',
+    related_games: [],
+  },
+  // 20. あきたかた焼きゲーム ～重ね焼きの陣～
+  {
+    id: '20',
+    title: 'あきたかた焼きゲーム ～重ね焼きの陣～',
+    slug: 'new-game-145',
+    description: 'あきたかた焼きゲーム ～重ね焼きの陣～',
+    official_url: '',
+    developer: 'Mindwood',
+    developer_x: '',
+    genre: 'その他',
+    platform: ['PC', 'スマートフォン'],
+    price_type: '無料',
+    likes: null,
+    x_post_url: null,
+    thumbnail_url: 'https://images.unsplash.com/photo-1550684838-f340895590a8?w=800&auto=format&fit=crop',
+    controls: 'マウス / タッチ',
+    is_featured: false,
+    is_new: true,
+    published_at: '2026-12-10T00:00:00Z',
+    related_games: [],
+  },
+  // 21. スキー（白嶺）
+  {
+    id: '21',
+    title: 'スキー（白嶺）',
+    slug: 'new-game-146',
+    description: 'スキー（白嶺）',
+    official_url: 'https://ais-skitrial.pages.dev/?lang=ja',
+    developer: 'アイのゲーム',
+    developer_x: '',
+    genre: 'その他',
+    platform: ['PC', 'スマートフォン'],
+    price_type: '無料',
+    likes: null,
+    x_post_url: null,
+    thumbnail_url: 'https://images.unsplash.com/photo-1550684838-f340895590a8?w=800&auto=format&fit=crop',
+    controls: 'マウス / タッチ',
+    is_featured: false,
+    is_new: true,
+    published_at: '2026-12-10T00:00:00Z',
+    related_games: [],
+  },
+  // 22. 彼女達のダイスパズル
+  {
+    id: '22',
+    title: '彼女達のダイスパズル',
+    slug: 'new-game-147',
+    description: '彼女達のダイスパズル',
+    official_url: 'https://kikilogita0625.com/dice-puzzle/',
+    developer: '○○な彼女達',
+    developer_x: '',
+    genre: 'その他',
+    platform: ['PC', 'スマートフォン'],
+    price_type: '無料',
+    likes: null,
+    x_post_url: null,
+    thumbnail_url: 'https://images.unsplash.com/photo-1550684838-f340895590a8?w=800&auto=format&fit=crop',
+    controls: 'マウス / タッチ',
+    is_featured: false,
+    is_new: true,
+    published_at: '2026-12-10T00:00:00Z',
+    related_games: [],
+  },
+  // 23. 戦国萌えサバイバル・天下統一
+  {
+    id: '23',
+    title: '戦国萌えサバイバル・天下統一',
+    slug: 'new-game-148',
+    description: '戦国萌えサバイバル・天下統一',
+    official_url: '',
+    developer: 'hanyu',
+    developer_x: '',
+    genre: 'その他',
+    platform: ['PC', 'スマートフォン'],
+    price_type: '無料',
+    likes: null,
+    x_post_url: null,
+    thumbnail_url: 'https://images.unsplash.com/photo-1550684838-f340895590a8?w=800&auto=format&fit=crop',
+    controls: 'マウス / タッチ',
+    is_featured: false,
+    is_new: true,
+    published_at: '2026-12-10T00:00:00Z',
+    related_games: [],
+  },
+  // 24. あすなろ探偵事務所 〜いつものAIと〜
+  {
+    id: '24',
+    title: 'あすなろ探偵事務所 〜いつものAIと〜',
+    slug: 'new-game-149',
+    description: 'あすなろ探偵事務所 〜いつものAIと〜',
+    official_url: 'https://asunaro-game.mizuiromoon.com/',
+    developer: 'まっぴー',
+    developer_x: '',
+    genre: 'その他',
+    platform: ['PC', 'スマートフォン'],
+    price_type: '無料',
+    likes: null,
+    x_post_url: null,
+    thumbnail_url: 'https://images.unsplash.com/photo-1550684838-f340895590a8?w=800&auto=format&fit=crop',
+    controls: 'マウス / タッチ',
+    is_featured: false,
+    is_new: true,
+    published_at: '2026-12-10T00:00:00Z',
+    related_games: [],
+  },
+  // 25. ビビタイル2048
+  {
+    id: '25',
+    title: 'ビビタイル2048',
+    slug: 'new-game-150',
+    description: 'ビビタイル2048',
+    official_url: '',
+    developer: 'Lanzesingularity',
+    developer_x: '',
+    genre: 'その他',
+    platform: ['PC', 'スマートフォン'],
+    price_type: '無料',
+    likes: null,
+    x_post_url: null,
+    thumbnail_url: 'https://images.unsplash.com/photo-1550684838-f340895590a8?w=800&auto=format&fit=crop',
+    controls: 'マウス / タッチ',
+    is_featured: false,
+    is_new: true,
+    published_at: '2026-12-10T00:00:00Z',
+    related_games: [],
+  },
+  // 26. Project Bunkie Bye
+  {
+    id: '26',
+    title: 'Project Bunkie Bye',
+    slug: 'new-game-151',
+    description: 'Project Bunkie Bye',
+    official_url: 'https://store.epicgames.com/p/project-bunkie-bye-0f71df',
+    developer: 'Bunkie Bye Studio',
+    developer_x: '',
+    genre: 'その他',
+    platform: ['PC', 'スマートフォン'],
+    price_type: '無料',
+    likes: null,
+    x_post_url: null,
+    thumbnail_url: 'https://images.unsplash.com/photo-1550684838-f340895590a8?w=800&auto=format&fit=crop',
+    controls: 'マウス / タッチ',
+    is_featured: false,
+    is_new: true,
+    published_at: '2026-12-10T00:00:00Z',
+    related_games: [],
+  },
+  // 27. エレメンタス -六色の塔-（体験版）
+  {
+    id: '27',
+    title: 'エレメンタス -六色の塔-（体験版）',
+    slug: 'new-game-152',
+    description: 'エレメンタス -六色の塔-（体験版）',
+    official_url: 'https://acs-developer.itch.io/elementus',
+    developer: 'ACS Developer',
+    developer_x: '',
+    genre: 'その他',
+    platform: ['PC', 'スマートフォン'],
+    price_type: '無料',
+    likes: null,
+    x_post_url: null,
+    thumbnail_url: 'https://images.unsplash.com/photo-1550684838-f340895590a8?w=800&auto=format&fit=crop',
+    controls: 'マウス / タッチ',
+    is_featured: false,
+    is_new: true,
+    published_at: '2026-12-10T00:00:00Z',
+    related_games: [],
+  },
+  // 28. AIと弓道対戦
+  {
+    id: '28',
+    title: 'AIと弓道対戦',
+    slug: 'new-game-153',
+    description: 'AIと弓道対戦',
+    official_url: '',
+    developer: '不明',
+    developer_x: '',
+    genre: 'その他',
+    platform: ['PC', 'スマートフォン'],
+    price_type: '無料',
+    likes: null,
+    x_post_url: null,
+    thumbnail_url: 'https://images.unsplash.com/photo-1550684838-f340895590a8?w=800&auto=format&fit=crop',
+    controls: 'マウス / タッチ',
+    is_featured: false,
+    is_new: true,
+    published_at: '2026-12-10T00:00:00Z',
+    related_games: [],
+  },
+  // 29. いいえを押したら
+  {
+    id: '29',
+    title: 'いいえを押したら',
+    slug: 'new-game-154',
+    description: 'いいえを押したら',
+    official_url: '',
+    developer: 'スタッフ青',
+    developer_x: '',
+    genre: 'その他',
+    platform: ['PC', 'スマートフォン'],
+    price_type: '無料',
+    likes: null,
+    x_post_url: null,
+    thumbnail_url: 'https://images.unsplash.com/photo-1550684838-f340895590a8?w=800&auto=format&fit=crop',
+    controls: 'マウス / タッチ',
+    is_featured: false,
+    is_new: true,
+    published_at: '2026-12-10T00:00:00Z',
+    related_games: [],
+  },
+  // 30. ウミガメのスープ
+  {
+    id: '30',
+    title: 'ウミガメのスープ',
+    slug: 'new-game-155',
+    description: 'ウミガメのスープ',
+    official_url: '',
+    developer: 'yuki lab',
+    developer_x: '',
+    genre: 'その他',
+    platform: ['PC', 'スマートフォン'],
+    price_type: '無料',
+    likes: null,
+    x_post_url: null,
+    thumbnail_url: 'https://images.unsplash.com/photo-1550684838-f340895590a8?w=800&auto=format&fit=crop',
+    controls: 'マウス / タッチ',
+    is_featured: false,
+    is_new: true,
+    published_at: '2026-12-10T00:00:00Z',
+    related_games: [],
+  },
+  // 31. 奏汰にちょっかい
+  {
+    id: '31',
+    title: '奏汰にちょっかい',
+    slug: 'new-game-156',
+    description: '奏汰にちょっかい',
+    official_url: '',
+    developer: '須戸コウ',
+    developer_x: '',
+    genre: 'その他',
+    platform: ['PC', 'スマートフォン'],
+    price_type: '無料',
+    likes: null,
+    x_post_url: null,
+    thumbnail_url: 'https://images.unsplash.com/photo-1550684838-f340895590a8?w=800&auto=format&fit=crop',
+    controls: 'マウス / タッチ',
+    is_featured: false,
+    is_new: true,
+    published_at: '2026-12-10T00:00:00Z',
+    related_games: [],
+  },
+  // 32. 矢じるしの迷宮
+  {
+    id: '32',
+    title: '矢じるしの迷宮',
+    slug: 'new-game-157',
+    description: '矢じるしの迷宮',
+    official_url: '',
+    developer: 'あそびの冒険広場',
+    developer_x: '',
+    genre: 'その他',
+    platform: ['PC', 'スマートフォン'],
+    price_type: '無料',
+    likes: null,
+    x_post_url: null,
+    thumbnail_url: 'https://images.unsplash.com/photo-1550684838-f340895590a8?w=800&auto=format&fit=crop',
+    controls: 'マウス / タッチ',
+    is_featured: false,
+    is_new: true,
+    published_at: '2026-12-10T00:00:00Z',
+    related_games: [],
+  },
+  // 33. 千年つなぐ
+  {
+    id: '33',
+    title: '千年つなぐ',
+    slug: 'new-game-158',
+    description: '千年つなぐ',
+    official_url: 'https://sennen-tsunagu.pages.dev/',
+    developer: '検算ニッポン',
+    developer_x: '',
+    genre: 'その他',
+    platform: ['PC', 'スマートフォン'],
+    price_type: '無料',
+    likes: null,
+    x_post_url: null,
+    thumbnail_url: 'https://images.unsplash.com/photo-1550684838-f340895590a8?w=800&auto=format&fit=crop',
+    controls: 'マウス / タッチ',
+    is_featured: false,
+    is_new: true,
+    published_at: '2026-12-10T00:00:00Z',
+    related_games: [],
+  },
+  // 34. だし巻き
+  {
+    id: '34',
+    title: 'だし巻き',
+    slug: 'new-game-159',
+    description: 'だし巻き',
+    official_url: 'https://waqk.jp/dashimaki/',
+    developer: 'WAQK',
+    developer_x: '',
+    genre: 'その他',
+    platform: ['PC', 'スマートフォン'],
+    price_type: '無料',
+    likes: null,
+    x_post_url: null,
+    thumbnail_url: 'https://images.unsplash.com/photo-1550684838-f340895590a8?w=800&auto=format&fit=crop',
+    controls: 'マウス / タッチ',
+    is_featured: false,
+    is_new: true,
+    published_at: '2026-12-10T00:00:00Z',
+    related_games: [],
+  },
+  // 35. こころの余韻診断
+  {
+    id: '35',
+    title: 'こころの余韻診断',
+    slug: 'new-game-160',
+    description: 'こころの余韻診断',
+    official_url: 'https://migiwa-hospital.pages.dev/',
+    developer: '未確認',
+    developer_x: '',
+    genre: 'その他',
+    platform: ['PC', 'スマートフォン'],
+    price_type: '無料',
+    likes: null,
+    x_post_url: null,
+    thumbnail_url: 'https://images.unsplash.com/photo-1550684838-f340895590a8?w=800&auto=format&fit=crop',
+    controls: 'マウス / タッチ',
+    is_featured: false,
+    is_new: true,
+    published_at: '2026-12-10T00:00:00Z',
+    related_games: [],
+  },
+  // 36. まきまき太巻き工房
+  {
+    id: '36',
+    title: 'まきまき太巻き工房',
+    slug: 'new-game-161',
+    description: 'まきまき太巻き工房',
+    official_url: 'https://futomaki.pages.dev/',
+    developer: 'Isws81U',
+    developer_x: 'Isws81U',
+    genre: 'その他',
+    platform: ['PC', 'スマートフォン'],
+    price_type: '無料',
+    likes: null,
+    x_post_url: null,
+    thumbnail_url: 'https://images.unsplash.com/photo-1550684838-f340895590a8?w=800&auto=format&fit=crop',
+    controls: 'マウス / タッチ',
+    is_featured: false,
+    is_new: true,
+    published_at: '2026-12-10T00:00:00Z',
+    related_games: [],
+  },
+  // 37. ブロック崩し（ブロック側）
+  {
+    id: '37',
+    title: 'ブロック崩し（ブロック側）',
+    slug: 'new-game-162',
+    description: 'ブロック崩し（ブロック側）',
+    official_url: 'https://unityroom.com/games/you_are_block',
+    developer: 'MP（@MP_cornpotage）',
+    developer_x: 'MP_cornpotage',
+    genre: 'その他',
+    platform: ['PC', 'スマートフォン'],
+    price_type: '無料',
+    likes: null,
+    x_post_url: null,
+    thumbnail_url: 'https://images.unsplash.com/photo-1550684838-f340895590a8?w=800&auto=format&fit=crop',
+    controls: 'マウス / タッチ',
+    is_featured: false,
+    is_new: true,
+    published_at: '2026-12-10T00:00:00Z',
+    related_games: [],
+  },
+  // 38. らくがきコースター
+  {
+    id: '38',
+    title: 'らくがきコースター',
+    slug: 'new-game-163',
+    description: 'らくがきコースター',
+    official_url: '',
+    developer: '不明',
+    developer_x: '',
+    genre: 'その他',
+    platform: ['PC', 'スマートフォン'],
+    price_type: '無料',
+    likes: null,
+    x_post_url: null,
+    thumbnail_url: 'https://images.unsplash.com/photo-1550684838-f340895590a8?w=800&auto=format&fit=crop',
+    controls: 'マウス / タッチ',
+    is_featured: false,
+    is_new: true,
+    published_at: '2026-12-10T00:00:00Z',
+    related_games: [],
+  },
+  // 39. トルコアイス屋さん3D
+  {
+    id: '39',
+    title: 'トルコアイス屋さん3D',
+    slug: 'new-game-164',
+    description: 'トルコアイス屋さん3D',
+    official_url: 'https://turkishicecream3d.online/',
+    developer: 'トドネロ（@x282665）',
+    developer_x: 'x282665',
+    genre: 'その他',
+    platform: ['PC', 'スマートフォン'],
+    price_type: '無料',
+    likes: null,
+    x_post_url: null,
+    thumbnail_url: 'https://images.unsplash.com/photo-1550684838-f340895590a8?w=800&auto=format&fit=crop',
+    controls: 'マウス / タッチ',
+    is_featured: false,
+    is_new: true,
+    published_at: '2026-12-10T00:00:00Z',
+    related_games: [],
+  },
+  // 40. 爆走キックボード
+  {
+    id: '40',
+    title: '爆走キックボード',
+    slug: 'new-game-165',
+    description: '爆走キックボード',
+    official_url: 'https://hareasobi.com/games/bakuso-kickboard/',
+    developer: 'Kosuke（@Isws81U）',
+    developer_x: 'Isws81U',
+    genre: 'その他',
+    platform: ['PC', 'スマートフォン'],
+    price_type: '無料',
+    likes: null,
+    x_post_url: 'https://x.com/Isws81U/status/2123368736728203627',
+    thumbnail_url: 'https://images.unsplash.com/photo-1550684838-f340895590a8?w=800&auto=format&fit=crop',
+    controls: 'マウス / タッチ',
+    is_featured: false,
+    is_new: true,
+    published_at: '2026-12-10T00:00:00Z',
+    related_games: [],
+  },
+  // 41. 黒板
+  {
+    id: '41',
+    title: '黒板',
+    slug: 'new-game-166',
+    description: '黒板',
+    official_url: '',
+    developer: '不明',
+    developer_x: '',
+    genre: 'その他',
+    platform: ['PC', 'スマートフォン'],
+    price_type: '無料',
+    likes: null,
+    x_post_url: null,
+    thumbnail_url: 'https://images.unsplash.com/photo-1550684838-f340895590a8?w=800&auto=format&fit=crop',
+    controls: 'マウス / タッチ',
+    is_featured: false,
+    is_new: true,
+    published_at: '2026-12-10T00:00:00Z',
+    related_games: [],
+  },
+  // 42. お釣りミニマム
+  {
+    id: '42',
+    title: 'お釣りミニマム',
+    slug: 'new-game-167',
+    description: 'お釣りミニマム',
+    official_url: 'https://nanasegames.com/otsuri/',
+    developer: 'ななせゲームズ',
+    developer_x: 'Nanase_Games_',
+    genre: 'その他',
+    platform: ['PC', 'スマートフォン'],
+    price_type: '無料',
+    likes: null,
+    x_post_url: 'https://x.com/Nanase_Games_/status/2112708296578871509',
+    thumbnail_url: 'https://images.unsplash.com/photo-1550684838-f340895590a8?w=800&auto=format&fit=crop',
+    controls: 'マウス / タッチ',
+    is_featured: false,
+    is_new: true,
+    published_at: '2026-12-10T00:00:00Z',
+    related_games: [],
+  },
+  // 43. わたし、儚いので。
+  {
+    id: '43',
+    title: 'わたし、儚いので。',
+    slug: 'new-game-168',
+    description: 'わたし、儚いので。',
+    official_url: '',
+    developer: '星井野アゲル',
+    developer_x: '',
+    genre: 'その他',
+    platform: ['PC', 'スマートフォン'],
+    price_type: '無料',
+    likes: null,
+    x_post_url: null,
+    thumbnail_url: 'https://images.unsplash.com/photo-1550684838-f340895590a8?w=800&auto=format&fit=crop',
+    controls: 'マウス / タッチ',
+    is_featured: false,
+    is_new: true,
+    published_at: '2026-12-10T00:00:00Z',
+    related_games: [],
+  },
+  // 44. ブンマワシ
+  {
+    id: '44',
+    title: 'ブンマワシ',
+    slug: 'new-game-169',
+    description: 'ブンマワシ',
+    official_url: 'https://se-n.com/bunmawashi/',
+    developer: 'ダンボーイ（@hitomise_com）',
+    developer_x: 'hitomise_com',
+    genre: 'その他',
+    platform: ['PC', 'スマートフォン'],
+    price_type: '無料',
+    likes: null,
+    x_post_url: null,
+    thumbnail_url: 'https://images.unsplash.com/photo-1550684838-f340895590a8?w=800&auto=format&fit=crop',
+    controls: 'マウス / タッチ',
+    is_featured: false,
+    is_new: true,
+    published_at: '2026-12-10T00:00:00Z',
+    related_games: [],
+  },
+  // 45. 数えラーメン
+  {
+    id: '45',
+    title: '数えラーメン',
+    slug: 'new-game-170',
+    description: '数えラーメン',
+    official_url: '',
+    developer: 'バガキング（@baga_king0）',
+    developer_x: 'baga_king0',
+    genre: 'その他',
+    platform: ['PC', 'スマートフォン'],
+    price_type: '無料',
+    likes: null,
+    x_post_url: null,
+    thumbnail_url: 'https://images.unsplash.com/photo-1550684838-f340895590a8?w=800&auto=format&fit=crop',
+    controls: 'マウス / タッチ',
+    is_featured: false,
+    is_new: true,
+    published_at: '2026-12-10T00:00:00Z',
+    related_games: [],
+  },
+  // 46. Blueline
+  {
+    id: '46',
+    title: 'Blueline',
+    slug: 'new-game-171',
+    description: 'Blueline',
+    official_url: '',
+    developer: 'Alex St. Louis（@AlexStLouis10）',
+    developer_x: 'AlexStLouis10',
+    genre: 'その他',
+    platform: ['PC', 'スマートフォン'],
+    price_type: '無料',
+    likes: null,
+    x_post_url: null,
+    thumbnail_url: 'https://images.unsplash.com/photo-1550684838-f340895590a8?w=800&auto=format&fit=crop',
+    controls: 'マウス / タッチ',
+    is_featured: false,
+    is_new: true,
+    published_at: '2026-12-10T00:00:00Z',
+    related_games: [],
+  },
+  // 47. 言えば都
+  {
+    id: '47',
+    title: '言えば都',
+    slug: 'new-game-172',
+    description: '言えば都',
+    official_url: '',
+    developer: '不明',
+    developer_x: '',
+    genre: 'その他',
+    platform: ['PC', 'スマートフォン'],
+    price_type: '無料',
+    likes: null,
+    x_post_url: null,
+    thumbnail_url: 'https://images.unsplash.com/photo-1550684838-f340895590a8?w=800&auto=format&fit=crop',
+    controls: 'マウス / タッチ',
+    is_featured: false,
+    is_new: true,
+    published_at: '2026-12-10T00:00:00Z',
+    related_games: [],
+  },
+  // 48. ゴミ拾い配信
+  {
+    id: '48',
+    title: 'ゴミ拾い配信',
+    slug: 'new-game-173',
+    description: 'ゴミ拾い配信',
+    official_url: '',
+    developer: '@fukurahagi_ai',
+    developer_x: 'fukurahagi_ai',
+    genre: 'その他',
+    platform: ['PC', 'スマートフォン'],
+    price_type: '無料',
+    likes: null,
+    x_post_url: 'https://x.com/fukurahagi_ai/status/2116185954285449616',
+    thumbnail_url: 'https://images.unsplash.com/photo-1550684838-f340895590a8?w=800&auto=format&fit=crop',
+    controls: 'マウス / タッチ',
+    is_featured: false,
+    is_new: true,
+    published_at: '2026-12-10T00:00:00Z',
+    related_games: [],
+  },
+  // 49. He Forgot to Check the Weather
+  {
+    id: '49',
+    title: 'He Forgot to Check the Weather',
+    slug: 'new-game-174',
+    description: 'He Forgot to Check the Weather',
+    official_url: '',
+    developer: '@SomeHumbleOnion',
+    developer_x: 'SomeHumbleOnion',
+    genre: 'その他',
+    platform: ['PC', 'スマートフォン'],
+    price_type: '無料',
+    likes: null,
+    x_post_url: 'https://x.com/SomeHumbleOnion/status/2109650627240620290',
+    thumbnail_url: 'https://images.unsplash.com/photo-1550684838-f340895590a8?w=800&auto=format&fit=crop',
+    controls: 'マウス / タッチ',
+    is_featured: false,
+    is_new: true,
+    published_at: '2026-12-10T00:00:00Z',
+    related_games: [],
+  },
+  // 50. シバスライド
+  {
+    id: '50',
+    title: 'シバスライド',
+    slug: 'new-game-175',
+    description: 'シバスライド',
+    official_url: '',
+    developer: '@SixRods_llllll',
+    developer_x: 'SixRods_llllll',
+    genre: 'その他',
+    platform: ['PC', 'スマートフォン'],
+    price_type: '無料',
+    likes: null,
+    x_post_url: 'https://x.com/SixRods_llllll/status/2116103511499002175',
+    thumbnail_url: 'https://images.unsplash.com/photo-1550684838-f340895590a8?w=800&auto=format&fit=crop',
+    controls: 'マウス / タッチ',
+    is_featured: false,
+    is_new: true,
+    published_at: '2026-12-10T00:00:00Z',
+    related_games: [],
+  },
+  // 51. お菓子くれなきゃ帰りません。
+  {
+    id: '51',
+    title: 'お菓子くれなきゃ帰りません。',
+    slug: 'new-game-176',
+    description: 'お菓子くれなきゃ帰りません。',
+    official_url: '',
+    developer: '不明',
+    developer_x: '',
+    genre: 'その他',
+    platform: ['PC', 'スマートフォン'],
+    price_type: '無料',
+    likes: null,
+    x_post_url: null,
+    thumbnail_url: 'https://images.unsplash.com/photo-1550684838-f340895590a8?w=800&auto=format&fit=crop',
+    controls: 'マウス / タッチ',
+    is_featured: false,
+    is_new: true,
+    published_at: '2026-12-10T00:00:00Z',
+    related_games: [],
+  },
+  // 52. BOUNDARY BREAKERS
+  {
+    id: '52',
+    title: 'BOUNDARY BREAKERS',
+    slug: 'new-game-177',
+    description: 'BOUNDARY BREAKERS',
+    official_url: 'https://tellme-systems.sakura.ne.jp/',
+    developer: '@e_negineco',
+    developer_x: 'e_negineco',
+    genre: 'その他',
+    platform: ['PC', 'スマートフォン'],
+    price_type: '無料',
+    likes: null,
+    x_post_url: 'https://x.com/e_negineco/status/2107094969978916945',
+    thumbnail_url: 'https://images.unsplash.com/photo-1550684838-f340895590a8?w=800&auto=format&fit=crop',
+    controls: 'マウス / タッチ',
+    is_featured: false,
+    is_new: true,
+    published_at: '2026-12-10T00:00:00Z',
+    related_games: [],
+  },
+  // 53. ハムっ子探偵サンフラワー
+  {
+    id: '53',
+    title: 'ハムっ子探偵サンフラワー',
+    slug: 'new-game-178',
+    description: 'ハムっ子探偵サンフラワー',
+    official_url: '',
+    developer: '不明',
+    developer_x: '',
+    genre: 'その他',
+    platform: ['PC', 'スマートフォン'],
+    price_type: '無料',
+    likes: null,
+    x_post_url: null,
+    thumbnail_url: 'https://images.unsplash.com/photo-1550684838-f340895590a8?w=800&auto=format&fit=crop',
+    controls: 'マウス / タッチ',
+    is_featured: false,
+    is_new: true,
+    published_at: '2026-12-10T00:00:00Z',
+    related_games: [],
+  },
+  // 54. 逆転パワーオセロ
+  {
+    id: '54',
+    title: '逆転パワーオセロ',
+    slug: 'new-game-179',
+    description: '逆転パワーオセロ',
+    official_url: 'https://sirobeta.pages.dev/',
+    developer: '@sirobeta_wfh',
+    developer_x: 'sirobeta_wfh',
+    genre: 'その他',
+    platform: ['PC', 'スマートフォン'],
+    price_type: '無料',
+    likes: null,
+    x_post_url: 'https://x.com/sirobeta_wfh/status/2116084776948138188',
+    thumbnail_url: 'https://images.unsplash.com/photo-1550684838-f340895590a8?w=800&auto=format&fit=crop',
+    controls: 'マウス / タッチ',
+    is_featured: false,
+    is_new: true,
+    published_at: '2026-12-10T00:00:00Z',
+    related_games: [],
+  },
+  // 55. BMX Mountain
+  {
+    id: '55',
+    title: 'BMX Mountain',
+    slug: 'new-game-180',
+    description: 'BMX Mountain',
+    official_url: '',
+    developer: '不明',
+    developer_x: '',
+    genre: 'その他',
+    platform: ['PC', 'スマートフォン'],
+    price_type: '無料',
+    likes: null,
+    x_post_url: null,
+    thumbnail_url: 'https://images.unsplash.com/photo-1550684838-f340895590a8?w=800&auto=format&fit=crop',
+    controls: 'マウス / タッチ',
+    is_featured: false,
+    is_new: true,
+    published_at: '2026-12-10T00:00:00Z',
+    related_games: [],
+  },
+  // 56. ピーナッツとピスタチオを交互に並べ続けないとめちゃくちゃ怒られるゲーム
+  {
+    id: '56',
+    title: 'ピーナッツとピスタチオを交互に並べ続けないとめちゃくちゃ怒られるゲーム',
+    slug: 'new-game-181',
+    description: 'ピーナッツとピスタチオを交互に並べ続けないとめちゃくちゃ怒られるゲーム',
+    official_url: 'https://game.nishiibe.com/peanuts/',
+    developer: 'ニスィーベ（@nishiibe）',
+    developer_x: 'nishiibe',
+    genre: 'その他',
+    platform: ['PC', 'スマートフォン'],
+    price_type: '無料',
+    likes: null,
+    x_post_url: null,
+    thumbnail_url: 'https://images.unsplash.com/photo-1550684838-f340895590a8?w=800&auto=format&fit=crop',
+    controls: 'マウス / タッチ',
+    is_featured: false,
+    is_new: true,
+    published_at: '2026-12-10T00:00:00Z',
+    related_games: [],
+  },
+  // 57. Sumiro
+  {
+    id: '57',
+    title: 'Sumiro',
+    slug: 'new-game-182',
+    description: 'Sumiro',
+    official_url: 'https://xikhar.github.io/sumiro',
+    developer: 'Shikhar（@xikhar）',
+    developer_x: 'xikhar',
+    genre: 'その他',
+    platform: ['PC', 'スマートフォン'],
+    price_type: '無料',
+    likes: null,
+    x_post_url: null,
+    thumbnail_url: 'https://images.unsplash.com/photo-1550684838-f340895590a8?w=800&auto=format&fit=crop',
+    controls: 'マウス / タッチ',
+    is_featured: false,
+    is_new: true,
+    published_at: '2026-12-10T00:00:00Z',
+    related_games: [],
+  },
+  // 58. ギコギコ
+  {
+    id: '58',
+    title: 'ギコギコ',
+    slug: 'new-game-183',
+    description: 'ギコギコ',
+    official_url: 'https://se-n.com/gikogiko/',
+    developer: 'ダンボーイ（@hitomise_com）',
+    developer_x: 'hitomise_com',
+    genre: 'その他',
+    platform: ['PC', 'スマートフォン'],
+    price_type: '無料',
+    likes: null,
+    x_post_url: null,
+    thumbnail_url: 'https://images.unsplash.com/photo-1550684838-f340895590a8?w=800&auto=format&fit=crop',
+    controls: 'マウス / タッチ',
+    is_featured: false,
+    is_new: true,
+    published_at: '2026-12-10T00:00:00Z',
+    related_games: [],
+  },
+  // 59. ネンリン
+  {
+    id: '59',
+    title: 'ネンリン',
+    slug: 'new-game-184',
+    description: 'ネンリン',
+    official_url: '',
+    developer: '不明',
+    developer_x: '',
+    genre: 'その他',
+    platform: ['PC', 'スマートフォン'],
+    price_type: '無料',
+    likes: null,
+    x_post_url: null,
+    thumbnail_url: 'https://images.unsplash.com/photo-1550684838-f340895590a8?w=800&auto=format&fit=crop',
+    controls: 'マウス / タッチ',
+    is_featured: false,
+    is_new: true,
+    published_at: '2026-12-10T00:00:00Z',
+    related_games: [],
+  },
+  // 60. TRUCK SIMULATOR
+  {
+    id: '60',
+    title: 'TRUCK SIMULATOR',
+    slug: 'new-game-185',
+    description: 'TRUCK SIMULATOR',
+    official_url: '',
+    developer: '不明',
+    developer_x: '',
+    genre: 'その他',
+    platform: ['PC', 'スマートフォン'],
+    price_type: '無料',
+    likes: null,
+    x_post_url: null,
+    thumbnail_url: 'https://images.unsplash.com/photo-1550684838-f340895590a8?w=800&auto=format&fit=crop',
+    controls: 'マウス / タッチ',
+    is_featured: false,
+    is_new: true,
+    published_at: '2026-12-10T00:00:00Z',
+    related_games: [],
+  },
+  // 61. プロ野球 契約更改ゴネゲーム
+  {
+    id: '61',
+    title: 'プロ野球 契約更改ゴネゲーム',
+    slug: 'new-game-186',
+    description: 'プロ野球 契約更改ゴネゲーム',
+    official_url: '',
+    developer: '@Fs_Sonet',
+    developer_x: 'Fs_Sonet',
+    genre: 'その他',
+    platform: ['PC', 'スマートフォン'],
+    price_type: '無料',
+    likes: null,
+    x_post_url: null,
+    thumbnail_url: 'https://images.unsplash.com/photo-1550684838-f340895590a8?w=800&auto=format&fit=crop',
+    controls: 'マウス / タッチ',
+    is_featured: false,
+    is_new: true,
+    published_at: '2026-12-10T00:00:00Z',
+    related_games: [],
+  },
+  // 62. 調色マスター
+  {
+    id: '62',
+    title: '調色マスター',
+    slug: 'new-game-187',
+    description: '調色マスター',
+    official_url: 'https://x282665.com/games/palette-master/',
+    developer: 'トドネロ（@x282665）',
+    developer_x: 'x282665',
+    genre: 'その他',
+    platform: ['PC', 'スマートフォン'],
+    price_type: '無料',
+    likes: null,
+    x_post_url: null,
+    thumbnail_url: 'https://images.unsplash.com/photo-1550684838-f340895590a8?w=800&auto=format&fit=crop',
+    controls: 'マウス / タッチ',
+    is_featured: false,
+    is_new: true,
+    published_at: '2026-12-10T00:00:00Z',
+    related_games: [],
+  },
+  // 63. 本気のマカロンづくり
+  {
+    id: '63',
+    title: '本気のマカロンづくり',
+    slug: 'new-game-188',
+    description: '本気のマカロンづくり',
+    official_url: '',
+    developer: '不明',
+    developer_x: '',
+    genre: 'その他',
+    platform: ['PC', 'スマートフォン'],
+    price_type: '無料',
+    likes: null,
+    x_post_url: null,
+    thumbnail_url: 'https://images.unsplash.com/photo-1550684838-f340895590a8?w=800&auto=format&fit=crop',
+    controls: 'マウス / タッチ',
+    is_featured: false,
+    is_new: true,
+    published_at: '2026-12-10T00:00:00Z',
+    related_games: [],
+  },
+  // 64. ちゃぶ台返し
+  {
+    id: '64',
+    title: 'ちゃぶ台返し',
+    slug: 'new-game-189',
+    description: 'ちゃぶ台返し',
+    official_url: '',
+    developer: '@yoku2com',
+    developer_x: 'yoku2com',
+    genre: 'その他',
+    platform: ['PC', 'スマートフォン'],
+    price_type: '無料',
+    likes: null,
+    x_post_url: null,
+    thumbnail_url: 'https://images.unsplash.com/photo-1550684838-f340895590a8?w=800&auto=format&fit=crop',
+    controls: 'マウス / タッチ',
+    is_featured: false,
+    is_new: true,
+    published_at: '2026-12-10T00:00:00Z',
+    related_games: [],
+  },
+  // 65. 泡が、消えない
+  {
+    id: '65',
+    title: '泡が、消えない',
+    slug: 'new-game-190',
+    description: '泡が、消えない',
+    official_url: 'https://nkworks-games.com/games/awa-kienai/',
+    developer: 'N.K. Works（@vyaPudzd1E54661）',
+    developer_x: 'vyaPudzd1E54661',
+    genre: 'その他',
+    platform: ['PC', 'スマートフォン'],
+    price_type: '無料',
+    likes: null,
+    x_post_url: null,
+    thumbnail_url: 'https://images.unsplash.com/photo-1550684838-f340895590a8?w=800&auto=format&fit=crop',
+    controls: 'マウス / タッチ',
+    is_featured: false,
+    is_new: true,
+    published_at: '2026-12-10T00:00:00Z',
+    related_games: [],
+  },
+  // 66. フルーツ大福研究所
+  {
+    id: '66',
+    title: 'フルーツ大福研究所',
+    slug: 'new-game-191',
+    description: 'フルーツ大福研究所',
+    official_url: '',
+    developer: 'クロノ・ネコノ・ナナコ（@tsuyonew_nanako）',
+    developer_x: 'tsuyonew_nanako',
+    genre: 'その他',
+    platform: ['PC', 'スマートフォン'],
+    price_type: '無料',
+    likes: null,
+    x_post_url: null,
+    thumbnail_url: 'https://images.unsplash.com/photo-1550684838-f340895590a8?w=800&auto=format&fit=crop',
+    controls: 'マウス / タッチ',
+    is_featured: false,
+    is_new: true,
+    published_at: '2026-12-10T00:00:00Z',
+    related_games: [],
+  },
+  // 67. 夜間業務日誌
+  {
+    id: '67',
+    title: '夜間業務日誌',
+    slug: 'new-game-192',
+    description: '夜間業務日誌',
+    official_url: 'https://yakan-gyomu-nisshi.vercel.app/',
+    developer: '未確認',
+    developer_x: '',
+    genre: 'その他',
+    platform: ['PC', 'スマートフォン'],
+    price_type: '無料',
+    likes: null,
+    x_post_url: null,
+    thumbnail_url: 'https://images.unsplash.com/photo-1550684838-f340895590a8?w=800&auto=format&fit=crop',
+    controls: 'マウス / タッチ',
+    is_featured: false,
+    is_new: true,
+    published_at: '2026-12-10T00:00:00Z',
+    related_games: [],
+  },
+  // 68. Bokken
+  {
+    id: '68',
+    title: 'Bokken',
+    slug: 'new-game-193',
+    description: 'Bokken',
+    official_url: 'https://plinthcybernetics.itch.io/bokken-cyol',
+    developer: 'Plinth Cybernetics',
+    developer_x: '',
+    genre: 'その他',
+    platform: ['PC', 'スマートフォン'],
+    price_type: '無料',
+    likes: null,
+    x_post_url: null,
+    thumbnail_url: 'https://images.unsplash.com/photo-1550684838-f340895590a8?w=800&auto=format&fit=crop',
+    controls: 'マウス / タッチ',
+    is_featured: false,
+    is_new: true,
+    published_at: '2026-12-10T00:00:00Z',
+    related_games: [],
+  },
+  // 69. Graph Rush!
+  {
+    id: '69',
+    title: 'Graph Rush!',
+    slug: 'new-game-194',
+    description: 'Graph Rush!',
+    official_url: 'https://jsw98.itch.io/graph-rush',
+    developer: 'jsw98',
+    developer_x: '',
+    genre: 'その他',
+    platform: ['PC', 'スマートフォン'],
+    price_type: '無料',
+    likes: null,
+    x_post_url: null,
+    thumbnail_url: 'https://images.unsplash.com/photo-1550684838-f340895590a8?w=800&auto=format&fit=crop',
+    controls: 'マウス / タッチ',
+    is_featured: false,
+    is_new: true,
+    published_at: '2026-12-10T00:00:00Z',
+    related_games: [],
+  },
+  // 70. Bo Katta!
+  {
+    id: '70',
+    title: 'Bo Katta!',
+    slug: 'new-game-195',
+    description: 'Bo Katta!',
+    official_url: 'https://faroghzahra.itch.io/bo-katta',
+    developer: 'Farogh Zahra',
+    developer_x: '',
+    genre: 'その他',
+    platform: ['PC', 'スマートフォン'],
+    price_type: '無料',
+    likes: null,
+    x_post_url: null,
+    thumbnail_url: 'https://images.unsplash.com/photo-1550684838-f340895590a8?w=800&auto=format&fit=crop',
+    controls: 'マウス / タッチ',
+    is_featured: false,
+    is_new: true,
+    published_at: '2026-12-10T00:00:00Z',
+    related_games: [],
+  },
+  // 71. Lantern Hollow
+  {
+    id: '71',
+    title: 'Lantern Hollow',
+    slug: 'new-game-196',
+    description: 'Lantern Hollow',
+    official_url: 'https://frostyscorner.info/play/lantern-hollow',
+    developer: 'Frosty's Corner',
+    developer_x: '',
+    genre: 'その他',
+    platform: ['PC', 'スマートフォン'],
+    price_type: '無料',
+    likes: null,
+    x_post_url: null,
+    thumbnail_url: 'https://images.unsplash.com/photo-1550684838-f340895590a8?w=800&auto=format&fit=crop',
+    controls: 'マウス / タッチ',
+    is_featured: false,
+    is_new: true,
+    published_at: '2026-12-10T00:00:00Z',
+    related_games: [],
+  },
+  // 72. 100億ダーツ — ダーツを増やして10億点を狙う
+  {
+    id: '72',
+    title: '100億ダーツ — ダーツを増やして10億点を狙う',
+    slug: '100oku-darts',
+    description: 'ダーツを増やして10億点を狙う',
+    official_url: 'https://game.su10.dev/100oku-darts/',
+    developer: 'su10（@su10_game）',
+    developer_x: 'su10_game',
+    genre: 'その他',
+    platform: ['PC', 'スマートフォン'],
+    price_type: '無料',
+    likes: null,
+    x_post_url: 'https://x.com/su10_game/status/2113479656418775388',
+    thumbnail_url: 'https://images.unsplash.com/photo-1550684838-f340895590a8?w=800&auto=format&fit=crop',
+    controls: 'マウス / タッチ',
+    is_featured: false,
+    is_new: true,
+    published_at: '2026-12-10T00:00:00Z',
+    related_games: [],
+  },
+  // 73. 描いた線が、あの画像になる。 — 描いた線が選んだ画像に変化する
+  {
+    id: '73',
+    title: '描いた線が、あの画像になる。 — 描いた線が選んだ画像に変化する',
+    slug: 'henshin-line-to-image',
+    description: '描いた線が選んだ画像に変化する',
+    official_url: 'https://henshin.hitorikoubou.com/game/',
+    developer: 'コツラボ（@baga_king0）',
+    developer_x: 'baga_king0',
+    genre: 'その他',
+    platform: ['PC', 'スマートフォン'],
+    price_type: '無料',
+    likes: null,
+    x_post_url: 'https://x.com/baga_king0/status/2128424683313963207',
+    thumbnail_url: 'https://images.unsplash.com/photo-1550684838-f340895590a8?w=800&auto=format&fit=crop',
+    controls: 'マウス / タッチ',
+    is_featured: false,
+    is_new: true,
+    published_at: '2026-12-10T00:00:00Z',
+    related_games: [],
+  },
+  // 74. 部長と峠4 — 部長とロープでつながり、椅子で峠を下る
+  {
+    id: '74',
+    title: '部長と峠4 — 部長とロープでつながり、椅子で峠を下る',
+    slug: 'bucho-toge-4',
+    description: '部長とロープでつながり、椅子で峠を下る',
+    official_url: 'https://oichikonnyaku.com/remaster/',
+    developer: '大市こんにゃく（@oichi_konnyaku）',
+    developer_x: 'oichi_konnyaku',
+    genre: 'その他',
+    platform: ['PC', 'スマートフォン'],
+    price_type: '無料',
+    likes: null,
+    x_post_url: 'https://x.com/oichi_konnyaku/status/2129547445675896922',
+    thumbnail_url: 'https://images.unsplash.com/photo-1550684838-f340895590a8?w=800&auto=format&fit=crop',
+    controls: 'マウス / タッチ',
+    is_featured: false,
+    is_new: true,
+    published_at: '2026-12-10T00:00:00Z',
+    related_games: [],
+  },
+  // 75. ギャクシン — シャーペンの芯をペン先から逆に入れる
+  {
+    id: '75',
+    title: 'ギャクシン — シャーペンの芯をペン先から逆に入れる',
+    slug: 'gyakushin',
+    description: 'シャーペンの芯をペン先から逆に入れる',
+    official_url: 'https://se-n.com/gyakushin/',
+    developer: 'ダンボーイ（@hitomise_com）',
+    developer_x: 'hitomise_com',
+    genre: 'その他',
+    platform: ['PC', 'スマートフォン'],
+    price_type: '無料',
+    likes: null,
+    x_post_url: 'https://x.com/hitomise_com/status/2128053192936366209',
+    thumbnail_url: 'https://images.unsplash.com/photo-1550684838-f340895590a8?w=800&auto=format&fit=crop',
+    controls: 'マウス / タッチ',
+    is_featured: false,
+    is_new: true,
+    published_at: '2026-12-10T00:00:00Z',
+    related_games: [],
+  },
+  // 76. Sunwind · Aurelia — ひまわり畑や丘を自転車で走る3Dゲーム
+  {
+    id: '76',
+    title: 'Sunwind · Aurelia — ひまわり畑や丘を自転車で走る3Dゲーム',
+    slug: 'sunwind-aurelia',
+    description: 'ひまわり畑や丘を自転車で走る3Dゲーム',
+    official_url: 'https://sunwind-cycling-h7k9.tokengremlin.chatgpt.site/',
+    developer: 'Token Gremlin（@TokenGremlin）',
+    developer_x: 'TokenGremlin',
+    genre: 'その他',
+    platform: ['PC', 'スマートフォン'],
+    price_type: '無料',
+    likes: null,
+    x_post_url: 'https://x.com/TokenGremlin/status/2131553197080576035',
+    thumbnail_url: 'https://images.unsplash.com/photo-1550684838-f340895590a8?w=800&auto=format&fit=crop',
+    controls: 'マウス / タッチ',
+    is_featured: false,
+    is_new: true,
+    published_at: '2026-12-10T00:00:00Z',
+    related_games: [],
+  },
+  // 77. BLACK RAIN — 荒廃した街でゾンビの群れを生き延びる
+  {
+    id: '77',
+    title: 'BLACK RAIN — 荒廃した街でゾンビの群れを生き延びる',
+    slug: 'black-rain',
+    description: '荒廃した街でゾンビの群れを生き延びる',
+    official_url: 'https://blackrain-last-district-7gz.tokengremlin.chatgpt.site/',
+    developer: 'Token Gremlin（@TokenGremlin）',
+    developer_x: 'TokenGremlin',
+    genre: 'その他',
+    platform: ['PC', 'スマートフォン'],
+    price_type: '無料',
+    likes: null,
+    x_post_url: 'https://x.com/TokenGremlin/status/2131546330287784256',
+    thumbnail_url: 'https://images.unsplash.com/photo-1550684838-f340895590a8?w=800&auto=format&fit=crop',
+    controls: 'マウス / タッチ',
+    is_featured: false,
+    is_new: true,
+    published_at: '2026-12-10T00:00:00Z',
+    related_games: [],
+  },
+  // 78. ひとむき。みかん — みかんの白い筋を取り除く
+  {
+    id: '78',
+    title: 'ひとむき。みかん — みかんの白い筋を取り除く',
+    slug: 'hitomuki-mikan',
+    description: 'みかんの白い筋を取り除く',
+    official_url: 'https://mikan.hitorikoubou.com/',
+    developer: 'コツラボ（@baga_king0）',
+    developer_x: 'baga_king0',
+    genre: 'その他',
+    platform: ['PC', 'スマートフォン'],
+    price_type: '無料',
+    likes: null,
+    x_post_url: 'https://x.com/baga_king0/status/2132040080323948931',
+    thumbnail_url: 'https://images.unsplash.com/photo-1550684838-f340895590a8?w=800&auto=format&fit=crop',
+    controls: 'マウス / タッチ',
+    is_featured: false,
+    is_new: true,
+    published_at: '2026-12-10T00:00:00Z',
+    related_games: [],
+  },
+  // 79. トングでパンを威嚇 — トングの音でパンを追い込み、カゴに入れる
+  {
+    id: '79',
+    title: 'トングでパンを威嚇 — トングの音でパンを追い込み、カゴに入れる',
+    slug: 'tong-pan',
+    description: 'トングの音でパンを追い込み、カゴに入れる',
+    official_url: 'https://www.zounoashi.com/games/tong/',
+    developer: 'トモぞヴP（@TomozoP）',
+    developer_x: 'TomozoP',
+    genre: 'その他',
+    platform: ['PC', 'スマートフォン'],
+    price_type: '無料',
+    likes: null,
+    x_post_url: 'https://x.com/TomozoP/status/2130968093853945926',
+    thumbnail_url: 'https://images.unsplash.com/photo-1550684838-f340895590a8?w=800&auto=format&fit=crop',
+    controls: 'マウス / タッチ',
+    is_featured: false,
+    is_new: true,
+    published_at: '2026-12-10T00:00:00Z',
+    related_games: [],
+  },
+  // 80. 夢の中を歩くゲーム2 — 不思議な夢の世界を歩いて目覚めを目指す
+  {
+    id: '80',
+    title: '夢の中を歩くゲーム2 — 不思議な夢の世界を歩いて目覚めを目指す',
+    slug: 'yume-game-2',
+    description: '不思議な夢の世界を歩いて目覚めを目指す',
+    official_url: 'https://yume-no-naka-wo-aruku-2.pages.dev/',
+    developer: 'カッツ（@team_timehack）',
+    developer_x: 'team_timehack',
+    genre: 'その他',
+    platform: ['PC', 'スマートフォン'],
+    price_type: '無料',
+    likes: null,
+    x_post_url: 'https://x.com/team_timehack/status/2128776958536499265',
+    thumbnail_url: 'https://images.unsplash.com/photo-1550684838-f340895590a8?w=800&auto=format&fit=crop',
+    controls: 'マウス / タッチ',
+    is_featured: false,
+    is_new: true,
+    published_at: '2026-12-10T00:00:00Z',
+    related_games: [],
+  },
+  // 81. CLAY PET — 粘土で生き物を作り、歩かせる
+  {
+    id: '81',
+    title: 'CLAY PET — 粘土で生き物を作り、歩かせる',
+    slug: 'clay-pet',
+    description: '粘土で生き物を作り、歩かせる',
+    official_url: 'https://tom3games.com/play/clay-pet/',
+    developer: 'とも（@ktomo_dev）',
+    developer_x: 'ktomo_dev',
+    genre: 'その他',
+    platform: ['PC', 'スマートフォン'],
+    price_type: '無料',
+    likes: null,
+    x_post_url: 'https://x.com/ktomo_dev/status/2131304720023376056',
+    thumbnail_url: 'https://images.unsplash.com/photo-1550684838-f340895590a8?w=800&auto=format&fit=crop',
+    controls: 'マウス / タッチ',
+    is_featured: false,
+    is_new: true,
+    published_at: '2026-12-10T00:00:00Z',
+    related_games: [],
+  },
+  // 82. Vespers of the Drowned — 水没したゴシック聖堂を探索する3Dアクション
+  {
+    id: '82',
+    title: 'Vespers of the Drowned — 水没したゴシック聖堂を探索する3Dアクション',
+    slug: 'vespers-of-the-drowned',
+    description: '水没したゴシック聖堂を探索する3Dアクション',
+    official_url: 'https://vespers-requiem.tokengremlin.chatgpt.site/',
+    developer: 'Token Gremlin（@TokenGremlin）',
+    developer_x: 'TokenGremlin',
+    genre: 'その他',
+    platform: ['PC', 'スマートフォン'],
+    price_type: '無料',
+    likes: null,
+    x_post_url: 'https://x.com/TokenGremlin/status/2131539183445446770',
+    thumbnail_url: 'https://images.unsplash.com/photo-1550684838-f340895590a8?w=800&auto=format&fit=crop',
+    controls: 'マウス / タッチ',
+    is_featured: false,
+    is_new: true,
+    published_at: '2026-12-10T00:00:00Z',
+    related_games: [],
+  },
+  // 83. 首振りメーカー — 写真やイラストを音楽に合わせて動かす
+  {
+    id: '83',
+    title: '首振りメーカー — 写真やイラストを音楽に合わせて動かす',
+    slug: 'kubi-maker',
+    description: '写真やイラストを音楽に合わせて動かす',
+    official_url: 'https://kubi.hitorikoubou.com/',
+    developer: 'コツラボ（@baga_king0）',
+    developer_x: 'baga_king0',
+    genre: 'その他',
+    platform: ['PC', 'スマートフォン'],
+    price_type: '無料',
+    likes: null,
+    x_post_url: 'https://x.com/baga_king0/status/2131352156351668553',
+    thumbnail_url: 'https://images.unsplash.com/photo-1550684838-f340895590a8?w=800&auto=format&fit=crop',
+    controls: 'マウス / タッチ',
+    is_featured: false,
+    is_new: true,
+    published_at: '2026-12-10T00:00:00Z',
+    related_games: [],
+  },
+  // 84. 遊んだゲームで年齢がバレる！？
+  {
+    id: '84',
     title: '遊んだゲームで年齢がバレる！？',
     slug: 'age-guess-game',
     description: '遊んだゲームを選ぶだけで、年齢を当てる診断ゲーム',
@@ -1896,10 +3639,9 @@ export const games: GameCard[] = [
       { title: 'あなたの年齢を当てます', slug: 'age-guess-kepi', genre: '謎解き' },
     ],
   },
-
-  // 2. うんこチャレンジ
+  // 85. うんこチャレンジ
   {
-    id: '2',
+    id: '85',
     title: 'うんこチャレンジ',
     slug: 'unk-challenge',
     description: 'バランスを保ちながらトイレをする',
@@ -1918,10 +3660,9 @@ export const games: GameCard[] = [
     published_at: '2026-12-08T00:00:00Z',
     related_games: [],
   },
-
-  // 3. 誕生日、当てます。
+  // 86. 誕生日、当てます。
   {
-    id: '3',
+    id: '86',
     title: '誕生日、当てます。',
     slug: 'birthday-guess',
     description: '質問への回答から誕生日を当てる',
@@ -1940,10 +3681,9 @@ export const games: GameCard[] = [
     published_at: '2026-12-01T00:00:00Z',
     related_games: [],
   },
-
-  // 4. ブロックパズル
+  // 87. ブロックパズル
   {
-    id: '4',
+    id: '87',
     title: 'ブロックパズル',
     slug: 'block-puzzle',
     description: '顔つきブロックで4×4の盤面を埋める',
@@ -1962,10 +3702,9 @@ export const games: GameCard[] = [
     published_at: '2026-12-05T00:00:00Z',
     related_games: [],
   },
-
-  // 6. 浮気した夫はどこまで逃げられるか
+  // 88. 浮気した夫はどこまで逃げられるか
   {
-    id: '6',
+    id: '88',
     title: '浮気した夫はどこまで逃げられるか',
     slug: 'cheating-husband-escape',
     description: '妻から逃げ続けるランゲーム',
@@ -1984,10 +3723,9 @@ export const games: GameCard[] = [
     published_at: '2026-12-02T00:00:00Z',
     related_games: [],
   },
-
-  // 7. ジオード割り
+  // 89. ジオード割り
   {
-    id: '7',
+    id: '89',
     title: 'ジオード割り',
     slug: 'geode-cracking',
     description: '石を割って中の結晶を集める',
@@ -2006,10 +3744,9 @@ export const games: GameCard[] = [
     published_at: '2026-12-05T00:00:00Z',
     related_games: [],
   },
-
-  // 9. マルゴオリ
+  // 90. マルゴオリ
   {
-    id: '9',
+    id: '90',
     title: 'マルゴオリ',
     slug: 'marugori',
     description: '氷を削って丸い氷を作る',
@@ -2028,10 +3765,9 @@ export const games: GameCard[] = [
     published_at: '2026-12-05T00:00:00Z',
     related_games: [],
   },
-
-  // 10. 鼻の角栓除去
+  // 91. 鼻の角栓除去
   {
-    id: '10',
+    id: '91',
     title: '鼻の角栓除去',
     slug: 'nose-blackhead-removal',
     description: '鼻の角栓を押し出して取る',
@@ -2050,10 +3786,9 @@ export const games: GameCard[] = [
     published_at: '2026-12-03T00:00:00Z',
     related_games: [],
   },
-
-  // 11. オタクディープ度診断
+  // 92. オタクディープ度診断
   {
-    id: '11',
+    id: '92',
     title: 'オタクディープ度診断',
     slug: 'otaku-depth-diagnosis',
     description: '作品への知識からオタク度を診断',
@@ -2072,10 +3807,9 @@ export const games: GameCard[] = [
     published_at: '2026-12-06T00:00:00Z',
     related_games: [],
   },
-
-  // 12. 最後のエレベーター
+  // 93. 最後のエレベーター
   {
-    id: '12',
+    id: '93',
     title: '最後のエレベーター',
     slug: 'last-elevator',
     description: '人だけを乗せて怪物を避けるホラー',
@@ -2094,10 +3828,9 @@ export const games: GameCard[] = [
     published_at: '2026-12-13T00:00:00Z',
     related_games: [],
   },
-
-  // 13. プリンぷるん
+  // 94. プリンぷるん
   {
-    id: '13',
+    id: '94',
     title: 'プリンぷるん',
     slug: 'pudding-puru-puru',
     description: 'プリンをつついたり伸ばしたりする',
@@ -2116,10 +3849,9 @@ export const games: GameCard[] = [
     published_at: '2026-12-05T00:00:00Z',
     related_games: [],
   },
-
-  // 14. フィンガーパワー
+  // 95. フィンガーパワー
   {
-    id: '14',
+    id: '95',
     title: 'フィンガーパワー',
     slug: 'finger-power',
     description: 'スマホを叩いた衝撃を測定する',
@@ -2138,10 +3870,9 @@ export const games: GameCard[] = [
     published_at: '2026-12-01T00:00:00Z',
     related_games: [],
   },
-
-  // 15. にんげんなでなで
+  // 96. にんげんなでなで
   {
-    id: '15',
+    id: '96',
     title: 'にんげんなでなで',
     slug: 'human-pet-pet',
     description: '人をなでたり、おやつを与えたりする',
@@ -2160,10 +3891,9 @@ export const games: GameCard[] = [
     published_at: '2026-12-01T00:00:00Z',
     related_games: [],
   },
-
-  // 16. Aftershock
+  // 97. Aftershock
   {
-    id: '16',
+    id: '97',
     title: 'Aftershock',
     slug: 'aftershock',
     description: '金庫を盗み、街を破壊する3Dアクション',
@@ -2182,10 +3912,9 @@ export const games: GameCard[] = [
     published_at: '2026-12-05T00:00:00Z',
     related_games: [],
   },
-
-  // 17. スマホを置くゲーム
+  // 98. スマホを置くゲーム
   {
-    id: '17',
+    id: '98',
     title: 'スマホを置くゲーム',
     slug: 'smartphone-placing-game',
     description: 'スマホを放置すると森に動物が集まる',
@@ -2204,10 +3933,9 @@ export const games: GameCard[] = [
     published_at: '2026-12-06T00:00:00Z',
     related_games: [],
   },
-
-  // 18. パワーオセロ3D
+  // 99. パワーオセロ3D
   {
-    id: '18',
+    id: '99',
     title: 'パワーオセロ3D',
     slug: 'power-othello-3d',
     description: '石の衝撃で周囲の石も返す3Dオセロ',
@@ -2226,10 +3954,9 @@ export const games: GameCard[] = [
     published_at: '2026-11-16T00:00:00Z',
     related_games: [],
   },
-
-  // 19. 予測変換
+  // 100. 予測変換
   {
-    id: '19',
+    id: '100',
     title: '予測変換',
     slug: 'predictive-conversion',
     description: '予測変換だけで母親に返事をするホラー',
@@ -2248,10 +3975,9 @@ export const games: GameCard[] = [
     published_at: '2026-12-03T00:00:00Z',
     related_games: [],
   },
-
-  // 20. 龍のヒゲ ∞
+  // 101. 龍のヒゲ ∞
   {
-    id: '20',
+    id: '101',
     title: '龍のヒゲ ∞',
     slug: 'dragon-beard-infinity',
     description: '飴細工を伸ばして細くしていく',
@@ -2270,10 +3996,9 @@ export const games: GameCard[] = [
     published_at: '2026-12-05T00:00:00Z',
     related_games: [],
   },
-
-  // 21. 個性診断 3D
+  // 102. 個性診断 3D
   {
-    id: '21',
+    id: '102',
     title: '個性診断 3D',
     slug: 'personality-diagnosis-3d',
     description: '名前から個性と強さを3D診断',
@@ -2292,10 +4017,9 @@ export const games: GameCard[] = [
     published_at: '2026-11-16T00:00:00Z',
     related_games: [],
   },
-
-  // 22. 流しマッチョメン Professional
+  // 103. 流しマッチョメン Professional
   {
-    id: '22',
+    id: '103',
     title: '流しマッチョメン Professional',
     slug: 'nagashi-macho-men-professional',
     description: '流れてくるマッチョを箸でつかむ',
@@ -2314,10 +4038,9 @@ export const games: GameCard[] = [
     published_at: '2026-11-16T00:00:00Z',
     related_games: [],
   },
-
-  // 23. アメナゾリ
+  // 104. アメナゾリ
   {
-    id: '23',
+    id: '104',
     title: 'アメナゾリ',
     slug: 'ame-nazori',
     description: '飴を一筆書きでなぞる',
@@ -2336,10 +4059,9 @@ export const games: GameCard[] = [
     published_at: '2026-11-16T00:00:00Z',
     related_games: [],
   },
-
-  // 24. 残り1%
+  // 105. 残り1%
   {
-    id: '24',
+    id: '105',
     title: '残り1%',
     slug: 'remaining-1-percent',
     description: '電池切れ前にLINEを返す',
@@ -2358,10 +4080,9 @@ export const games: GameCard[] = [
     published_at: '2026-11-16T00:00:00Z',
     related_games: [],
   },
-
-  // 25. 白線を歩く
+  // 106. 白線を歩く
   {
-    id: '25',
+    id: '106',
     title: '白線を歩く',
     slug: 'walking-on-white-line',
     description: '白線の上だけを歩いて帰宅する',
@@ -2380,10 +4101,9 @@ export const games: GameCard[] = [
     published_at: '2026-11-16T00:00:00Z',
     related_games: [],
   },
-
-  // 26. マキワリ
+  // 107. マキワリ
   {
-    id: '26',
+    id: '107',
     title: 'マキワリ',
     slug: 'makiewari',
     description: '回転する斧で薪を割る',
@@ -2402,10 +4122,9 @@ export const games: GameCard[] = [
     published_at: '2026-11-16T00:00:00Z',
     related_games: [],
   },
-
-  // 27. ミルフィーユのフィルムをはがすゲーム
+  // 108. ミルフィーユのフィルムをはがすゲーム
   {
-    id: '27',
+    id: '108',
     title: 'ミルフィーユのフィルムをはがすゲーム',
     slug: 'mille-feuille-film-removal',
     description: '崩さずに包装フィルムをはがす',
@@ -2424,10 +4143,9 @@ export const games: GameCard[] = [
     published_at: '2026-11-16T00:00:00Z',
     related_games: [],
   },
-
-  // 28. クチブエ
+  // 109. クチブエ
   {
-    id: '28',
+    id: '109',
     title: 'クチブエ',
     slug: 'kuchibue',
     description: '口笛でハッピーバースデーを吹く',
@@ -2446,10 +4164,9 @@ export const games: GameCard[] = [
     published_at: '2026-11-16T00:00:00Z',
     related_games: [],
   },
-
-  // 29. ツヅキガキ
+  // 110. ツヅキガキ
   {
-    id: '29',
+    id: '110',
     title: 'ツヅキガキ',
     slug: 'tsuzukigaki',
     description: '絵を描き足してAIに当ててもらう',
@@ -2468,10 +4185,9 @@ export const games: GameCard[] = [
     published_at: '2026-11-16T00:00:00Z',
     related_games: [],
   },
-
-  // 30. 博士の試薬棚
+  // 111. 博士の試薬棚
   {
-    id: '30',
+    id: '111',
     title: '博士の試薬棚',
     slug: 'doctors-chemical-shelf',
     description: '試薬の性質から中身を推理する',
@@ -2490,10 +4206,9 @@ export const games: GameCard[] = [
     published_at: '2026-11-16T00:00:00Z',
     related_games: [],
   },
-
-  // 31. 突入30秒
+  // 112. 突入30秒
   {
-    id: '31',
+    id: '112',
     title: '突入30秒',
     slug: 'rush-30-seconds',
     description: '廊下を進みながら的を撃つ',
@@ -2512,10 +4227,9 @@ export const games: GameCard[] = [
     published_at: '2026-11-16T00:00:00Z',
     related_games: [],
   },
-
-  // 32. 砂漠に落としたコンタクト
+  // 113. 砂漠に落としたコンタクト
   {
-    id: '32',
+    id: '113',
     title: '砂漠に落としたコンタクト',
     slug: 'contact-lens-in-desert',
     description: '砂の中からコンタクトを探す',
@@ -2534,10 +4248,9 @@ export const games: GameCard[] = [
     published_at: '2026-11-16T00:00:00Z',
     related_games: [],
   },
-
-  // 33. ホリヤッコ
+  // 114. ホリヤッコ
   {
-    id: '33',
+    id: '114',
     title: 'ホリヤッコ',
     slug: 'horiyakko',
     description: '冷奴を掘ってしょうゆをためる',
@@ -2556,10 +4269,9 @@ export const games: GameCard[] = [
     published_at: '2026-11-16T00:00:00Z',
     related_games: [],
   },
-
-  // 34. 巨人、壁を蹴るのがへた
+  // 115. 巨人、壁を蹴るのがへた
   {
-    id: '34',
+    id: '115',
     title: '巨人、壁を蹴るのがへた',
     slug: 'giant-bad-at-kicking-wall',
     description: '巨人になって壁を蹴り破る',
@@ -2578,10 +4290,9 @@ export const games: GameCard[] = [
     published_at: '2026-11-16T00:00:00Z',
     related_games: [],
   },
-
-  // 35. 自販機、ぶん投げ。
+  // 116. 自販機、ぶん投げ。
   {
-    id: '35',
+    id: '116',
     title: '自販機、ぶん投げ。',
     slug: 'vending-machine-throw',
     description: '自販機を投げて回転数を競う',
@@ -2600,10 +4311,9 @@ export const games: GameCard[] = [
     published_at: '2026-11-16T00:00:00Z',
     related_games: [],
   },
-
-  // 36. あなたの年齢を当てます
+  // 117. あなたの年齢を当てます
   {
-    id: '36',
+    id: '117',
     title: 'あなたの年齢を当てます',
     slug: 'age-guess-kepi',
     description: '流行の記憶から年齢を推測',
@@ -2624,10 +4334,9 @@ export const games: GameCard[] = [
       { title: '遊んだゲームで年齢がバレる！？', slug: 'age-guess-game', genre: '謎解き' },
     ],
   },
-
-  // 37. アイメイクシミュレーター
+  // 118. アイメイクシミュレーター
   {
-    id: '37',
+    id: '118',
     title: 'アイメイクシミュレーター',
     slug: 'eye-makeup-simulator',
     description: '顔にアイメイクを施す',
@@ -2646,10 +4355,9 @@ export const games: GameCard[] = [
     published_at: '2026-11-23T00:00:00Z',
     related_games: [],
   },
-
-  // 38. 埋没毛ほじほじ
+  // 119. 埋没毛ほじほじ
   {
-    id: '38',
+    id: '119',
     title: '埋没毛ほじほじ',
     slug: 'ingrown-hair-picking',
     description: '埋没毛を取り除く',
@@ -2668,10 +4376,9 @@ export const games: GameCard[] = [
     published_at: '2026-11-23T00:00:00Z',
     related_games: [],
   },
-
-  // 39. 3D彫刻シミュレーター
+  // 120. 3D彫刻シミュレーター
   {
-    id: '39',
+    id: '120',
     title: '3D彫刻シミュレーター',
     slug: '3d-sculpting-simulator',
     description: '石を彫って指定の形を作る',
@@ -2690,10 +4397,9 @@ export const games: GameCard[] = [
     published_at: '2026-11-23T00:00:00Z',
     related_games: [],
   },
-
-  // 40. フンおとし
+  // 121. フンおとし
   {
-    id: '40',
+    id: '121',
     title: 'フンおとし',
     slug: 'poop-drop',
     description: '鳥のフンを人に当てる',
@@ -2712,10 +4418,9 @@ export const games: GameCard[] = [
     published_at: '2026-11-23T00:00:00Z',
     related_games: [],
   },
-
-  // 41. PLATE PANIC
+  // 122. PLATE PANIC
   {
-    id: '41',
+    id: '122',
     title: 'PLATE PANIC',
     slug: 'plate-panic',
     description: '25kgプレートになって逃げる',
@@ -2734,10 +4439,9 @@ export const games: GameCard[] = [
     published_at: '2026-11-23T00:00:00Z',
     related_games: [],
   },
-
-  // 42. 鍵を開けろ！
+  // 123. 鍵を開けろ！
   {
-    id: '42',
+    id: '123',
     title: '鍵を開けろ！',
     slug: 'unlock-the-key',
     description: '30本の鍵から正解を選ぶ',
@@ -2756,10 +4460,9 @@ export const games: GameCard[] = [
     published_at: '2026-11-23T00:00:00Z',
     related_games: [],
   },
-
-  // 43. スイスギ
+  // 124. スイスギ
   {
-    id: '43',
+    id: '124',
     title: 'スイスギ',
     slug: 'suisugi',
     description: '蚊になって血を吸い逃げ切る',
@@ -2778,10 +4481,9 @@ export const games: GameCard[] = [
     published_at: '2026-11-23T00:00:00Z',
     related_games: [],
   },
-
-  // 44. スナイパーキューピット3D
+  // 125. スナイパーキューピット3D
   {
-    id: '44',
+    id: '125',
     title: 'スナイパーキューピット3D',
     slug: 'sniper-cupid-3d',
     description: '人混みから対象を探して射抜く',
@@ -2800,10 +4502,9 @@ export const games: GameCard[] = [
     published_at: '2026-11-23T00:00:00Z',
     related_games: [],
   },
-
-  // 45. ハナフデ
+  // 126. ハナフデ
   {
-    id: '45',
+    id: '126',
     title: 'ハナフデ',
     slug: 'hana-fude',
     description: '象の鼻で筆を持ち絵を描く',
@@ -2822,10 +4523,9 @@ export const games: GameCard[] = [
     published_at: '2026-11-23T00:00:00Z',
     related_games: [],
   },
-
-  // 46. NAND2RISCV
+  // 127. NAND2RISCV
   {
-    id: '46',
+    id: '127',
     title: 'NAND2RISCV',
     slug: 'nand2riscv',
     description: '回路を組んでCPUを完成させる',
@@ -2844,10 +4544,9 @@ export const games: GameCard[] = [
     published_at: '2026-11-23T00:00:00Z',
     related_games: [],
   },
-
-  // 47. 描いた幽波紋でラッシュするゲーム
+  // 128. 描いた幽波紋でラッシュするゲーム
   {
-    id: '47',
+    id: '128',
     title: '描いた幽波紋でラッシュするゲーム',
     slug: 'drawing-hadouken-rush',
     description: '描いたキャラで連打攻撃',
@@ -2866,10 +4565,9 @@ export const games: GameCard[] = [
     published_at: '2026-11-23T00:00:00Z',
     related_games: [],
   },
-
-  // 48. 釣れ！金塊を！
+  // 129. 釣れ！金塊を！
   {
-    id: '48',
+    id: '129',
     title: '釣れ！金塊を！',
     slug: 'catch-gold-bar',
     description: 'クリックして資源を集める放置ゲーム',
@@ -2888,10 +4586,9 @@ export const games: GameCard[] = [
     published_at: '2026-11-23T00:00:00Z',
     related_games: [],
   },
-
-  // 49. ハンドレットミラー
+  // 130. ハンドレットミラー
   {
-    id: '49',
+    id: '130',
     title: 'ハンドレットミラー',
     slug: 'hand-mirror',
     description: '鏡で光を反射させるパズル',
@@ -2910,10 +4607,9 @@ export const games: GameCard[] = [
     published_at: '2026-11-23T00:00:00Z',
     related_games: [],
   },
-
-  // 50. チャバシラ
+  // 131. チャバシラ
   {
-    id: '50',
+    id: '131',
     title: 'チャバシラ',
     slug: 'chabasira',
     description: '湯のみを揺らして茶柱を立てる',
@@ -2932,10 +4628,9 @@ export const games: GameCard[] = [
     published_at: '2026-11-23T00:00:00Z',
     related_games: [],
   },
-
-  // 51. 名画のおなおし屋
+  // 132. 名画のおなおし屋
   {
-    id: '51',
+    id: '132',
     title: '名画のおなおし屋',
     slug: 'meiga-onoya',
     description: '名画を修復するパズルゲーム',
@@ -2954,10 +4649,9 @@ export const games: GameCard[] = [
     published_at: '2026-12-10T00:00:00Z',
     related_games: [],
   },
-
-  // 52. インターネットおおきなかぶ
+  // 133. インターネットおおきなかぶ
   {
-    id: '52',
+    id: '133',
     title: 'インターネットおおきなかぶ',
     slug: 'internet-ookina-kabu',
     description: 'インターネットで大きなかぶを引き抜くゲーム',
@@ -2976,10 +4670,9 @@ export const games: GameCard[] = [
     published_at: '2026-11-16T00:00:00Z',
     related_games: [],
   },
-
-  // 53. 書道シミュレーター3D
+  // 134. 書道シミュレーター3D
   {
-    id: '53',
+    id: '134',
     title: '書道シミュレーター3D',
     slug: 'shodo-simulator-3d',
     description: '書道をシミュレーションするゲーム',
@@ -2998,10 +4691,9 @@ export const games: GameCard[] = [
     published_at: '2026-11-16T00:00:00Z',
     related_games: [],
   },
-
-  // 54. 一息で何歳まで
+  // 135. 一息で何歳まで
   {
-    id: '54',
+    id: '135',
     title: '一息で何歳まで',
     slug: 'ikiki-de-nansai-made',
     description: '一息で何歳まで推測するゲーム',
@@ -3020,10 +4712,9 @@ export const games: GameCard[] = [
     published_at: '2026-11-16T00:00:00Z',
     related_games: [],
   },
-
-  // 55. あなたの指は何よりも大切です
+  // 136. あなたの指は何よりも大切です
   {
-    id: '55',
+    id: '136',
     title: 'あなたの指は何よりも大切です',
     slug: 'anatono-yubi-wa-nanimorimo-taisetsu',
     description: '指を大切にするゲーム',
@@ -3042,10 +4733,9 @@ export const games: GameCard[] = [
     published_at: '2026-11-16T00:00:00Z',
     related_games: [],
   },
-
-  // 56. スワイプで加速する牛
+  // 137. スワイプで加速する牛
   {
-    id: '56',
+    id: '137',
     title: 'スワイプで加速する牛',
     slug: 'swipe-accelerating-cow',
     description: 'スワイプで牛を加速させるゲーム',
@@ -3064,10 +4754,9 @@ export const games: GameCard[] = [
     published_at: '2026-11-16T00:00:00Z',
     related_games: [],
   },
-
-  // 57. 情報量ダービー
+  // 138. 情報量ダービー
   {
-    id: '57',
+    id: '138',
     title: '情報量ダービー',
     slug: 'johoryo-darby',
     description: '情報量を競うゲーム',
@@ -3086,10 +4775,9 @@ export const games: GameCard[] = [
     published_at: '2026-11-16T00:00:00Z',
     related_games: [],
   },
-
-  // 58. トルコアイス3D
+  // 139. トルコアイス3D
   {
-    id: '58',
+    id: '139',
     title: 'トルコアイス3D',
     slug: 'turkish-ice-cream-3d',
     description: 'トルコアイスを作るゲーム',
@@ -3108,10 +4796,9 @@ export const games: GameCard[] = [
     published_at: '2026-11-16T00:00:00Z',
     related_games: [],
   },
-
-  // 59. 人生のレールから外れないようにするゲーム
+  // 140. 人生のレールから外れないようにするゲーム
   {
-    id: '59',
+    id: '140',
     title: '人生のレールから外れないようにするゲーム',
     slug: 'jinsei-no-reeru',
     description: 'レールから外れないようにするゲーム',
@@ -3130,10 +4817,9 @@ export const games: GameCard[] = [
     published_at: '2026-11-16T00:00:00Z',
     related_games: [],
   },
-
-  // 60. たこ焼き日和
+  // 141. たこ焼き日和
   {
-    id: '60',
+    id: '141',
     title: 'たこ焼き日和',
     slug: 'takoyaki-hiyori',
     description: 'たこ焼きを作るゲーム',
@@ -3152,10 +4838,9 @@ export const games: GameCard[] = [
     published_at: '2026-11-16T00:00:00Z',
     related_games: [],
   },
-
-  // 61. 都道府県ゲーム
+  // 142. 都道府県ゲーム
   {
-    id: '61',
+    id: '142',
     title: '都道府県ゲーム',
     slug: 'todofuken-game',
     description: '都道府県を当てるゲーム',
@@ -3174,10 +4859,9 @@ export const games: GameCard[] = [
     published_at: '2026-11-16T00:00:00Z',
     related_games: [],
   },
-
-  // 62. 地下通路
+  // 143. 地下通路
   {
-    id: '62',
+    id: '143',
     title: '地下通路',
     slug: 'chikadotsuro',
     description: '地下通路を進むゲーム',
@@ -3196,10 +4880,9 @@ export const games: GameCard[] = [
     published_at: '2026-11-16T00:00:00Z',
     related_games: [],
   },
-
-  // 63. 8236分の1
+  // 144. 8236分の1
   {
-    id: '63',
+    id: '144',
     title: '8236分の1',
     slug: '8236bunnoichi',
     description: '8236分の1を当てるゲーム',
@@ -3218,10 +4901,9 @@ export const games: GameCard[] = [
     published_at: '2026-11-16T00:00:00Z',
     related_games: [],
   },
-
-  // 64. ひと筆ハンマー
+  // 145. ひと筆ハンマー
   {
-    id: '64',
+    id: '145',
     title: 'ひと筆ハンマー',
     slug: 'hitofude-hammer',
     description: '一筆でハンマーを描くゲーム',
@@ -3240,10 +4922,9 @@ export const games: GameCard[] = [
     published_at: '2026-11-16T00:00:00Z',
     related_games: [],
   },
-
-  // 65. 多数派にならないと死ぬゲーム
+  // 146. 多数派にならないと死ぬゲーム
   {
-    id: '65',
+    id: '146',
     title: '多数派にならないと死ぬゲーム',
     slug: 'tasusuharo-ni-naranai-to-shinu-game',
     description: '多数派にならないと死ぬゲーム',
@@ -3262,10 +4943,9 @@ export const games: GameCard[] = [
     published_at: '2026-11-16T00:00:00Z',
     related_games: [],
   },
-
-  // 66. ジャンプスケアトレーナー
+  // 147. ジャンプスケアトレーナー
   {
-    id: '66',
+    id: '147',
     title: 'ジャンプスケアトレーナー',
     slug: 'jump-scare-trainer',
     description: 'ジャンプスケアに慣れるゲーム',
@@ -3284,10 +4964,9 @@ export const games: GameCard[] = [
     published_at: '2026-11-16T00:00:00Z',
     related_games: [],
   },
-
-  // 67. 球審ジャッジ
+  // 148. 球審ジャッジ
   {
-    id: '67',
+    id: '148',
     title: '球審ジャッジ',
     slug: 'kyushin-judge',
     description: '球審として球をジャッジするゲーム',
@@ -3306,10 +4985,9 @@ export const games: GameCard[] = [
     published_at: '2026-11-16T00:00:00Z',
     related_games: [],
   },
-
-  // 68. なかよしケーキシミュレーター
+  // 149. なかよしケーキシミュレーター
   {
-    id: '68',
+    id: '149',
     title: 'なかよしケーキシミュレーター',
     slug: 'nakayoshi-cake-simulator',
     description: 'ケーキを作るゲーム',
@@ -3328,10 +5006,9 @@ export const games: GameCard[] = [
     published_at: '2026-11-16T00:00:00Z',
     related_games: [],
   },
-
-  // 69. オムライスシミュレーター
+  // 150. オムライスシミュレーター
   {
-    id: '69',
+    id: '150',
     title: 'オムライスシミュレーター',
     slug: 'omurice-simulator',
     description: 'オムライスを作るゲーム',
@@ -3350,10 +5027,9 @@ export const games: GameCard[] = [
     published_at: '2026-11-16T00:00:00Z',
     related_games: [],
   },
-
-  // 70. ブランコマスター
+  // 151. ブランコマスター
   {
-    id: '70',
+    id: '151',
     title: 'ブランコマスター',
     slug: 'buranko-master',
     description: 'ブランコを遊ぶゲーム',
@@ -3372,10 +5048,9 @@ export const games: GameCard[] = [
     published_at: '2026-11-16T00:00:00Z',
     related_games: [],
   },
-
-  // 71. 炎上シミュレーター
+  // 152. 炎上シミュレーター
   {
-    id: '71',
+    id: '152',
     title: '炎上シミュレーター',
     slug: 'enjo-simulator',
     description: '炎上をシミュレーションするゲーム',
@@ -3394,10 +5069,9 @@ export const games: GameCard[] = [
     published_at: '2026-11-16T00:00:00Z',
     related_games: [],
   },
-
-  // 72. 全国9000駅 靴とばし
+  // 153. 全国9000駅 靴とばし
   {
-    id: '72',
+    id: '153',
     title: '全国9000駅 靴とばし',
     slug: 'zenkoku-9000-eki-kutsu-tobashi',
     description: '靴をとばすゲーム',
@@ -3416,10 +5090,9 @@ export const games: GameCard[] = [
     published_at: '2026-11-16T00:00:00Z',
     related_games: [],
   },
-
-  // 73. TKG道
+  // 154. TKG道
   {
-    id: '73',
+    id: '154',
     title: 'TKG道',
     slug: 'tkg-do',
     description: 'TKGを作るゲーム',
@@ -3438,10 +5111,9 @@ export const games: GameCard[] = [
     published_at: '2026-11-16T00:00:00Z',
     related_games: [],
   },
-
-  // 74. あっというまに
+  // 155. あっというまに
   {
-    id: '74',
+    id: '155',
     title: 'あっというまに',
     slug: 'attoiuma-ni',
     description: 'あっという間に遊ぶゲーム',
@@ -3460,10 +5132,9 @@ export const games: GameCard[] = [
     published_at: '2026-11-16T00:00:00Z',
     related_games: [],
   },
-
-  // 75. 県境王
+  // 156. 県境王
   {
-    id: '75',
+    id: '156',
     title: '県境王',
     slug: 'kenkyo-oh',
     description: '県境を当てるゲーム',
@@ -3482,120 +5153,9 @@ export const games: GameCard[] = [
     published_at: '2026-11-16T00:00:00Z',
     related_games: [],
   },
-
-  // 76. 名画のおなおし屋
+  // 157. Starry Nightrider
   {
-    id: '76',
-    title: '名画のおなおし屋',
-    slug: 'meiga-onoya',
-    description: '名画を修復するパズルゲーム',
-    official_url: 'https://unboring-studio.com/',
-    developer: '不明',
-    developer_x: '',
-    genre: 'パズル',
-    platform: ['PC', 'スマートフォン'],
-    price_type: '無料',
-    likes: null,
-    x_post_url: null,
-    thumbnail_url: 'https://images.unsplash.com/photo-1578321272360-b52e19c67d43?w=800&auto=format&fit=crop',
-    controls: 'マウス / タッチ',
-    is_featured: false,
-    is_new: true,
-    published_at: '2026-12-10T00:00:00Z',
-    related_games: [],
-  },
-
-  // 77. インターネットおおきなかぶ
-  {
-    id: '77',
-    title: 'インターネットおおきなかぶ',
-    slug: 'internet-ookina-kabu',
-    description: 'インターネットで大きなかぶを引き抜くゲーム',
-    official_url: 'https://zounoashi.com/',
-    developer: '不明',
-    developer_x: '',
-    genre: 'シミュレーション',
-    platform: ['PC', 'スマートフォン'],
-    price_type: '無料',
-    likes: null,
-    x_post_url: null,
-    thumbnail_url: 'https://images.unsplash.com/photo-1543172013-c06c5d26624d?w=800&auto=format&fit=crop',
-    controls: 'マウス / タッチ',
-    is_featured: false,
-    is_new: true,
-    published_at: '2026-11-16T00:00:00Z',
-    related_games: [],
-  },
-
-  // 78. 書道シミュレーター3D
-  {
-    id: '78',
-    title: '書道シミュレーター3D',
-    slug: 'shodo-simulator-3d',
-    description: '書道をシミュレーションするゲーム',
-    official_url: 'https://x282665.com/',
-    developer: '不明',
-    developer_x: '',
-    genre: 'シミュレーション',
-    platform: ['PC', 'スマートフォン'],
-    price_type: '無料',
-    likes: null,
-    x_post_url: null,
-    thumbnail_url: 'https://images.unsplash.com/photo-1550684838-f340895590a8?w=800&auto=format&fit=crop',
-    controls: 'キーボード / タッチ',
-    is_featured: false,
-    is_new: true,
-    published_at: '2026-11-16T00:00:00Z',
-    related_games: [],
-  },
-
-  // 79. 一息で何歳まで
-  {
-    id: '79',
-    title: '一息で何歳まで',
-    slug: 'ikiki-de-nansai-made',
-    description: '一息で何歳まで推測するゲーム',
-    official_url: 'https://one-breath.pages.dev/',
-    developer: '不明',
-    developer_x: '',
-    genre: '謎解き',
-    platform: ['PC', 'スマートフォン'],
-    price_type: '無料',
-    likes: null,
-    x_post_url: null,
-    thumbnail_url: 'https://images.unsplash.com/photo-1550684838-f340895590a8?w=800&auto=format&fit=crop',
-    controls: 'キーボード / タッチ',
-    is_featured: false,
-    is_new: true,
-    published_at: '2026-11-16T00:00:00Z',
-    related_games: [],
-  },
-
-  // 80. あなたの指は何よりも大切です
-  {
-    id: '80',
-    title: 'あなたの指は何よりも大切です',
-    slug: 'anatono-yubi-wa-nanimorimo-taisetsu',
-    description: '指を大切にするゲーム',
-    official_url: 'https://unityroom.com/',
-    developer: '不明',
-    developer_x: '',
-    genre: 'ネタ・バカゲー',
-    platform: ['PC', 'スマートフォン'],
-    price_type: '無料',
-    likes: null,
-    x_post_url: null,
-    thumbnail_url: 'https://images.unsplash.com/photo-1559757175-5727aba48279?w=800&auto=format&fit=crop',
-    controls: 'マウス / タッチ',
-    is_featured: false,
-    is_new: true,
-    published_at: '2026-11-16T00:00:00Z',
-    related_games: [],
-  },
-
-  // 81. Starry Nightrider
-  {
-    id: '81',
+    id: '157',
     title: 'Starry Nightrider',
     slug: 'starry-nightrider',
     description: 'ゴッホの「星月夜」の中を走る3Dゲーム',
@@ -3614,10 +5174,9 @@ export const games: GameCard[] = [
     published_at: '2026-11-16T00:00:00Z',
     related_games: [],
   },
-
-  // 82. タトゥースタジオ
+  // 158. タトゥースタジオ
   {
-    id: '82',
+    id: '158',
     title: 'タトゥースタジオ',
     slug: 'tatoo-studio',
     description: '3Dの腕にお題の絵を彫る',
@@ -3636,10 +5195,9 @@ export const games: GameCard[] = [
     published_at: '2026-11-16T00:00:00Z',
     related_games: [],
   },
-
-  // 83. マグロ解体RTA
+  // 159. マグロ解体RTA
   {
-    id: '83',
+    id: '159',
     title: 'マグロ解体RTA',
     slug: 'maguro-kaitai-rta',
     description: 'マグロを素早く解体する',
@@ -3658,10 +5216,9 @@ export const games: GameCard[] = [
     published_at: '2026-11-16T00:00:00Z',
     related_games: [],
   },
-
-  // 84. スリープウォーズ
+  // 160. スリープウォーズ
   {
-    id: '84',
+    id: '160',
     title: 'スリープウォーズ',
     slug: 'sleep-wars',
     description: '見られない間に居眠りする',
@@ -3680,10 +5237,9 @@ export const games: GameCard[] = [
     published_at: '2026-11-16T00:00:00Z',
     related_games: [],
   },
-
-  // 85. ぶりをさばいていくゲーム
+  // 161. ぶりをさばいていくゲーム
   {
-    id: '85',
+    id: '161',
     title: 'ぶりをさばいていくゲーム',
     slug: 'buri-sabaki',
     description: 'ブリを3Dでさばく',
@@ -3702,10 +5258,9 @@ export const games: GameCard[] = [
     published_at: '2026-11-16T00:00:00Z',
     related_games: [],
   },
-
-  // 86. 壺くだり
+  // 162. 壺くだり
   {
-    id: '86',
+    id: '162',
     title: '壺くだり',
     slug: 'tsubokudari',
     description: '壺を割らずに階段を下る',
@@ -3724,10 +5279,9 @@ export const games: GameCard[] = [
     published_at: '2026-11-16T00:00:00Z',
     related_games: [],
   },
-
-  // 87. 今日からヘッドシェフ！
+  // 163. 今日からヘッドシェフ！
   {
-    id: '87',
+    id: '163',
     title: '今日からヘッドシェフ！',
     slug: 'head-chef',
     description: '厨房で料理人に指示を出す',
@@ -3746,10 +5300,9 @@ export const games: GameCard[] = [
     published_at: '2026-11-16T00:00:00Z',
     related_games: [],
   },
-
-  // 88. 日本列島を作るゲーム
+  // 164. 日本列島を作るゲーム
   {
-    id: '88',
+    id: '164',
     title: '日本列島を作るゲーム',
     slug: 'nihon-chizu-saku',
     description: '47都道府県を地図に配置する',
@@ -3768,10 +5321,9 @@ export const games: GameCard[] = [
     published_at: '2026-11-16T00:00:00Z',
     related_games: [],
   },
-
-  // 89. ヒツジガリ
+  // 165. ヒツジガリ
   {
-    id: '89',
+    id: '165',
     title: 'ヒツジガリ',
     slug: 'hitsujigari',
     description: '羊の毛を刈ってお題の形にする',
@@ -3790,10 +5342,9 @@ export const games: GameCard[] = [
     published_at: '2026-11-16T00:00:00Z',
     related_games: [],
   },
-
-  // 90. ギリギリ・ポリポリ
+  // 166. ギリギリ・ポリポリ
   {
-    id: '90',
+    id: '166',
     title: 'ギリギリ・ポリポリ',
     slug: 'girigiri-poripori',
     description: 'スティック菓子をギリギリまで食べる',
@@ -3812,10 +5363,9 @@ export const games: GameCard[] = [
     published_at: '2026-11-16T00:00:00Z',
     related_games: [],
   },
-
-  // 91. マエミロ
+  // 167. マエミロ
   {
-    id: '91',
+    id: '167',
     title: 'マエミロ',
     slug: 'maemiro',
     description: '歩きスマホの人のスマホを叩き落とす',
@@ -3834,10 +5384,9 @@ export const games: GameCard[] = [
     published_at: '2026-11-16T00:00:00Z',
     related_games: [],
   },
-
-  // 92. シタニダス
+  // 168. シタニダス
   {
-    id: '92',
+    id: '168',
     title: 'シタニダス',
     slug: 'shitanidasu',
     description: '上司より低い位置で名刺を渡す',
@@ -3856,10 +5405,9 @@ export const games: GameCard[] = [
     published_at: '2026-11-16T00:00:00Z',
     related_games: [],
   },
-
-  // 93. KERAUNOS
+  // 169. KERAUNOS
   {
-    id: '93',
+    id: '169',
     title: 'KERAUNOS',
     slug: 'keraunos',
     description: '巨大ボスと戦う3Dシューティング',
@@ -3878,10 +5426,9 @@ export const games: GameCard[] = [
     published_at: '2026-11-16T00:00:00Z',
     related_games: [],
   },
-
-  // 94. 赤い順
+  // 170. 赤い順
   {
-    id: '94',
+    id: '170',
     title: '赤い順',
     slug: 'akaijun',
     description: '赤色の割合が多い順に色を並べる',
@@ -3900,10 +5447,9 @@ export const games: GameCard[] = [
     published_at: '2026-11-16T00:00:00Z',
     related_games: [],
   },
-
-  // 95. どこからでも開けられません
+  // 171. どこからでも開けられません
   {
-    id: '95',
+    id: '171',
     title: 'どこからでも開けられません',
     slug: 'akeraremasen',
     description: '醤油の小袋を開けるゲーム',
@@ -3922,10 +5468,9 @@ export const games: GameCard[] = [
     published_at: '2026-11-16T00:00:00Z',
     related_games: [],
   },
-
-  // 96. 落とすな！単位！！！
+  // 172. 落とすな！単位！！！
   {
-    id: '96',
+    id: '172',
     title: '落とすな！単位！！！',
     slug: 'otosuna-tanni',
     description: '落ちてくる単位を拾う',
@@ -3944,10 +5489,9 @@ export const games: GameCard[] = [
     published_at: '2026-11-16T00:00:00Z',
     related_games: [],
   },
-
-  // 97. リフティングクイズ
+  // 173. リフティングクイズ
   {
-    id: '97',
+    id: '173',
     title: 'リフティングクイズ',
     slug: 'lifting-quiz',
     description: 'リフティングしながらクイズに回答',
@@ -3966,10 +5510,9 @@ export const games: GameCard[] = [
     published_at: '2026-11-16T00:00:00Z',
     related_games: [],
   },
-
-  // 98. うな重RTA
+  // 174. うな重RTA
   {
-    id: '98',
+    id: '174',
     title: 'うな重RTA',
     slug: 'unaju-rta',
     description: 'うなぎをさばいて蒲焼にする',
@@ -3988,10 +5531,9 @@ export const games: GameCard[] = [
     published_at: '2026-11-16T00:00:00Z',
     related_games: [],
   },
-
-  // 99. ぐるぐる釘打ち
+  // 175. ぐるぐる釘打ち
   {
-    id: '99',
+    id: '175',
     title: 'ぐるぐる釘打ち',
     slug: 'guruguru-kugi',
     description: '回る丸太に釘を打ち込む',
@@ -4010,10 +5552,9 @@ export const games: GameCard[] = [
     published_at: '2026-11-16T00:00:00Z',
     related_games: [],
   },
-
-  // 100. お金受け取りゲーム
+  // 176. お金受け取りゲーム
   {
-    id: '100',
+    id: '176',
     title: 'お金受け取りゲーム',
     slug: 'okane-uketori',
     description: 'タイミングを見てお金を受け取る',
@@ -4032,10 +5573,9 @@ export const games: GameCard[] = [
     published_at: '2026-11-16T00:00:00Z',
     related_games: [],
   },
-
-  // 101. ぶっとび大車輪
+  // 177. ぶっとび大車輪
   {
-    id: '101',
+    id: '177',
     title: 'ぶっとび大車輪',
     slug: 'buttobi-daisharin',
     description: '鉄棒で加速して飛距離を競う',
@@ -4054,10 +5594,9 @@ export const games: GameCard[] = [
     published_at: '2026-11-16T00:00:00Z',
     related_games: [],
   },
-
-  // 102. エレベーターガール 〜語呂の導き〜
+  // 178. エレベーターガール 〜語呂の導き〜
   {
-    id: '102',
+    id: '178',
     title: 'エレベーターガール 〜語呂の導き〜',
     slug: 'elevator-girl',
     description: '語呂合わせを解いて客を案内する',
@@ -4076,10 +5615,9 @@ export const games: GameCard[] = [
     published_at: '2026-11-16T00:00:00Z',
     related_games: [],
   },
-
-  // 103. タレナゾリ
+  // 179. タレナゾリ
   {
-    id: '103',
+    id: '179',
     title: 'タレナゾリ',
     slug: 'tarenazori',
     description: 'マヨネーズでお好み焼きに絵を描く',
@@ -4098,10 +5636,9 @@ export const games: GameCard[] = [
     published_at: '2026-11-16T00:00:00Z',
     related_games: [],
   },
-
-  // 104. らくがきロード
+  // 180. らくがきロード
   {
-    id: '104',
+    id: '180',
     title: 'らくがきロード',
     slug: 'rakugaki-road',
     description: '描いた線でキャラクターを導く',
@@ -4120,10 +5657,9 @@ export const games: GameCard[] = [
     published_at: '2026-11-16T00:00:00Z',
     related_games: [],
   },
-
-  // 105. ブレーメン音楽隊の幅跳び
+  // 181. ブレーメン音楽隊の幅跳び
   {
-    id: '105',
+    id: '181',
     title: 'ブレーメン音楽隊の幅跳び',
     slug: 'bremen-jump',
     description: '動物たちでジャンプ距離を競う',
@@ -4142,10 +5678,9 @@ export const games: GameCard[] = [
     published_at: '2026-11-16T00:00:00Z',
     related_games: [],
   },
-
-  // 106. まめ、わける。
+  // 182. まめ、わける。
   {
-    id: '106',
+    id: '182',
     title: 'まめ、わける。',
     slug: 'mame-wakeru',
     description: 'あずきと黒豆を仕分ける',
@@ -4164,10 +5699,9 @@ export const games: GameCard[] = [
     published_at: '2026-11-16T00:00:00Z',
     related_games: [],
   },
-
-  // 107. カップ焼きそばの湯切りで、麺を1本も落とすな。
+  // 183. カップ焼きそばの湯切りで、麺を1本も落とすな。
   {
-    id: '107',
+    id: '183',
     title: 'カップ焼きそばの湯切りで、麺を1本も落とすな。',
     slug: 'yugiri',
     description: '麺を落とさず湯切りする',
@@ -4186,10 +5720,9 @@ export const games: GameCard[] = [
     published_at: '2026-11-16T00:00:00Z',
     related_games: [],
   },
-
-  // 108. 日本の重心
+  // 184. 日本の重心
   {
-    id: '108',
+    id: '184',
     title: '日本の重心',
     slug: 'nihon-juushin',
     description: '日本地図を棒一本で支える',
@@ -4208,10 +5741,9 @@ export const games: GameCard[] = [
     published_at: '2026-11-16T00:00:00Z',
     related_games: [],
   },
-
-  // 109. タピオカだけ残る
+  // 185. タピオカだけ残る
   {
-    id: '109',
+    id: '185',
     title: 'タピオカだけ残る',
     slug: 'tapioca-dake',
     description: 'タピオカを残さず飲み切る',
@@ -4230,10 +5762,9 @@ export const games: GameCard[] = [
     published_at: '2026-11-16T00:00:00Z',
     related_games: [],
   },
-
-  // 110. バリカン一発勝負
+  // 186. バリカン一発勝負
   {
-    id: '110',
+    id: '186',
     title: 'バリカン一発勝負',
     slug: 'barikan',
     description: '注文通りに髪を刈る',
@@ -4252,10 +5783,9 @@ export const games: GameCard[] = [
     published_at: '2026-11-16T00:00:00Z',
     related_games: [],
   },
-
-  // 111. あ、うん。
+  // 187. あ、うん。
   {
-    id: '111',
+    id: '187',
     title: 'あ、うん。',
     slug: 'aun',
     description: '夫婦でタイミングを合わせる',
@@ -4274,10 +5804,9 @@ export const games: GameCard[] = [
     published_at: '2026-11-16T00:00:00Z',
     related_games: [],
   },
-
-  // 112. Leilão de Craques
+  // 188. Leilão de Craques
   {
-    id: '112',
+    id: '188',
     title: 'Leilão de Craques',
     slug: 'leilao-de-craques',
     description: 'サッカー選手を競り落としてチームを作る',
@@ -4296,10 +5825,9 @@ export const games: GameCard[] = [
     published_at: '2026-11-16T00:00:00Z',
     related_games: [],
   },
-
-  // 113. ヨゴシロボ
+  // 189. ヨゴシロボ
   {
-    id: '113',
+    id: '189',
     title: 'ヨゴシロボ',
     slug: 'yogoshirobo',
     description: '掃除ロボットで部屋を汚す',
@@ -4318,10 +5846,9 @@ export const games: GameCard[] = [
     published_at: '2026-11-16T00:00:00Z',
     related_games: [],
   },
-
-  // 114. ハンケツゲーム
+  // 190. ハンケツゲーム
   {
-    id: '114',
+    id: '190',
     title: 'ハンケツゲーム',
     slug: 'hanketsu-game',
     description: '裁判で「判決」か「半ケツ」かを選ぶ',
@@ -4340,10 +5867,9 @@ export const games: GameCard[] = [
     published_at: '2026-11-16T00:00:00Z',
     related_games: [],
   },
-
-  // 115. エアーホッケ
+  // 191. エアーホッケ
   {
-    id: '115',
+    id: '191',
     title: 'エアーホッケ',
     slug: 'air-hokke',
     description: 'エアホッケー',
@@ -4362,10 +5888,9 @@ export const games: GameCard[] = [
     published_at: '2026-11-16T00:00:00Z',
     related_games: [],
   },
-
-  // 116. Onze Prime
+  // 192. Onze Prime
   {
-    id: '116',
+    id: '192',
     title: 'Onze Prime',
     slug: 'onze-prime',
     description: 'サッカー選手を選んで最強の11人を作る',
@@ -4384,10 +5909,9 @@ export const games: GameCard[] = [
     published_at: '2026-11-16T00:00:00Z',
     related_games: [],
   },
-
-  // 117. Turbo Tails
+  // 193. Turbo Tails
   {
-    id: '117',
+    id: '193',
     title: 'Turbo Tails',
     slug: 'turbo-tails',
     description: '3Dカートレース',
@@ -4406,10 +5930,9 @@ export const games: GameCard[] = [
     published_at: '2026-11-16T00:00:00Z',
     related_games: [],
   },
-
-  // 118. Cozy Lisbon
+  // 194. Cozy Lisbon
   {
-    id: '118',
+    id: '194',
     title: 'Cozy Lisbon',
     slug: 'cozy-lisbon',
     description: '小型飛行機でリスボンを飛ぶ',
@@ -4428,10 +5951,9 @@ export const games: GameCard[] = [
     published_at: '2026-11-16T00:00:00Z',
     related_games: [],
   },
-
-  // 119. Samguk Shooter
+  // 195. Samguk Shooter
   {
-    id: '119',
+    id: '195',
     title: 'Samguk Shooter',
     slug: 'samguk-shooter',
     description: '三国志テーマのバブルシューター',
@@ -4450,10 +5972,9 @@ export const games: GameCard[] = [
     published_at: '2026-11-16T00:00:00Z',
     related_games: [],
   },
-
-  // 120. SKYFLARE
+  // 196. SKYFLARE
   {
-    id: '120',
+    id: '196',
     title: 'SKYFLARE',
     slug: 'skyflare',
     description: '戦闘機で敵と戦う3Dゲーム',
@@ -4472,10 +5993,9 @@ export const games: GameCard[] = [
     published_at: '2026-11-16T00:00:00Z',
     related_games: [],
   },
-
-  // 121. ボクセル四駆
+  // 197. ボクセル四駆
   {
-    id: '121',
+    id: '197',
     title: 'ボクセル四駆',
     slug: 'voxel4wd',
     description: 'ブロックを組み立てて四駆を作りレース',
@@ -4494,10 +6014,9 @@ export const games: GameCard[] = [
     published_at: '2026-10-22T00:00:00Z',
     related_games: [],
   },
-
-  // 122. SkyTrap
+  // 198. SkyTrap
   {
-    id: '122',
+    id: '198',
     title: 'SkyTrap',
     slug: 'skytrap',
     description: '戦闘機でミサイルを避けて戦う',
@@ -4516,10 +6035,9 @@ export const games: GameCard[] = [
     published_at: '2026-10-22T00:00:00Z',
     related_games: [],
   },
-
-  // 123. Cerebro de Letras
+  // 199. Cerebro de Letras
   {
-    id: '123',
+    id: '199',
     title: 'Cerebro de Letras',
     slug: 'cerebro-de-letras',
     description: 'スペイン語の文字探しパズル',
@@ -4538,10 +6056,9 @@ export const games: GameCard[] = [
     published_at: '2026-10-22T00:00:00Z',
     related_games: [],
   },
-
-  // 124. Rotor SOS
+  // 200. Rotor SOS
   {
-    id: '124',
+    id: '200',
     title: 'Rotor SOS',
     slug: 'rotor-sos',
     description: 'ヘリコプターで救助するレトロゲーム',
@@ -4560,10 +6077,9 @@ export const games: GameCard[] = [
     published_at: '2026-10-22T00:00:00Z',
     related_games: [],
   },
-
-  // 125. シグナル・ラン 灯台へ走れ
+  // 201. シグナル・ラン 灯台へ走れ
   {
-    id: '125',
+    id: '201',
     title: 'シグナル・ラン 灯台へ走れ',
     slug: 'signal-run',
     description: '仲間を動かして通信を取り戻す戦術ゲーム',
@@ -4583,6 +6099,8 @@ export const games: GameCard[] = [
     related_games: [],
   },
 ];
+
+
 
 export function getGameBySlug(slug: string): GameCard | undefined {
   return games.find((g) => g.slug === slug);
