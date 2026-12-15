@@ -1,8 +1,7 @@
 import Link from 'next/link';
 import Image from 'next/image';
 import { notFound } from 'next/navigation';
-import { Gamepad2, Monitor, Smartphone, X, Link as LinkIcon, User } from 'lucide-react';
-import { cn } from '@/lib/utils';
+import { X, Link as LinkIcon, User } from 'lucide-react';
 import { games, getGameBySlug, getRelatedGames } from '@/data/games';
 
 export const generateStaticParams = async () => {
@@ -155,7 +154,7 @@ export default async function GameDetailPage({
               </div>
               {game.developer_x && (
                 <a
-                  href={game.developer_x}
+                  href={game.developer_x.startsWith('http') ? game.developer_x : `https://x.com/${game.developer_x.replace(/^@/, '')}`}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="flex items-center gap-2 text-sm text-indigo-600 hover:underline"

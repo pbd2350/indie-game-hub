@@ -54,7 +54,7 @@ export function GameCard({ game, variant = 'default' }: GameCardProps) {
         <div className="mt-3 flex flex-wrap gap-2 text-xs text-gray-400">
           {game.platform && game.platform.length > 0 && (
             <>
-              {game.platform.includes('pc') && (
+              {game.platform.includes('PC') && (
                 <span className="flex items-center gap-1">
                   <Monitor className="w-3 h-3" /> PC
                 </span>
