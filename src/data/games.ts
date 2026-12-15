@@ -2397,6 +2397,1206 @@ KEPIGAME（https://kepigame.com/）で公開中です。`,
     published_at: '2026-11-23T00:00:00Z',
     related_games: [],
   },
+
+  // 51. 名画のおなおし屋
+  {
+    id: '51',
+    title: '名画のおなおし屋',
+    slug: 'meiga-onoya',
+    description: '名画を修復するパズルゲーム',
+    detail_description: `名画のおなおし屋は、名画を修復するパズルゲームです。
+
+## ゲームの内容
+名画を修復するパズルゲームです。
+
+## 特徴
+- シンプルな操作
+- 名画を修復する
+- 短時間で遊べます
+
+## おすすめポイント
+名画を修復する感触が楽しいゲームです。
+
+## 遊び方
+1. ゲームを開始します
+2. 名画を修復します
+3. 名画を完成させます
+
+## 操作方法
+マウスまたはタッチで操作します。
+
+## 制作者情報
+制作者：不明`,
+    developer: '不明',
+    developer_x: '',
+    developer_website: 'https://unboring-studio.com/',
+    official_url: 'https://unboring-studio.com/',
+    x_url: '',
+    x_post_url: null,
+    thumbnail_url: 'https://images.unsplash.com/photo-1578321272360-b52e19c67d43?w=800&auto=format&fit=crop',
+    platform: ['PC', 'スマートフォン'],
+    player_count: '1人',
+    price_type: '無料',
+    language: ['日本語'],
+    controls: 'マウス / タッチ',
+    genre: 'パズル',
+    is_featured: false,
+    is_new: true,
+    published_at: '2026-12-10T00:00:00Z',
+    related_games: [],
+  },
+
+  // 52. インターネットおおきなかぶ
+  {
+    id: '52',
+    title: 'インターネットおおきなかぶ',
+    slug: 'internet-ookina-kabu',
+    description: 'インターネットで大きなかぶを引き抜くゲーム',
+    detail_description: `インターネットおおきなかぶは、インターネットで大きなかぶを引き抜くゲームです。
+
+## ゲームの内容
+インターネットで大きなかぶを引き抜くゲームです。
+
+## 特徴
+- シンプルな操作
+- 大きなかぶを引き抜く
+- 短時間で遊べます
+
+## おすすめポイント
+大きなかぶを引き抜く感触が楽しいゲームです。
+
+## 遊び方
+1. ゲームを開始します
+2. 大きなかぶを引き抜きます
+3. 完成させます
+
+## 操作方法
+マウスまたはタッチで操作します。
+
+## 制作者情報
+制作者：不明`,
+    developer: '不明',
+    developer_x: '',
+    developer_website: 'https://zounoashi.com/',
+    official_url: 'https://zounoashi.com/',
+    x_url: '',
+    x_post_url: null,
+    thumbnail_url: 'https://images.unsplash.com/photo-1603452609457-1425c77d04bb?w=800&auto=format&fit=crop',
+    platform: ['PC', 'スマートフォン'],
+    player_count: '1人',
+    price_type: '無料',
+    language: ['日本語'],
+    controls: 'マウス / タッチ',
+    genre: 'アクション',
+    is_featured: false,
+    is_new: true,
+    published_at: '2026-11-16T00:00:00Z',
+    related_games: [],
+  },
+
+  // 53. 書道シミュレーター3D
+  {
+    id: '53',
+    title: '書道シミュレーター3D',
+    slug: 'shodo-simulator-3d',
+    description: '書道をシミュレーションするゲーム',
+    detail_description: `書道シミュレーター3Dは、書道をシミュレーションするゲームです。
+
+## ゲームの内容
+書道をシミュレーションするゲームです。
+
+## 特徴
+- シンプルな操作
+- 書道を体験できる
+- 短時間で遊べます
+
+## おすすめポイント
+書道を体験できる感触が楽しいゲームです。
+
+## 遊び方
+1. ゲームを開始します
+2. 筆を運びます
+3. 文字を書きます
+
+## 操作方法
+マウスまたはタッチで操作します。
+
+## 制作者情報
+制作者：不明`,
+    developer: '不明',
+    developer_x: '',
+    developer_website: 'https://x282665.com/',
+    official_url: 'https://x282665.com/',
+    x_url: '',
+    x_post_url: null,
+    thumbnail_url: 'https://images.unsplash.com/photo-1550684838-f340895590a8?w=800&auto=format&fit=crop',
+    platform: ['PC', 'スマートフォン'],
+    player_count: '1人',
+    price_type: '無料',
+    language: ['日本語'],
+    controls: 'マウス / タッチ',
+    genre: 'シミュレーション',
+    is_featured: false,
+    is_new: true,
+    published_at: '2026-11-16T00:00:00Z',
+    related_games: [],
+  },
+
+  // 54. 一息で何歳まで
+  {
+    id: '54',
+    title: '一息で何歳まで',
+    slug: 'ikiki-de-nansai-made',
+    description: '一息で何歳まで推測するゲーム',
+    detail_description: `一息で何歳までは、一息で何歳まで推測するゲームです。
+
+## ゲームの内容
+一息で何歳まで推測するゲームです。
+
+## 特徴
+- シンプルな操作
+- 年齢を推測する
+- 短時間で遊べます
+
+## おすすめポイント
+年齢を推測する感触が楽しいゲームです。
+
+## 遊び方
+1. ゲームを開始します
+2. 年齢を推測します
+3. 結果を確認します
+
+## 操作方法
+マウスまたはタッチで操作します。
+
+## 制作者情報
+制作者：不明`,
+    developer: '不明',
+    developer_x: '',
+    developer_website: 'https://one-breath.pages.dev/',
+    official_url: 'https://one-breath.pages.dev/',
+    x_url: '',
+    x_post_url: null,
+    thumbnail_url: 'https://images.unsplash.com/photo-1550684838-f340895590a8?w=800&auto=format&fit=crop',
+    platform: ['PC', 'スマートフォン'],
+    player_count: '1人',
+    price_type: '無料',
+    language: ['日本語'],
+    controls: 'マウス / タッチ',
+    genre: '謎解き',
+    is_featured: false,
+    is_new: true,
+    published_at: '2026-11-16T00:00:00Z',
+    related_games: [],
+  },
+
+  // 55. あなたの指は何よりも大切です
+  {
+    id: '55',
+    title: 'あなたの指は何よりも大切です',
+    slug: 'anatono-yubi-wa-nanimorimo-taisetsu-desu',
+    description: '指を大切にするゲーム',
+    detail_description: `あなたの指は何よりも大切ですは、指を大切にするゲームです。
+
+## ゲームの内容
+指を大切にするゲームです。
+
+## 特徴
+- シンプルな操作
+- 指を大切にする
+- 短時間で遊べます
+
+## おすすめポイント
+指を大切にする感触が楽しいゲームです。
+
+## 遊び方
+1. ゲームを開始します
+2. 指を大切にします
+3. 完成させます
+
+## 操作方法
+マウスまたはタッチで操作します。
+
+## 制作者情報
+制作者：不明`,
+    developer: '不明',
+    developer_x: '',
+    developer_website: 'https://unityroom.com/',
+    official_url: 'https://unityroom.com/',
+    x_url: '',
+    x_post_url: null,
+    thumbnail_url: 'https://images.unsplash.com/photo-1559757175-5727aba48279?w=800&auto=format&fit=crop',
+    platform: ['PC', 'スマートフォン'],
+    player_count: '1人',
+    price_type: '無料',
+    language: ['日本語'],
+    controls: 'マウス / タッチ',
+    genre: 'ネタ・バカゲー',
+    is_featured: false,
+    is_new: true,
+    published_at: '2026-11-16T00:00:00Z',
+    related_games: [],
+  },
+
+  // 56. スワイプで加速する牛
+  {
+    id: '56',
+    title: 'スワイプで加速する牛',
+    slug: 'swipe-accelerating-cow',
+    description: 'スワイプで牛を加速させるゲーム',
+    detail_description: `スワイプで加速する牛は、スワイプで牛を加速させるゲームです。
+
+## ゲームの内容
+スワイプで牛を加速させるゲームです。
+
+## 特徴
+- シンプルな操作
+- 牛を加速させる
+- 短時間で遊べます
+
+## おすすめポイント
+牛を加速させる感触が楽しいゲームです。
+
+## 遊び方
+1. ゲームを開始します
+2. スワイプで牛を加速させます
+3. 牛を走らせます
+
+## 操作方法
+マウスまたはタッチで操作します。
+
+## 制作者情報
+制作者：不明`,
+    developer: '不明',
+    developer_x: '',
+    developer_website: 'https://www.zounoashi.com/',
+    official_url: 'https://www.zounoashi.com/',
+    x_url: '',
+    x_post_url: null,
+    thumbnail_url: 'https://images.unsplash.com/photo-1552005657-c77d77e98734?w=800&auto=format&fit=crop',
+    platform: ['PC', 'スマートフォン'],
+    player_count: '1人',
+    price_type: '無料',
+    language: ['日本語'],
+    controls: 'マウス / タッチ',
+    genre: 'アクション',
+    is_featured: false,
+    is_new: true,
+    published_at: '2026-11-16T00:00:00Z',
+    related_games: [],
+  },
+
+  // 57. 情報量ダービー
+  {
+    id: '57',
+    title: '情報量ダービー',
+    slug: 'johoryo-darby',
+    description: '情報量を競うゲーム',
+    detail_description: `情報量ダービーは、情報量を競うゲームです。
+
+## ゲームの内容
+情報量を競うゲームです。
+
+## 特徴
+- シンプルな操作
+- 情報量を競う
+- 短時間で遊べます
+
+## おすすめポイント
+情報量を競う感触が楽しいゲームです。
+
+## 遊び方
+1. ゲームを開始します
+2. 情報量を競います
+3. 結果を確認します
+
+## 操作方法
+マウスまたはタッチで操作します。
+
+## 制作者情報
+制作者：不明`,
+    developer: '不明',
+    developer_x: '',
+    developer_website: 'https://www.zounoashi.com/',
+    official_url: 'https://www.zounoashi.com/',
+    x_url: '',
+    x_post_url: null,
+    thumbnail_url: 'https://images.unsplash.com/photo-1550751827-4bd374c3f58b?w=800&auto=format&fit=crop',
+    platform: ['PC', 'スマートフォン'],
+    player_count: '1人',
+    price_type: '無料',
+    language: ['日本語'],
+    controls: 'マウス / タッチ',
+    genre: '謎解き',
+    is_featured: false,
+    is_new: true,
+    published_at: '2026-11-16T00:00:00Z',
+    related_games: [],
+  },
+
+  // 58. トルコアイス3D
+  {
+    id: '58',
+    title: 'トルコアイス3D',
+    slug: 'turkish-ice-cream-3d',
+    description: 'トルコアイスを作るゲーム',
+    detail_description: `トルコアイス3Dは、トルコアイスを作るゲームです。
+
+## ゲームの内容
+トルコアイスを作るゲームです。
+
+## 特徴
+- シンプルな操作
+- トルコアイスを作る
+- 短時間で遊べます
+
+## おすすめポイント
+トルコアイスを作る感触が楽しいゲームです。
+
+## 遊び方
+1. ゲームを開始します
+2. トルコアイスを作ります
+3. 完成させます
+
+## 操作方法
+マウスまたはタッチで操作します。
+
+## 制作者情報
+制作者：不明`,
+    developer: '不明',
+    developer_x: '',
+    developer_website: 'https://x282665.com/',
+    official_url: 'https://x282665.com/',
+    x_url: '',
+    x_post_url: null,
+    thumbnail_url: 'https://images.unsplash.com/photo-1563986768609-322da13575f3?w=800&auto=format&fit=crop',
+    platform: ['PC', 'スマートフォン'],
+    player_count: '1人',
+    price_type: '無料',
+    language: ['日本語'],
+    controls: 'マウス / タッチ',
+    genre: 'シミュレーション',
+    is_featured: false,
+    is_new: true,
+    published_at: '2026-11-16T00:00:00Z',
+    related_games: [],
+  },
+
+  // 59. 人生のレールから外れないようにするゲーム
+  {
+    id: '59',
+    title: '人生のレールから外れないようにするゲーム',
+    slug: 'jinsei-no-reeru',
+    description: 'レールから外れないようにするゲーム',
+    detail_description: `人生のレールから外れないようにするゲームは、人生のレールから外れないようにするゲームです。
+
+## ゲームの内容
+人生のレールから外れないようにするゲームです。
+
+## 特徴
+- シンプルな操作
+- レールから外れない
+- 短時間で遊べます
+
+## おすすめポイント
+レールから外れない感触が楽しいゲームです。
+
+## 遊び方
+1. ゲームを開始します
+2. レールから外れないようにします
+3. 完成させます
+
+## 操作方法
+マウスまたはタッチで操作します。
+
+## 制作者情報
+制作者：不明`,
+    developer: '不明',
+    developer_x: '',
+    developer_website: 'https://kskdazegames.com/',
+    official_url: 'https://kskdazegames.com/',
+    x_url: '',
+    x_post_url: null,
+    thumbnail_url: 'https://images.unsplash.com/photo-1504198351097-3e4196518e27?w=800&auto=format&fit=crop',
+    platform: ['PC', 'スマートフォン'],
+    player_count: '1人',
+    price_type: '無料',
+    language: ['日本語'],
+    controls: 'マウス / タッチ',
+    genre: 'シミュレーション',
+    is_featured: false,
+    is_new: true,
+    published_at: '2026-11-16T00:00:00Z',
+    related_games: [],
+  },
+
+  // 60. たこ焼き日和
+  {
+    id: '60',
+    title: 'たこ焼き日和',
+    slug: 'takoyaki-hiyori',
+    description: 'たこ焼きを作るゲーム',
+    detail_description: `たこ焼き日和は、たこ焼きを作るゲームです。
+
+## ゲームの内容
+たこ焼きを作るゲームです。
+
+## 特徴
+- シンプルな操作
+- たこ焼きを作る
+- 短時間で遊べます
+
+## おすすめポイント
+たこ焼きを作る感触が楽しいゲームです。
+
+## 遊び方
+1. ゲームを開始します
+2. たこ焼きを作ります
+3. 完成させます
+
+## 操作方法
+マウスまたはタッチで操作します。
+
+## 制作者情報
+制作者：不明`,
+    developer: '不明',
+    developer_x: '',
+    developer_website: 'https://aoparker-games.pages.dev/',
+    official_url: 'https://aoparker-games.pages.dev/',
+    x_url: '',
+    x_post_url: null,
+    thumbnail_url: 'https://images.unsplash.com/photo-1561290517-d07644c6808f?w=800&auto=format&fit=crop',
+    platform: ['PC', 'スマートフォン'],
+    player_count: '1人',
+    price_type: '無料',
+    language: ['日本語'],
+    controls: 'マウス / タッチ',
+    genre: 'シミュレーション',
+    is_featured: false,
+    is_new: true,
+    published_at: '2026-11-16T00:00:00Z',
+    related_games: [],
+  },
+
+  // 61. 都道府県ゲーム
+  {
+    id: '61',
+    title: '都道府県ゲーム',
+    slug: 'todofuken-game',
+    description: '都道府県を当てるゲーム',
+    detail_description: `都道府県ゲームは、都道府県を当てるゲームです。
+
+## ゲームの内容
+都道府県を当てるゲームです。
+
+## 特徴
+- シンプルな操作
+- 都道府県を当てる
+- 短時間で遊べます
+
+## おすすめポイント
+都道府県を当てる感触が楽しいゲームです。
+
+## 遊び方
+1. ゲームを開始します
+2. 都道府県を当てます
+3. 完成させます
+
+## 操作方法
+マウスまたはタッチで操作します。
+
+## 制作者情報
+制作者：不明`,
+    developer: '不明',
+    developer_x: '',
+    developer_website: 'https://buzzneta-kaisetsu.com/indie-game-matome/',
+    official_url: 'https://buzzneta-kaisetsu.com/indie-game-matome/',
+    x_url: '',
+    x_post_url: null,
+    thumbnail_url: 'https://images.unsplash.com/photo-1568745526177-8d78a0369cec?w=800&auto=format&fit=crop',
+    platform: ['PC', 'スマートフォン'],
+    player_count: '1人',
+    price_type: '無料',
+    language: ['日本語'],
+    controls: 'マウス / タッチ',
+    genre: 'パズル',
+    is_featured: false,
+    is_new: true,
+    published_at: '2026-11-16T00:00:00Z',
+    related_games: [],
+  },
+
+  // 62. 地下通路
+  {
+    id: '62',
+    title: '地下通路',
+    slug: 'chikadotsuro',
+    description: '地下通路を進むゲーム',
+    detail_description: `地下通路は、地下通路を進むゲームです。
+
+## ゲームの内容
+地下通路を進むゲームです。
+
+## 特徴
+- シンプルな操作
+- 地下通路を進む
+- 短時間で遊べます
+
+## おすすめポイント
+地下通路を進む感触が楽しいゲームです。
+
+## 遊び方
+1. ゲームを開始します
+2. 地下通路を進みます
+3. 完成させます
+
+## 操作方法
+マウスまたはタッチで操作します。
+
+## 制作者情報
+制作者：不明`,
+    developer: '不明',
+    developer_x: '',
+    developer_website: 'https://buzzneta-kaisetsu.com/indie-game-matome/',
+    official_url: 'https://buzzneta-kaisetsu.com/indie-game-matome/',
+    x_url: '',
+    x_post_url: null,
+    thumbnail_url: 'https://images.unsplash.com/photo-1561041935-38dc2d6bb3e5?w=800&auto=format&fit=crop',
+    platform: ['PC', 'スマートフォン'],
+    player_count: '1人',
+    price_type: '無料',
+    language: ['日本語'],
+    controls: 'マウス / タッチ',
+    genre: '謎解き',
+    is_featured: false,
+    is_new: true,
+    published_at: '2026-11-16T00:00:00Z',
+    related_games: [],
+  },
+
+  // 63. 8236分の1
+  {
+    id: '63',
+    title: '8236分の1',
+    slug: '8236bunnoichi',
+    description: '8236分の1を当てるゲーム',
+    detail_description: `8236分の1は、8236分の1を当てるゲームです。
+
+## ゲームの内容
+8236分の1を当てるゲームです。
+
+## 特徴
+- シンプルな操作
+- 8236分の1を当てる
+- 短時間で遊べます
+
+## おすすめポイント
+8236分の1を当てる感触が楽しいゲームです。
+
+## 遊び方
+1. ゲームを開始します
+2. 8236分の1を当てます
+3. 完成させます
+
+## 操作方法
+マウスまたはタッチで操作します。
+
+## 制作者情報
+制作者：不明`,
+    developer: '不明',
+    developer_x: '',
+    developer_website: 'https://buzzneta-kaisetsu.com/indie-game-matome/',
+    official_url: 'https://buzzneta-kaisetsu.com/indie-game-matome/',
+    x_url: '',
+    x_post_url: null,
+    thumbnail_url: 'https://images.unsplash.com/photo-1550684838-f340895590a8?w=800&auto=format&fit=crop',
+    platform: ['PC', 'スマートフォン'],
+    player_count: '1人',
+    price_type: '無料',
+    language: ['日本語'],
+    controls: 'マウス / タッチ',
+    genre: '謎解き',
+    is_featured: false,
+    is_new: true,
+    published_at: '2026-11-16T00:00:00Z',
+    related_games: [],
+  },
+
+  // 64. ひと筆ハンマー
+  {
+    id: '64',
+    title: 'ひと筆ハンマー',
+    slug: 'hitofude-hammer',
+    description: '一筆でハンマーを描くゲーム',
+    detail_description: `ひと筆ハンマーは、一筆でハンマーを描くゲームです。
+
+## ゲームの内容
+一筆でハンマーを描くゲームです。
+
+## 特徴
+- シンプルな操作
+- ハンマーを描く
+- 短時間で遊べます
+
+## おすすめポイント
+ハンマーを描く感触が楽しいゲームです。
+
+## 遊び方
+1. ゲームを開始します
+2. ハンマーを描きます
+3. 完成させます
+
+## 操作方法
+マウスまたはタッチで操作します。
+
+## 制作者情報
+制作者：不明`,
+    developer: '不明',
+    developer_x: '',
+    developer_website: 'https://buzzneta-kaisetsu.com/indie-game-matome/',
+    official_url: 'https://buzzneta-kaisetsu.com/indie-game-matome/',
+    x_url: '',
+    x_post_url: null,
+    thumbnail_url: 'https://images.unsplash.com/photo-1589827318444-4ed6668f2f59?w=800&auto=format&fit=crop',
+    platform: ['PC', 'スマートフォン'],
+    player_count: '1人',
+    price_type: '無料',
+    language: ['日本語'],
+    controls: 'マウス / タッチ',
+    genre: 'パズル',
+    is_featured: false,
+    is_new: true,
+    published_at: '2026-11-16T00:00:00Z',
+    related_games: [],
+  },
+
+  // 65. 多数派にならないと死ぬゲーム
+  {
+    id: '65',
+    title: '多数派にならないと死ぬゲーム',
+    slug: 'tasusuharo-ni-naranai-to-shinu-game',
+    description: '多数派にならないと死ぬゲーム',
+    detail_description: `多数派にならないと死ぬゲームは、多数派にならないと死ぬゲームです。
+
+## ゲームの内容
+多数派にならないと死ぬゲームです。
+
+## 特徴
+- シンプルな操作
+- 多数派にならない
+- 短時間で遊べます
+
+## おすすめポイント
+多数派にならない感触が楽しいゲームです。
+
+## 遊び方
+1. ゲームを開始します
+2. 多数派にならないようにします
+3. 完成させます
+
+## 操作方法
+マウスまたはタッチで操作します。
+
+## 制作者情報
+制作者：不明`,
+    developer: '不明',
+    developer_x: '',
+    developer_website: 'https://buzzneta-kaisetsu.com/indie-game-matome/',
+    official_url: 'https://buzzneta-kaisetsu.com/indie-game-matome/',
+    x_url: '',
+    x_post_url: null,
+    thumbnail_url: 'https://images.unsplash.com/photo-1550684838-f340895590a8?w=800&auto=format&fit=crop',
+    platform: ['PC', 'スマートフォン'],
+    player_count: '1人',
+    price_type: '無料',
+    language: ['日本語'],
+    controls: 'マウス / タッチ',
+    genre: 'シミュレーション',
+    is_featured: false,
+    is_new: true,
+    published_at: '2026-11-16T00:00:00Z',
+    related_games: [],
+  },
+
+  // 66. ジャンプスケアトレーナー
+  {
+    id: '66',
+    title: 'ジャンプスケアトレーナー',
+    slug: 'jump-scare-trainer',
+    description: 'ジャンプスケアに慣れるゲーム',
+    detail_description: `ジャンプスケアトレーナーは、ジャンプスケアに慣れるゲームです。
+
+## ゲームの内容
+ジャンプスケアに慣れるゲームです。
+
+## 特徴
+- シンプルな操作
+- ジャンプスケアに慣れる
+- 短時間で遊べます
+
+## おすすめポイント
+ジャンプスケアに慣れる感触が楽しいゲームです。
+
+## 遊び方
+1. ゲームを開始します
+2. ジャンプスケアに慣れます
+3. 完成させます
+
+## 操作方法
+マウスまたはタッチで操作します。
+
+## 制作者情報
+制作者：不明`,
+    developer: '不明',
+    developer_x: '',
+    developer_website: 'https://buzzneta-kaisetsu.com/indie-game-matome/',
+    official_url: 'https://buzzneta-kaisetsu.com/indie-game-matome/',
+    x_url: '',
+    x_post_url: null,
+    thumbnail_url: 'https://images.unsplash.com/photo-1592194602672-81cb46085844?w=800&auto=format&fit=crop',
+    platform: ['PC', 'スマートフォン'],
+    player_count: '1人',
+    price_type: '無料',
+    language: ['日本語'],
+    controls: 'マウス / タッチ',
+    genre: 'ホラー',
+    is_featured: false,
+    is_new: true,
+    published_at: '2026-11-16T00:00:00Z',
+    related_games: [],
+  },
+
+  // 67. 球審ジャッジ
+  {
+    id: '67',
+    title: '球審ジャッジ',
+    slug: 'kyushin-judge',
+    description: '球審として球をジャッジするゲーム',
+    detail_description: `球審ジャッジは、球審として球をジャッジするゲームです。
+
+## ゲームの内容
+球審として球をジャッジするゲームです。
+
+## 特徴
+- シンプルな操作
+- 球審を体験する
+- 短時間で遊べます
+
+## おすすめポイント
+球審として球をジャッジする感触が楽しいゲームです。
+
+## 遊び方
+1. ゲームを開始します
+2. 球をジャッジします
+3. 完成させます
+
+## 操作方法
+マウスまたはタッチで操作します。
+
+## 制作者情報
+制作者：不明`,
+    developer: '不明',
+    developer_x: '',
+    developer_website: 'https://buzzneta-kaisetsu.com/indie-game-matome/',
+    official_url: 'https://buzzneta-kaisetsu.com/indie-game-matome/',
+    x_url: '',
+    x_post_url: null,
+    thumbnail_url: 'https://images.unsplash.com/photo-1539737861411-7a2a17e00fd7?w=800&auto=format&fit=crop',
+    platform: ['PC', 'スマートフォン'],
+    player_count: '1人',
+    price_type: '無料',
+    language: ['日本語'],
+    controls: 'マウス / タッチ',
+    genre: 'パズル',
+    is_featured: false,
+    is_new: true,
+    published_at: '2026-11-16T00:00:00Z',
+    related_games: [],
+  },
+
+  // 68. なかよしケーキシミュレーター
+  {
+    id: '68',
+    title: 'なかよしケーキシミュレーター',
+    slug: 'nakayoshi-cake-simulator',
+    description: 'ケーキを作るゲーム',
+    detail_description: `なかよしケーキシミュレーターは、ケーキを作るゲームです。
+
+## ゲームの内容
+ケーキを作るゲームです。
+
+## 特徴
+- シンプルな操作
+- ケーキを作る
+- 短時間で遊べます
+
+## おすすめポイント
+ケーキを作る感触が楽しいゲームです。
+
+## 遊び方
+1. ゲームを開始します
+2. ケーキを作ります
+3. 完成させます
+
+## 操作方法
+マウスまたはタッチで操作します。
+
+## 制作者情報
+制作者：不明`,
+    developer: '不明',
+    developer_x: '',
+    developer_website: 'https://buzzneta-kaisetsu.com/indie-game-matome/',
+    official_url: 'https://buzzneta-kaisetsu.com/indie-game-matome/',
+    x_url: '',
+    x_post_url: null,
+    thumbnail_url: 'https://images.unsplash.com/photo-1552506572-99f0d02c7c6e?w=800&auto=format&fit=crop',
+    platform: ['PC', 'スマートフォン'],
+    player_count: '1人',
+    price_type: '無料',
+    language: ['日本語'],
+    controls: 'マウス / タッチ',
+    genre: 'シミュレーション',
+    is_featured: false,
+    is_new: true,
+    published_at: '2026-11-16T00:00:00Z',
+    related_games: [],
+  },
+
+  // 69. オムライスシミュレーター
+  {
+    id: '69',
+    title: 'オムライスシミュレーター',
+    slug: 'omurice-simulator',
+    description: 'オムライスを作るゲーム',
+    detail_description: `オムライスシミュレーターは、オムライスを作るゲームです。
+
+## ゲームの内容
+オムライスを作るゲームです。
+
+## 特徴
+- シンプルな操作
+- オムライスを作る
+- 短時間で遊べます
+
+## おすすめポイント
+オムライスを作る感触が楽しいゲームです。
+
+## 遊び方
+1. ゲームを開始します
+2. オムライスを作ります
+3. 完成させます
+
+## 操作方法
+マウスまたはタッチで操作します。
+
+## 制作者情報
+制作者：不明`,
+    developer: '不明',
+    developer_x: '',
+    developer_website: 'https://buzzneta-kaisetsu.com/indie-game-matome/',
+    official_url: 'https://buzzneta-kaisetsu.com/indie-game-matome/',
+    x_url: '',
+    x_post_url: null,
+    thumbnail_url: 'https://images.unsplash.com/photo-1588240037826-5edb48daeb27?w=800&auto=format&fit=crop',
+    platform: ['PC', 'スマートフォン'],
+    player_count: '1人',
+    price_type: '無料',
+    language: ['日本語'],
+    controls: 'マウス / タッチ',
+    genre: 'シミュレーション',
+    is_featured: false,
+    is_new: true,
+    published_at: '2026-11-16T00:00:00Z',
+    related_games: [],
+  },
+
+  // 70. ブランコマスター
+  {
+    id: '70',
+    title: 'ブランコマスター',
+    slug: 'buranko-master',
+    description: 'ブランコを遊ぶゲーム',
+    detail_description: `ブランコマスターは、ブランコを遊ぶゲームです。
+
+## ゲームの内容
+ブランコを遊ぶゲームです。
+
+## 特徴
+- シンプルな操作
+- ブランコを遊ぶ
+- 短時間で遊べます
+
+## おすすめポイント
+ブランコを遊ぶ感触が楽しいゲームです。
+
+## 遊び方
+1. ゲームを開始します
+2. ブランコを遊びます
+3. 完成させます
+
+## 操作方法
+マウスまたはタッチで操作します。
+
+## 制作者情報
+制作者：不明`,
+    developer: '不明',
+    developer_x: '',
+    developer_website: 'https://buzzneta-kaisetsu.com/indie-game-matome/',
+    official_url: 'https://buzzneta-kaisetsu.com/indie-game-matome/',
+    x_url: '',
+    x_post_url: null,
+    thumbnail_url: 'https://images.unsplash.com/photo-1527826984692-9febf3143e9f?w=800&auto=format&fit=crop',
+    platform: ['PC', 'スマートフォン'],
+    player_count: '1人',
+    price_type: '無料',
+    language: ['日本語'],
+    controls: 'マウス / タッチ',
+    genre: 'シミュレーション',
+    is_featured: false,
+    is_new: true,
+    published_at: '2026-11-16T00:00:00Z',
+    related_games: [],
+  },
+
+  // 71. 炎上シミュレーター
+  {
+    id: '71',
+    title: '炎上シミュレーター',
+    slug: 'enjo-simulator',
+    description: '炎上をシミュレーションするゲーム',
+    detail_description: `炎上シミュレーターは、炎上をシミュレーションするゲームです。
+
+## ゲームの内容
+炎上をシミュレーションするゲームです。
+
+## 特徴
+- シンプルな操作
+- 炎上をシミュレーション
+- 短時間で遊べます
+
+## おすすめポイント
+炎上をシミュレーションする感触が楽しいゲームです。
+
+## 遊び方
+1. ゲームを開始します
+2. 炎上をシミュレーションします
+3. 完成させます
+
+## 操作方法
+マウスまたはタッチで操作します。
+
+## 制作者情報
+制作者：不明`,
+    developer: '不明',
+    developer_x: '',
+    developer_website: 'https://buzzneta-kaisetsu.com/indie-game-matome/',
+    official_url: 'https://buzzneta-kaisetsu.com/indie-game-matome/',
+    x_url: '',
+    x_post_url: null,
+    thumbnail_url: 'https://images.unsplash.com/photo-1577530879348-b1a139d1ecad?w=800&auto=format&fit=crop',
+    platform: ['PC', 'スマートフォン'],
+    player_count: '1人',
+    price_type: '無料',
+    language: ['日本語'],
+    controls: 'マウス / タッチ',
+    genre: 'シミュレーション',
+    is_featured: false,
+    is_new: true,
+    published_at: '2026-11-16T00:00:00Z',
+    related_games: [],
+  },
+
+  // 72. 全国9000駅 靴とばし
+  {
+    id: '72',
+    title: '全国9000駅 靴とばし',
+    slug: 'zenkoku-9000-eki-kutsu-tobashi',
+    description: '靴をとばすゲーム',
+    detail_description: `全国9000駅 靴とばしは、靴をとばすゲームです。
+
+## ゲームの内容
+靴をとばすゲームです。
+
+## 特徴
+- シンプルな操作
+- 靴をとばす
+- 短時間で遊べます
+
+## おすすめポイント
+靴をとばす感触が楽しいゲームです。
+
+## 遊び方
+1. ゲームを開始します
+2. 靴をとばします
+3. 完成させます
+
+## 操作方法
+マウスまたはタッチで操作します。
+
+## 制作者情報
+制作者：不明`,
+    developer: '不明',
+    developer_x: '',
+    developer_website: 'https://buzzneta-kaisetsu.com/indie-game-matome/',
+    official_url: 'https://buzzneta-kaisetsu.com/indie-game-matome/',
+    x_url: '',
+    x_post_url: null,
+    thumbnail_url: 'https://images.unsplash.com/photo-1543163627-2823e64215b7?w=800&auto=format&fit=crop',
+    platform: ['PC', 'スマートフォン'],
+    player_count: '1人',
+    price_type: '無料',
+    language: ['日本語'],
+    controls: 'マウス / タッチ',
+    genre: 'アクション',
+    is_featured: false,
+    is_new: true,
+    published_at: '2026-11-16T00:00:00Z',
+    related_games: [],
+  },
+
+  // 73. TKG道
+  {
+    id: '73',
+    title: 'TKG道',
+    slug: 'tkg-do',
+    description: 'TKGを作るゲーム',
+    detail_description: `TKG道は、TKGを作るゲームです。
+
+## ゲームの内容
+TKGを作るゲームです。
+
+## 特徴
+- シンプルな操作
+- TKGを作る
+- 短時間で遊べます
+
+## おすすめポイント
+TKGを作る感触が楽しいゲームです。
+
+## 遊び方
+1. ゲームを開始します
+2. TKGを作ります
+3. 完成させます
+
+## 操作方法
+マウスまたはタッチで操作します。
+
+## 制作者情報
+制作者：不明`,
+    developer: '不明',
+    developer_x: '',
+    developer_website: 'https://buzzneta-kaisetsu.com/indie-game-matome/',
+    official_url: 'https://buzzneta-kaisetsu.com/indie-game-matome/',
+    x_url: '',
+    x_post_url: null,
+    thumbnail_url: 'https://images.unsplash.com/photo-1525352457866-921c9f9c03cc?w=800&auto=format&fit=crop',
+    platform: ['PC', 'スマートフォン'],
+    player_count: '1人',
+    price_type: '無料',
+    language: ['日本語'],
+    controls: 'マウス / タッチ',
+    genre: 'シミュレーション',
+    is_featured: false,
+    is_new: true,
+    published_at: '2026-11-16T00:00:00Z',
+    related_games: [],
+  },
+
+  // 74. あっというまに
+  {
+    id: '74',
+    title: 'あっというまに',
+    slug: 'attoiuma-ni',
+    description: 'あっという間に遊ぶゲーム',
+    detail_description: `あっというまには、あっという間に遊ぶゲームです。
+
+## ゲームの内容
+あっという間に遊ぶゲームです。
+
+## 特徴
+- シンプルな操作
+- あっという間に遊ぶ
+- 短時間で遊べます
+
+## おすすめポイント
+あっという間に遊ぶ感触が楽しいゲームです。
+
+## 遊び方
+1. ゲームを開始します
+2. あっという間に遊びます
+3. 完成させます
+
+## 操作方法
+マウスまたはタッチで操作します。
+
+## 制作者情報
+制作者：不明`,
+    developer: '不明',
+    developer_x: '',
+    developer_website: 'https://game.hap.ne.jp/',
+    official_url: 'https://game.hap.ne.jp/',
+    x_url: '',
+    x_post_url: null,
+    thumbnail_url: 'https://images.unsplash.com/photo-1541669728947-b749719a80e3?w=800&auto=format&fit=crop',
+    platform: ['PC', 'スマートフォン'],
+    player_count: '1人',
+    price_type: '無料',
+    language: ['日本語'],
+    controls: 'マウス / タッチ',
+    genre: 'ネタ・バカゲー',
+    is_featured: false,
+    is_new: true,
+    published_at: '2026-11-16T00:00:00Z',
+    related_games: [],
+  },
+
+  // 75. 県境王
+  {
+    id: '75',
+    title: '県境王',
+    slug: 'kenkyo-oh',
+    description: '県境を当てるゲーム',
+    detail_description: `県境王は、県境を当てるゲームです。
+
+## ゲームの内容
+県境を当てるゲームです。
+
+## 特徴
+- シンプルな操作
+- 県境を当てる
+- 短時間で遊べます
+
+## おすすめポイント
+県境を当てる感触が楽しいゲームです。
+
+## 遊び方
+1. ゲームを開始します
+2. 県境を当てます
+3. 完成させます
+
+## 操作方法
+マウスまたはタッチで操作します。
+
+## 制作者情報
+制作者：不明`,
+    developer: '不明',
+    developer_x: '',
+    developer_website: 'https://kskdazegames.com/',
+    official_url: 'https://kskdazegames.com/',
+    x_url: '',
+    x_post_url: null,
+    thumbnail_url: 'https://images.unsplash.com/photo-1589829545856-d17b58f1a37c?w=800&auto=format&fit=crop',
+    platform: ['PC', 'スマートフォン'],
+    player_count: '1人',
+    price_type: '無料',
+    language: ['日本語'],
+    controls: 'マウス / タッチ',
+    genre: 'パズル',
+    is_featured: false,
+    is_new: true,
+    published_at: '2026-11-16T00:00:00Z',
+    related_games: [],
+  },
 ];
 
 export const genres: Genre[] = [
