@@ -3,6 +3,8 @@ import { GameCard } from '@/components/game-card';
 import { ArrowRight, Sparkles, TrendingUp } from 'lucide-react';
 import { games, genres } from '@/data/games';
 import { MyGamesSection } from '@/components/my-games-list';
+import { RandomGacha } from '@/components/random-gacha';
+import { TodayRecommend } from '@/components/today-recommend';
 import { isAdultGame } from '@/lib/game-select';
 
 // Adult-oriented games (hidden in kids mode) are not shown on the top page.
@@ -55,6 +57,11 @@ export default function Home() {
           </div>
         </div>
       </section>
+
+      <div className="grid gap-6 lg:grid-cols-2">
+        <RandomGacha games={publicGames} />
+        <TodayRecommend games={publicGames} />
+      </div>
 
       <MyGamesSection games={games} />
 

@@ -6,11 +6,13 @@
 export const FAVORITES_EVENT = 'igh:favorites-changed';
 export const HISTORY_EVENT = 'igh:history-changed';
 export const REVIEWS_EVENT = 'igh:reviews-changed';
+export const ACCESS_EVENT = 'igh:access-changed';
 export const KIDS_EVENT = 'igh:kids-changed';
 
 const FAVORITES_KEY = 'igh:favorites';
 const HISTORY_KEY = 'igh:history';
 const REVIEWS_KEY = 'igh:reviews';
+const ACCESS_KEY = 'igh:access-log';
 const KIDS_KEY = 'igh:kids-mode';
 const HISTORY_LIMIT = 20;
 
@@ -93,6 +95,37 @@ export function recordHistory(slug: string, title: string): void {
 export function clearHistory(): void {
   writeJson(HISTORY_KEY, []);
   emit(HISTORY_EVENT);
+}
+
+// ----- access log (per-day view counts on this device) -----
+
+export type AccessLog = Record<string, Record<string, number>>;
+
+export function localDateString(date: Date): string {
+  const y = date.getFullYear();
+  const m = String(date.getMonth() + 1).padStart(2, '0');
+  const d = String(date.getDate()).padStart(2, '0');
+  return `${y}-${m}-${d}`;
+}
+
+export function readAccessLog(): AccessLog {
+  const value = readJson<unknown>(ACCESS_KEY, {});
+  return typeof value === 'object' && value !== null ? (value as AccessLog) : {};
+}
+
+export function recordAccess(slug: string): void {
+  const today = localDateString(new Date());
+  const cutoff = localDateString(new Date(Date.now() - 7 * 24 * 60 * 60 * 1000));
+  const log = readAccessLog();
+  for (const key of Object.keys(log)) {
+    for (const date of Object.keys(log[key])) {
+      if (date < cutoff) delete log[key][date];
+    }
+    if (Object.keys(log[key]).length === 0) delete log[key];
+  }
+  log[slug] = { ...(log[slug] ?? {}), [today]: (log[slug]?.[today] ?? 0) + 1 };
+  writeJson(ACCESS_KEY, log);
+  emit(ACCESS_EVENT);
 }
 
 // ----- reviews (this device only, not published) -----
@@ -207,6 +240,20 @@ export const subscribeFavorites = (cb: () => void) => subscribeTo(FAVORITES_EVEN
 export const subscribeHistory = (cb: () => void) => subscribeTo(HISTORY_EVENT, cb);
 export const subscribeReviews = (cb: () => void) => subscribeTo(REVIEWS_EVENT, cb);
 export const subscribeKids = (cb: () => void) => subscribeTo(KIDS_EVENT, cb);
+export const subscribeAccess = (cb: () => void) => subscribeTo(ACCESS_EVENT, cb);
+
+export const EMPTY_ACCESS: AccessLog = {};
+export const getEmptyAccess = () => EMPTY_ACCESS;
+
+let accessCache: { raw: string | null; value: AccessLog } | null = null;
+export function getAccessSnapshot(): AccessLog {
+  if (typeof window === 'undefined') return EMPTY_ACCESS;
+  const raw = window.localStorage.getItem(ACCESS_KEY);
+  if (accessCache && accessCache.raw === raw) return accessCache.value;
+  const value = readAccessLog();
+  accessCache = { raw, value };
+  return value;
+}
 
 let favoritesCache: { raw: string | null; value: string[] } | null = null;
 export function getFavoritesSnapshot(): string[] {

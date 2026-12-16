@@ -43,7 +43,7 @@ export function GameCard({ game, variant = 'default' }: GameCardProps) {
       </div>
 
       <div className={cn('p-4', isFeatured ? 'p-6' : '')}>
-        <h3 className={cn('font-bold text-gray-900', isFeatured ? 'text-lg' : 'text-base')} leading-tight>
+        <h3 className={cn('font-bold leading-tight text-gray-900', isFeatured ? 'text-lg' : 'text-base')}>
           {withFurigana(game.title)}
         </h3>
         <p className="mt-1 text-sm text-gray-500 line-clamp-2">
