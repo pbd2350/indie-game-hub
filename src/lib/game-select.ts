@@ -33,6 +33,35 @@ export function isStrictExcluded(game: Pick<Game, 'title'>): boolean {
   return STRICT_TITLE_RE.test(game.title);
 }
 
+/**
+ * Extracts a documented play-time estimate (in minutes) from play_time,
+ * detail_description and description, in that order.
+ * Only durations explicitly written in the source text are returned;
+ * returns null when no duration is documented.
+ */
+export function extractDurationMinutes(
+  game: Pick<Game, 'detail_description' | 'description' | 'play_time'>,
+): number | null {
+  const texts = [game.play_time, game.detail_description, game.description].filter(Boolean) as string[];
+  for (const text of texts) {
+    const minutes = [...text.matchAll(/(\d+)分/g)]
+      .map((m) => Number(m[1]))
+      .filter((n) => n >= 1 && n <= 60);
+    if (minutes.length > 0) return Math.min(...minutes);
+    const seconds = [...text.matchAll(/(\d+)秒/g)]
+      .map((m) => Number(m[1]))
+      .filter((n) => n >= 1 && n <= 300);
+    if (seconds.length > 0) return Math.min(...seconds) / 60;
+  }
+  return null;
+}
+
+/** Short games: a documented play time of at most 5 minutes. */
+export function isShortGame(game: Game): boolean {
+  const minutes = extractDurationMinutes(game);
+  return minutes !== null && minutes <= 5;
+}
+
 /** "Serious/honkaku indie" selection: simulation/RPG/shooting with a description and a play link. */
 const HONKAKU_GENRES = ['シミュレーション', 'RPG', 'シューティング'];
 

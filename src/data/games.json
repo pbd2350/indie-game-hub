@@ -33,7 +33,8 @@
           "slug": "age-guess-kepi",
           "genre": "謎解き"
         }
-      ]
+      ],
+      "play_time": "約2分"
     },
     {
       "id": "2",
@@ -494,7 +495,8 @@
       "is_featured": false,
       "is_new": true,
       "published_at": "2026-12-03T00:00:00Z",
-      "related_games": []
+      "related_games": [],
+      "play_time": "約2分"
     },
     {
       "id": "18",
@@ -840,7 +842,8 @@
       "is_featured": false,
       "is_new": true,
       "published_at": "2026-11-16T00:00:00Z",
-      "related_games": []
+      "related_games": [],
+      "play_time": "1プレイ約30秒"
     },
     {
       "id": "30",
@@ -991,7 +994,8 @@
           "slug": "age-guess-game",
           "genre": "謎解き"
         }
-      ]
+      ],
+      "play_time": "約3〜5分"
     },
     {
       "id": "35",

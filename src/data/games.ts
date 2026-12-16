@@ -39,6 +39,8 @@ export interface Game {
   is_new: boolean;
   published_at: string;
   genre?: string;
+  /** Documented play-time estimate (only when a source states it). */
+  play_time?: string;
   related_games: Array<{
     title: string;
     slug: string;
@@ -125,6 +127,7 @@ const mappedGames: Game[] = data.games.map((raw) => {
     is_featured: raw.is_featured ?? false,
     is_new: raw.is_new ?? true,
     published_at: raw.published_at ?? '2026-12-10T00:00:00Z',
+    play_time: raw.play_time || undefined,
     related_games: raw.related_games ?? [],
   };
   game.detail_description = buildDetailDescription(game);
