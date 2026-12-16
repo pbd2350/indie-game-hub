@@ -9,6 +9,11 @@
  * Missing optional fields are filled in here with defaults so a new
  * card only needs: id, title, slug, description, official_url,
  * developer and genre.
+ *
+ * Display rule: a card is shown on the web only when it has an
+ * official_url and is_available is not false. Cards without a usable
+ * link stay in games.json (so they are never duplicated by a later
+ * addition) but are excluded from every page and from the sitemap.
  */
 import gamesData from './games.json';
 
@@ -53,6 +58,8 @@ type RawGame = Partial<Game> & {
   title: string;
   slug: string;
   description: string;
+  /** false = keep the card in games.json but hide it from the web. */
+  is_available?: boolean;
 };
 
 const data = gamesData as { games: RawGame[]; genres: Genre[] };
@@ -93,7 +100,7 @@ function buildDetailDescription(game: Game): string {
 
 export const genres: Genre[] = data.genres;
 
-export const games: Game[] = data.games.map((raw) => {
+const mappedGames: Game[] = data.games.map((raw) => {
   const game: Game = {
     id: raw.id,
     title: raw.title,
@@ -123,6 +130,11 @@ export const games: Game[] = data.games.map((raw) => {
   game.detail_description = buildDetailDescription(game);
   return game;
 });
+
+/** Web-displayable games only. Hidden cards remain in games.json. */
+export const games: Game[] = mappedGames.filter(
+  (game, index) => data.games[index].is_available !== false && game.official_url.startsWith('http'),
+);
 
 const genreIdByName = new Map(genres.map((g) => [g.name, g.id]));
 

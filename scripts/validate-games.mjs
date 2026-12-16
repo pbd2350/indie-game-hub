@@ -65,6 +65,12 @@ for (const [index, game] of (games ?? []).entries()) {
   if (game.platform !== undefined && !Array.isArray(game.platform)) {
     errors.push(`${at}: platform は配列にしてください`);
   }
+  if (game.is_available !== undefined && typeof game.is_available !== 'boolean') {
+    errors.push(`${at}: is_available は true/false で指定してください`);
+  }
+  if (game.is_available === false) {
+    warnings.push(`${at}: Web非表示指定（is_available=false）のため公開されません`);
+  }
 
   if (game.description === game.title) {
     warnings.push(`${at}: description がタイトルと同一です（検索対象外ページになります）`);
