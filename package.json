@@ -5,6 +5,7 @@
   "scripts": {
     "dev": "next dev",
     "validate": "node scripts/validate-games.mjs",
+    "check:youtube": "node scripts/check-youtube.mjs",
     "build": "node scripts/validate-games.mjs && next build",
     "start": "next start",
     "lint": "eslint"

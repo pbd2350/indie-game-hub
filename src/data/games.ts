@@ -41,6 +41,8 @@ export interface Game {
   genre?: string;
   /** Documented play-time estimate (only when a source states it). */
   play_time?: string;
+  /** YouTube video IDs for gameplay videos (shorts preferred), curated per game. */
+  youtube_shorts?: string[];
   related_games: Array<{
     title: string;
     slug: string;
@@ -128,6 +130,7 @@ const mappedGames: Game[] = data.games.map((raw) => {
     is_new: raw.is_new ?? true,
     published_at: raw.published_at ?? '2026-12-10T00:00:00Z',
     play_time: raw.play_time || undefined,
+    youtube_shorts: raw.youtube_shorts?.length ? raw.youtube_shorts : undefined,
     related_games: raw.related_games ?? [],
   };
   game.detail_description = buildDetailDescription(game);

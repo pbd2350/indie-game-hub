@@ -8,6 +8,7 @@ import { FavoriteButton } from '@/components/favorite-button';
 import { ShareButtons } from '@/components/share-buttons';
 import { HistoryTracker } from '@/components/history-tracker';
 import { ReviewBox } from '@/components/review-box';
+import { YoutubeVideos } from '@/components/youtube-videos';
 import { GameTile } from '@/components/game-tile';
 import { withFurigana } from '@/lib/furigana';
 import { recommendedAgeLabel } from '@/lib/game-select';
@@ -232,6 +233,13 @@ export default async function GameDetailPage({
               <p className="mt-4 text-sm text-gray-500">
                 クリック後、制作者の公式サイトへ移動します
               </p>
+
+              {/* プレイ動画（YouTube）: next to the official play link */}
+              {game.youtube_shorts && game.youtube_shorts.length > 0 && (
+                <div className="mt-4 w-full max-w-md">
+                  <YoutubeVideos videos={game.youtube_shorts} />
+                </div>
+              )}
 
               <div className="mt-4 flex flex-wrap items-center gap-2">
                 <FavoriteButton slug={game.slug} variant="detail" />

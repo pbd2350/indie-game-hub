@@ -10,5 +10,6 @@
   "genre": "パズル",
   "controls": "マウス / タッチ",
   "x_post_url": null,
-  "detail_description": "（任意）省略時は description から自動生成されます。詳しい紹介文を書きたい場合のみ入れてください。"
+  "detail_description": "（任意）省略時は description から自動生成されます。詳しい紹介文を書きたい場合のみ入れてください。",
+  "youtube_shorts": ["（任意）YouTubeの動画ID11桁。ショート動画を優先し、登録後に npm run check:youtube で埋め込み可否を確認してください）"]
 }

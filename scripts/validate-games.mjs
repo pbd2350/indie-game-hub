@@ -74,6 +74,23 @@ for (const [index, game] of (games ?? []).entries()) {
   if (game.play_time !== undefined && (typeof game.play_time !== 'string' || game.play_time.trim() === '')) {
     warnings.push(`${at}: play_time は文字列で指定してください（空欄の場合は項目自体を省略してください）`);
   }
+  if (game.youtube_shorts !== undefined) {
+    if (!Array.isArray(game.youtube_shorts)) {
+      errors.push(`${at}: youtube_shorts は配列にしてください`);
+    } else {
+      const seenVideos = new Set();
+      for (const videoId of game.youtube_shorts) {
+        if (typeof videoId !== 'string' || !/^[A-Za-z0-9_-]{11}$/.test(videoId)) {
+          errors.push(`${at}: youtube_shorts のID「${videoId}」は11桁の動画IDではありません`);
+        }
+        if (seenVideos.has(videoId)) errors.push(`${at}: youtube_shorts のIDが重複しています (${videoId})`);
+        seenVideos.add(videoId);
+      }
+      if (game.youtube_shorts.length > 3) {
+        warnings.push(`${at}: youtube_shorts が3件を超えています（表示は先頭3件までを推奨）`);
+      }
+    }
+  }
 
   if (game.description === game.title) {
     warnings.push(`${at}: description がタイトルと同一です（検索対象外ページになります）`);

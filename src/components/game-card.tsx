@@ -1,5 +1,5 @@
 import Link from 'next/link';
-import { Monitor, Smartphone } from 'lucide-react';
+import { Monitor, Play, Smartphone } from 'lucide-react';
 import { cn } from '@/lib/utils';
 import { Game } from '@/data/games';
 import { FavoriteButton } from '@/components/favorite-button';
@@ -40,6 +40,12 @@ export function GameCard({ game, variant = 'default' }: GameCardProps) {
           </span>
         )}
         <FavoriteButton slug={game.slug} variant="card" />
+        {game.youtube_shorts && game.youtube_shorts.length > 0 && (
+          <span className="absolute bottom-2 left-2 z-10 inline-flex items-center gap-1 rounded-full bg-red-600/90 px-2 py-0.5 text-[11px] font-bold text-white shadow">
+            <Play className="h-3 w-3 fill-white" />
+            動画
+          </span>
+        )}
       </div>
 
       <div className={cn('p-4', isFeatured ? 'p-6' : '')}>

@@ -525,7 +525,10 @@
       "is_featured": false,
       "is_new": true,
       "published_at": "2026-12-05T00:00:00Z",
-      "related_games": []
+      "related_games": [],
+      "youtube_shorts": [
+        "n0bTXyfMERc"
+      ]
     },
     {
       "id": "19",
