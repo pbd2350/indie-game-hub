@@ -1,10 +1,12 @@
 import type { Metadata } from 'next';
 import { Geist, Geist_Mono } from 'next/font/google';
+import Script from 'next/script';
 import './globals.css';
 import { Header } from '@/components/layout/header';
 import { Footer } from '@/components/layout/footer';
 import { KidsModeApplier } from '@/components/kids-toggle';
 import { DarkModeApplier } from '@/components/dark-toggle';
+import { AdSense } from '@/components/adsense';
 
 const geistSans = Geist({
   variable: '--font-geist-sans',
@@ -68,10 +70,20 @@ export default function RootLayout({
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(websiteSchema) }}
         />
+        {/* Google AdSense スクリプト（パブリッシャーIDは公/ads.txt と合わせて設定してください） */}
+        <Script
+          strategy="afterInteractive"
+          src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-REPLACE_WITH_YOUR_PUBLISHER_ID"
+          async
+        />
         <KidsModeApplier />
         <DarkModeApplier />
         <Header />
+        {/* ヘッダーバナー広告 */}
+        <AdSense slot="header-banner" className="my-4" />
         <main className="flex-1">{children}</main>
+        {/* フッターバナー広告 */}
+        <AdSense slot="footer-banner" className="my-4" />
         <Footer />
       </body>
     </html>
