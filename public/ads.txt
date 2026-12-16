@@ -1,1 +1,1 @@
-google.com, pub-REPLACE_WITH_YOUR_PUBLISHER_ID
+google.com, pub-2755003001050079

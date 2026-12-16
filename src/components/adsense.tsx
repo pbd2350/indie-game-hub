@@ -33,7 +33,7 @@ export function AdSense({ slot, style, className }: AdSenseProps) {
     const ins = document.createElement('ins')
     ins.className = 'adsbygoogle'
     ins.style.display = 'block'
-    ins.setAttribute('data-ad-client', 'ca-pub-REPLACE_WITH_YOUR_PUBLISHER_ID')
+    ins.setAttribute('data-ad-client', 'ca-pub-2755003001050079')
     ins.setAttribute('data-ad-slot', slot)
     ins.setAttribute('data-ad-format', 'auto')
     ins.setAttribute('data-full-width-responsive', 'true')

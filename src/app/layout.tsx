@@ -73,7 +73,7 @@ export default function RootLayout({
         {/* Google AdSense スクリプト（パブリッシャーIDは公/ads.txt と合わせて設定してください） */}
         <Script
           strategy="afterInteractive"
-          src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-REPLACE_WITH_YOUR_PUBLISHER_ID"
+          src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2755003001050079"
           async
         />
         <KidsModeApplier />
