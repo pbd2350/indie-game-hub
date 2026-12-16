@@ -63,7 +63,10 @@
       "is_featured": false,
       "is_new": true,
       "published_at": "2026-12-08T00:00:00Z",
-      "related_games": []
+      "related_games": [],
+      "youtube_shorts": [
+        "MC5wCt2Zi0M"
+      ]
     },
     {
       "id": "3",
@@ -295,7 +298,10 @@
       "is_featured": false,
       "is_new": true,
       "published_at": "2026-12-13T00:00:00Z",
-      "related_games": []
+      "related_games": [],
+      "youtube_shorts": [
+        "0pqUAVBAd5c"
+      ]
     },
     {
       "id": "11",
@@ -527,7 +533,9 @@
       "published_at": "2026-12-05T00:00:00Z",
       "related_games": [],
       "youtube_shorts": [
-        "n0bTXyfMERc"
+        "n0bTXyfMERc",
+        "Jb7vpGX7VcI",
+        "obUygimBzlg"
       ]
     },
     {
@@ -557,7 +565,11 @@
       "is_featured": false,
       "is_new": true,
       "published_at": "2026-11-16T00:00:00Z",
-      "related_games": []
+      "related_games": [],
+      "youtube_shorts": [
+        "F5ZPX4uQrQ0",
+        "QM0MGuG_Dnw"
+      ]
     },
     {
       "id": "20",
@@ -586,7 +598,11 @@
       "is_featured": false,
       "is_new": true,
       "published_at": "2026-11-16T00:00:00Z",
-      "related_games": []
+      "related_games": [],
+      "youtube_shorts": [
+        "JQx9HoiTAWk",
+        "jLXLltEY27M"
+      ]
     },
     {
       "id": "21",
@@ -875,7 +891,10 @@
       "is_featured": false,
       "is_new": true,
       "published_at": "2026-11-16T00:00:00Z",
-      "related_games": []
+      "related_games": [],
+      "youtube_shorts": [
+        "HNvgjgYikgM"
+      ]
     },
     {
       "id": "31",
@@ -1143,7 +1162,10 @@
       "is_featured": false,
       "is_new": true,
       "published_at": "2026-11-23T00:00:00Z",
-      "related_games": []
+      "related_games": [],
+      "youtube_shorts": [
+        "tqfDdZfRUFU"
+      ]
     },
     {
       "id": "40",
@@ -1431,7 +1453,10 @@
       "is_featured": false,
       "is_new": true,
       "published_at": "2026-12-10T00:00:00Z",
-      "related_games": []
+      "related_games": [],
+      "youtube_shorts": [
+        "etqNuO42fu8"
+      ]
     },
     {
       "id": "50",
@@ -1489,7 +1514,10 @@
       "is_featured": false,
       "is_new": true,
       "published_at": "2026-11-16T00:00:00Z",
-      "related_games": []
+      "related_games": [],
+      "youtube_shorts": [
+        "qudkBze83DY"
+      ]
     },
     {
       "id": "52",
@@ -1634,7 +1662,10 @@
       "is_featured": false,
       "is_new": true,
       "published_at": "2026-11-16T00:00:00Z",
-      "related_games": []
+      "related_games": [],
+      "youtube_shorts": [
+        "zF4aPv1wWao"
+      ]
     },
     {
       "id": "57",
@@ -1663,7 +1694,11 @@
       "is_featured": false,
       "is_new": true,
       "published_at": "2026-11-16T00:00:00Z",
-      "related_games": []
+      "related_games": [],
+      "youtube_shorts": [
+        "oM2POAOXQxw",
+        "MJgrU6XO71E"
+      ]
     },
     {
       "id": "58",
@@ -1671,11 +1706,11 @@
       "slug": "takoyaki-hiyori",
       "description": "たこ焼きを作るゲーム",
       "detail_description": "たこ焼き日和は、たこ焼きを作るゲームです。\n\n## ゲームの内容\nたこ焼きを作るゲームです。\n\n## 特徴\n- シンプルな操作\n- たこ焼きを作る\n- 短時間で遊べます\n\n## おすすめポイント\nたこ焼きを作る感触が楽しいゲームです。\n\n## 遊び方\n1. ゲームを開始します\n2. たこ焼きを作ります\n3. 完成させます\n\n## 操作方法\nマウスまたはタッチで操作します。\n\n## 制作者情報\n制作者：不明",
-      "developer": "不明",
-      "developer_x": "",
+      "developer": "あおぱーかー（@edit0404）",
+      "developer_x": "@edit0404",
       "developer_website": "https://aoparker-games.pages.dev/",
       "official_url": "https://aoparker-games.pages.dev/",
-      "x_url": "",
+      "x_url": "https://x.com/edit0404",
       "x_post_url": null,
       "thumbnail_url": "https://images.unsplash.com/photo-1561290517-d07644c6808f?w=800&auto=format&fit=crop",
       "platform": [
@@ -1700,11 +1735,11 @@
       "slug": "todofuken-game",
       "description": "都道府県を当てるゲーム",
       "detail_description": "都道府県ゲームは、都道府県を当てるゲームです。\n\n## ゲームの内容\n都道府県を当てるゲームです。\n\n## 特徴\n- シンプルな操作\n- 都道府県を当てる\n- 短時間で遊べます\n\n## おすすめポイント\n都道府県を当てる感触が楽しいゲームです。\n\n## 遊び方\n1. ゲームを開始します\n2. 都道府県を当てます\n3. 完成させます\n\n## 操作方法\nマウスまたはタッチで操作します。\n\n## 制作者情報\n制作者：不明",
-      "developer": "不明",
-      "developer_x": "",
+      "developer": "まさと（@masato_24kw）",
+      "developer_x": "@masato_24kw",
       "developer_website": "https://buzzneta-kaisetsu.com/indie-game-matome/",
       "official_url": "https://buzzneta-kaisetsu.com/indie-game-matome/",
-      "x_url": "",
+      "x_url": "https://x.com/masato_24kw",
       "x_post_url": null,
       "thumbnail_url": "https://images.unsplash.com/photo-1568745526177-8d78a0369cec?w=800&auto=format&fit=crop",
       "platform": [
@@ -1721,7 +1756,8 @@
       "is_featured": false,
       "is_new": true,
       "published_at": "2026-11-16T00:00:00Z",
-      "related_games": []
+      "related_games": [],
+      "is_available": false
     },
     {
       "id": "60",
@@ -1729,7 +1765,7 @@
       "slug": "chikadotsuro",
       "description": "地下通路を進むゲーム",
       "detail_description": "地下通路は、地下通路を進むゲームです。\n\n## ゲームの内容\n地下通路を進むゲームです。\n\n## 特徴\n- シンプルな操作\n- 地下通路を進む\n- 短時間で遊べます\n\n## おすすめポイント\n地下通路を進む感触が楽しいゲームです。\n\n## 遊び方\n1. ゲームを開始します\n2. 地下通路を進みます\n3. 完成させます\n\n## 操作方法\nマウスまたはタッチで操作します。\n\n## 制作者情報\n制作者：不明",
-      "developer": "不明",
+      "developer": "ピコピコP",
       "developer_x": "",
       "developer_website": "https://buzzneta-kaisetsu.com/indie-game-matome/",
       "official_url": "https://buzzneta-kaisetsu.com/indie-game-matome/",
@@ -1750,7 +1786,8 @@
       "is_featured": false,
       "is_new": true,
       "published_at": "2026-11-16T00:00:00Z",
-      "related_games": []
+      "related_games": [],
+      "is_available": false
     },
     {
       "id": "61",
@@ -1758,7 +1795,7 @@
       "slug": "8236bunnoichi",
       "description": "8236分の1を当てるゲーム",
       "detail_description": "8236分の1は、8236分の1を当てるゲームです。\n\n## ゲームの内容\n8236分の1を当てるゲームです。\n\n## 特徴\n- シンプルな操作\n- 8236分の1を当てる\n- 短時間で遊べます\n\n## おすすめポイント\n8236分の1を当てる感触が楽しいゲームです。\n\n## 遊び方\n1. ゲームを開始します\n2. 8236分の1を当てます\n3. 完成させます\n\n## 操作方法\nマウスまたはタッチで操作します。\n\n## 制作者情報\n制作者：不明",
-      "developer": "不明",
+      "developer": "徳澤泰明",
       "developer_x": "",
       "developer_website": "https://buzzneta-kaisetsu.com/indie-game-matome/",
       "official_url": "https://buzzneta-kaisetsu.com/indie-game-matome/",
@@ -1779,7 +1816,8 @@
       "is_featured": false,
       "is_new": true,
       "published_at": "2026-11-16T00:00:00Z",
-      "related_games": []
+      "related_games": [],
+      "is_available": false
     },
     {
       "id": "62",
@@ -1787,7 +1825,7 @@
       "slug": "hitofude-hammer",
       "description": "一筆でハンマーを描くゲーム",
       "detail_description": "ひと筆ハンマーは、一筆でハンマーを描くゲームです。\n\n## ゲームの内容\n一筆でハンマーを描くゲームです。\n\n## 特徴\n- シンプルな操作\n- ハンマーを描く\n- 短時間で遊べます\n\n## おすすめポイント\nハンマーを描く感触が楽しいゲームです。\n\n## 遊び方\n1. ゲームを開始します\n2. ハンマーを描きます\n3. 完成させます\n\n## 操作方法\nマウスまたはタッチで操作します。\n\n## 制作者情報\n制作者：不明",
-      "developer": "不明",
+      "developer": "星井野アゲル",
       "developer_x": "",
       "developer_website": "https://buzzneta-kaisetsu.com/indie-game-matome/",
       "official_url": "https://buzzneta-kaisetsu.com/indie-game-matome/",
@@ -1808,19 +1846,20 @@
       "is_featured": false,
       "is_new": true,
       "published_at": "2026-11-16T00:00:00Z",
-      "related_games": []
+      "related_games": [],
+      "is_available": false
     },
     {
       "id": "63",
       "title": "多数派にならないと死ぬゲーム",
       "slug": "tasusuharo-ni-naranai-to-shinu-game",
-      "description": "多数派にならないと死ぬゲーム",
+      "description": "1000人の群衆と走り、2択ゲートの多数派側に入れば生き残る。全10問。",
       "detail_description": "多数派にならないと死ぬゲームは、多数派にならないと死ぬゲームです。\n\n## ゲームの内容\n多数派にならないと死ぬゲームです。\n\n## 特徴\n- シンプルな操作\n- 多数派にならない\n- 短時間で遊べます\n\n## おすすめポイント\n多数派にならない感触が楽しいゲームです。\n\n## 遊び方\n1. ゲームを開始します\n2. 多数派にならないようにします\n3. 完成させます\n\n## 操作方法\nマウスまたはタッチで操作します。\n\n## 制作者情報\n制作者：不明",
-      "developer": "不明",
-      "developer_x": "",
+      "developer": "KSKだぜGAMES",
+      "developer_x": "@kskdaze",
       "developer_website": "https://buzzneta-kaisetsu.com/indie-game-matome/",
       "official_url": "https://buzzneta-kaisetsu.com/indie-game-matome/",
-      "x_url": "",
+      "x_url": "https://x.com/kskdaze",
       "x_post_url": null,
       "thumbnail_url": "https://images.unsplash.com/photo-1550684838-f340895590a8?w=800&auto=format&fit=crop",
       "platform": [
@@ -1837,7 +1876,11 @@
       "is_featured": false,
       "is_new": true,
       "published_at": "2026-11-16T00:00:00Z",
-      "related_games": []
+      "related_games": [],
+      "youtube_shorts": [
+        "AVlE3oEUk6Q"
+      ],
+      "is_available": false
     },
     {
       "id": "64",
@@ -1845,7 +1888,7 @@
       "slug": "jump-scare-trainer",
       "description": "ジャンプスケアに慣れるゲーム",
       "detail_description": "ジャンプスケアトレーナーは、ジャンプスケアに慣れるゲームです。\n\n## ゲームの内容\nジャンプスケアに慣れるゲームです。\n\n## 特徴\n- シンプルな操作\n- ジャンプスケアに慣れる\n- 短時間で遊べます\n\n## おすすめポイント\nジャンプスケアに慣れる感触が楽しいゲームです。\n\n## 遊び方\n1. ゲームを開始します\n2. ジャンプスケアに慣れます\n3. 完成させます\n\n## 操作方法\nマウスまたはタッチで操作します。\n\n## 制作者情報\n制作者：不明",
-      "developer": "不明",
+      "developer": "やまもとしょう",
       "developer_x": "",
       "developer_website": "https://buzzneta-kaisetsu.com/indie-game-matome/",
       "official_url": "https://buzzneta-kaisetsu.com/indie-game-matome/",
@@ -1866,7 +1909,8 @@
       "is_featured": false,
       "is_new": true,
       "published_at": "2026-11-16T00:00:00Z",
-      "related_games": []
+      "related_games": [],
+      "is_available": false
     },
     {
       "id": "65",
@@ -1874,7 +1918,7 @@
       "slug": "kyushin-judge",
       "description": "球審として球をジャッジするゲーム",
       "detail_description": "球審ジャッジは、球審として球をジャッジするゲームです。\n\n## ゲームの内容\n球審として球をジャッジするゲームです。\n\n## 特徴\n- シンプルな操作\n- 球審を体験する\n- 短時間で遊べます\n\n## おすすめポイント\n球審として球をジャッジする感触が楽しいゲームです。\n\n## 遊び方\n1. ゲームを開始します\n2. 球をジャッジします\n3. 完成させます\n\n## 操作方法\nマウスまたはタッチで操作します。\n\n## 制作者情報\n制作者：不明",
-      "developer": "不明",
+      "developer": "釣蔵",
       "developer_x": "",
       "developer_website": "https://buzzneta-kaisetsu.com/indie-game-matome/",
       "official_url": "https://buzzneta-kaisetsu.com/indie-game-matome/",
@@ -1895,7 +1939,8 @@
       "is_featured": false,
       "is_new": true,
       "published_at": "2026-11-16T00:00:00Z",
-      "related_games": []
+      "related_games": [],
+      "is_available": false
     },
     {
       "id": "66",
@@ -1903,7 +1948,7 @@
       "slug": "nakayoshi-cake-simulator",
       "description": "ケーキを作るゲーム",
       "detail_description": "なかよしケーキシミュレーターは、ケーキを作るゲームです。\n\n## ゲームの内容\nケーキを作るゲームです。\n\n## 特徴\n- シンプルな操作\n- ケーキを作る\n- 短時間で遊べます\n\n## おすすめポイント\nケーキを作る感触が楽しいゲームです。\n\n## 遊び方\n1. ゲームを開始します\n2. ケーキを作ります\n3. 完成させます\n\n## 操作方法\nマウスまたはタッチで操作します。\n\n## 制作者情報\n制作者：不明",
-      "developer": "不明",
+      "developer": "すのはら",
       "developer_x": "",
       "developer_website": "https://buzzneta-kaisetsu.com/indie-game-matome/",
       "official_url": "https://buzzneta-kaisetsu.com/indie-game-matome/",
@@ -1924,7 +1969,8 @@
       "is_featured": false,
       "is_new": true,
       "published_at": "2026-11-16T00:00:00Z",
-      "related_games": []
+      "related_games": [],
+      "is_available": false
     },
     {
       "id": "67",
@@ -1932,7 +1978,7 @@
       "slug": "omurice-simulator",
       "description": "オムライスを作るゲーム",
       "detail_description": "オムライスシミュレーターは、オムライスを作るゲームです。\n\n## ゲームの内容\nオムライスを作るゲームです。\n\n## 特徴\n- シンプルな操作\n- オムライスを作る\n- 短時間で遊べます\n\n## おすすめポイント\nオムライスを作る感触が楽しいゲームです。\n\n## 遊び方\n1. ゲームを開始します\n2. オムライスを作ります\n3. 完成させます\n\n## 操作方法\nマウスまたはタッチで操作します。\n\n## 制作者情報\n制作者：不明",
-      "developer": "不明",
+      "developer": "よりみちゲーム",
       "developer_x": "",
       "developer_website": "https://buzzneta-kaisetsu.com/indie-game-matome/",
       "official_url": "https://buzzneta-kaisetsu.com/indie-game-matome/",
@@ -1953,7 +1999,11 @@
       "is_featured": false,
       "is_new": true,
       "published_at": "2026-11-16T00:00:00Z",
-      "related_games": []
+      "related_games": [],
+      "youtube_shorts": [
+        "Td_E1BqK7No"
+      ],
+      "is_available": false
     },
     {
       "id": "68",
@@ -1961,11 +2011,11 @@
       "slug": "buranko-master",
       "description": "ブランコを遊ぶゲーム",
       "detail_description": "ブランコマスターは、ブランコを遊ぶゲームです。\n\n## ゲームの内容\nブランコを遊ぶゲームです。\n\n## 特徴\n- シンプルな操作\n- ブランコを遊ぶ\n- 短時間で遊べます\n\n## おすすめポイント\nブランコを遊ぶ感触が楽しいゲームです。\n\n## 遊び方\n1. ゲームを開始します\n2. ブランコを遊びます\n3. 完成させます\n\n## 操作方法\nマウスまたはタッチで操作します。\n\n## 制作者情報\n制作者：不明",
-      "developer": "不明",
-      "developer_x": "",
+      "developer": "トドネロ（@x282665）",
+      "developer_x": "@x282665",
       "developer_website": "https://buzzneta-kaisetsu.com/indie-game-matome/",
       "official_url": "https://buzzneta-kaisetsu.com/indie-game-matome/",
-      "x_url": "",
+      "x_url": "https://x.com/x282665",
       "x_post_url": null,
       "thumbnail_url": "https://images.unsplash.com/photo-1527826984692-9febf3143e9f?w=800&auto=format&fit=crop",
       "platform": [
@@ -1982,7 +2032,8 @@
       "is_featured": false,
       "is_new": true,
       "published_at": "2026-11-16T00:00:00Z",
-      "related_games": []
+      "related_games": [],
+      "is_available": false
     },
     {
       "id": "69",
@@ -1990,7 +2041,7 @@
       "slug": "enjo-simulator",
       "description": "炎上をシミュレーションするゲーム",
       "detail_description": "炎上シミュレーターは、炎上をシミュレーションするゲームです。\n\n## ゲームの内容\n炎上をシミュレーションするゲームです。\n\n## 特徴\n- シンプルな操作\n- 炎上をシミュレーション\n- 短時間で遊べます\n\n## おすすめポイント\n炎上をシミュレーションする感触が楽しいゲームです。\n\n## 遊び方\n1. ゲームを開始します\n2. 炎上をシミュレーションします\n3. 完成させます\n\n## 操作方法\nマウスまたはタッチで操作します。\n\n## 制作者情報\n制作者：不明",
-      "developer": "不明",
+      "developer": "ピコピコP",
       "developer_x": "",
       "developer_website": "https://buzzneta-kaisetsu.com/indie-game-matome/",
       "official_url": "https://buzzneta-kaisetsu.com/indie-game-matome/",
@@ -2011,7 +2062,8 @@
       "is_featured": false,
       "is_new": true,
       "published_at": "2026-11-16T00:00:00Z",
-      "related_games": []
+      "related_games": [],
+      "is_available": false
     },
     {
       "id": "70",
@@ -2019,11 +2071,11 @@
       "slug": "zenkoku-9000-eki-kutsu-tobashi",
       "description": "靴をとばすゲーム",
       "detail_description": "全国9000駅 靴とばしは、靴をとばすゲームです。\n\n## ゲームの内容\n靴をとばすゲームです。\n\n## 特徴\n- シンプルな操作\n- 靴をとばす\n- 短時間で遊べます\n\n## おすすめポイント\n靴をとばす感触が楽しいゲームです。\n\n## 遊び方\n1. ゲームを開始します\n2. 靴をとばします\n3. 完成させます\n\n## 操作方法\nマウスまたはタッチで操作します。\n\n## 制作者情報\n制作者：不明",
-      "developer": "不明",
-      "developer_x": "",
+      "developer": "大市こんにゃく（@oichi_konnyaku）",
+      "developer_x": "@oichi_konnyaku",
       "developer_website": "https://buzzneta-kaisetsu.com/indie-game-matome/",
       "official_url": "https://buzzneta-kaisetsu.com/indie-game-matome/",
-      "x_url": "",
+      "x_url": "https://x.com/oichi_konnyaku",
       "x_post_url": null,
       "thumbnail_url": "https://images.unsplash.com/photo-1543172013-c06c5d26624d?w=800&auto=format&fit=crop",
       "platform": [
@@ -2040,7 +2092,8 @@
       "is_featured": false,
       "is_new": true,
       "published_at": "2026-11-16T00:00:00Z",
-      "related_games": []
+      "related_games": [],
+      "is_available": false
     },
     {
       "id": "71",
@@ -2048,11 +2101,11 @@
       "slug": "tkg-do",
       "description": "TKGを作るゲーム",
       "detail_description": "TKG道は、TKGを作るゲームです。\n\n## ゲームの内容\nTKGを作るゲームです。\n\n## 特徴\n- シンプルな操作\n- TKGを作る\n- 短時間で遊べます\n\n## おすすめポイント\nTKGを作る感触が楽しいゲームです。\n\n## 遊び方\n1. ゲームを開始します\n2. TKGを作ります\n3. 完成させます\n\n## 操作方法\nマウスまたはタッチで操作します。\n\n## 制作者情報\n制作者：不明",
-      "developer": "不明",
-      "developer_x": "",
+      "developer": "N.K. Works（たけちか.NK）",
+      "developer_x": "@vyaPudzd1E54661",
       "developer_website": "https://buzzneta-kaisetsu.com/indie-game-matome/",
       "official_url": "https://buzzneta-kaisetsu.com/indie-game-matome/",
-      "x_url": "",
+      "x_url": "https://x.com/vyaPudzd1E54661",
       "x_post_url": null,
       "thumbnail_url": "https://images.unsplash.com/photo-1525352457866-9febf3143e9f?w=800&auto=format&fit=crop",
       "platform": [
@@ -2069,7 +2122,8 @@
       "is_featured": false,
       "is_new": true,
       "published_at": "2026-11-16T00:00:00Z",
-      "related_games": []
+      "related_games": [],
+      "is_available": false
     },
     {
       "id": "72",
@@ -2077,7 +2131,7 @@
       "slug": "attoiuma-ni",
       "description": "あっという間に遊ぶゲーム",
       "detail_description": "あっというまには、あっという間に遊ぶゲームです。\n\n## ゲームの内容\nあっという間に遊ぶゲームです。\n\n## 特徴\n- シンプルな操作\n- あっという間に遊ぶ\n- 短時間で遊べます\n\n## おすすめポイント\nあっという間に遊ぶ感触が楽しいゲームです。\n\n## 遊び方\n1. ゲームを開始します\n2. あっという間に遊びます\n3. 完成させます\n\n## 操作方法\nマウスまたはタッチで操作します。\n\n## 制作者情報\n制作者：不明",
-      "developer": "不明",
+      "developer": "ハップ",
       "developer_x": "",
       "developer_website": "https://game.hap.ne.jp/",
       "official_url": "https://game.hap.ne.jp/",
@@ -2106,11 +2160,11 @@
       "slug": "kenkyo-oh",
       "description": "県境を当てるゲーム",
       "detail_description": "県境王は、県境を当てるゲームです。\n\n## ゲームの内容\n県境を当てるゲームです。\n\n## 特徴\n- シンプルな操作\n- 県境を当てる\n- 短時間で遊べます\n\n## おすすめポイント\n県境を当てる感触が楽しいゲームです。\n\n## 遊び方\n1. ゲームを開始します\n2. 県境を当てます\n3. 完成させます\n\n## 操作方法\nマウスまたはタッチで操作します。\n\n## 制作者情報\n制作者：不明",
-      "developer": "不明",
-      "developer_x": "",
+      "developer": "KSKだぜGAMES",
+      "developer_x": "@kskdaze",
       "developer_website": "https://kskdazegames.com/",
       "official_url": "https://kskdazegames.com/",
-      "x_url": "",
+      "x_url": "https://x.com/kskdaze",
       "x_post_url": null,
       "thumbnail_url": "https://images.unsplash.com/photo-1589829545856-d17b58f1a37c?w=800&auto=format&fit=crop",
       "platform": [
@@ -2135,11 +2189,11 @@
       "slug": "starry-nightrider",
       "description": "ゴッホの「星月夜」の中を走る3Dゲーム",
       "detail_description": "Starry Nightriderは、ゴッホの「星月夜」の中を走る3Dゲーム\n\n## ゲームの内容\nゴッホの「星月夜」の中を走る3Dゲーム\n\n## おすすめポイント\n- ブラウザでそのまま遊べます\n- キーボード / タッチで操作します\n\n## 操作方法\nキーボード / タッチで操作します。\n\n## 制作者情報\n制作者：不明",
-      "developer": "不明",
-      "developer_x": "",
+      "developer": "Ebby Amir（@ebbyamir）",
+      "developer_x": "@ebbyamir",
       "developer_website": "",
       "official_url": "https://starrynightrider.com/",
-      "x_url": "",
+      "x_url": "https://x.com/ebbyamir",
       "x_post_url": null,
       "thumbnail_url": "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=800&auto=format&fit=crop",
       "platform": [
@@ -2164,11 +2218,11 @@
       "slug": "tatoo-studio",
       "description": "3Dの腕にお題の絵を彫る",
       "detail_description": "タトゥースタジオは、3Dの腕にお題の絵を彫る。\n\n## ゲームの内容\n3Dの腕にお題の絵を彫る。\n\n## おすすめポイント\n- ブラウザでそのまま遊べます\n- マウス / タッチで操作します\n\n## 操作方法\nマウス / タッチで操作します。\n\n## 制作者情報\n制作者：不明",
-      "developer": "不明",
-      "developer_x": "",
+      "developer": "Sirobeta（@sirobeta_wfh）",
+      "developer_x": "@sirobeta_wfh",
       "developer_website": "",
       "official_url": "https://sirobeta.pages.dev/games/tatoo/",
-      "x_url": "",
+      "x_url": "https://x.com/sirobeta_wfh",
       "x_post_url": null,
       "thumbnail_url": "https://images.unsplash.com/photo-1554077081-6f8d03399503?w=800&auto=format&fit=crop",
       "platform": [
@@ -2193,11 +2247,11 @@
       "slug": "maguro-kaitai-rta",
       "description": "マグロを素早く解体する",
       "detail_description": "マグロ解体RTAは、マグロを素早く解体する。\n\n## ゲームの内容\nマグロを素早く解体する。\n\n## おすすめポイント\n- ブラウザでそのまま遊べます\n- マウス / タッチで操作します\n\n## 操作方法\nマウス / タッチで操作します。\n\n## 制作者情報\n制作者：不明",
-      "developer": "不明",
-      "developer_x": "",
+      "developer": "KSKだぜGAMES",
+      "developer_x": "@kskdaze",
       "developer_website": "",
       "official_url": "https://kskdazegames.com/games/maguro-kaitai-rta/?lang=ja",
-      "x_url": "",
+      "x_url": "https://x.com/kskdaze",
       "x_post_url": null,
       "thumbnail_url": "https://images.unsplash.com/photo-1544216059-157e669f8659?w=800&auto=format&fit=crop",
       "platform": [
@@ -2214,7 +2268,11 @@
       "is_featured": false,
       "is_new": true,
       "published_at": "2026-11-16T00:00:00Z",
-      "related_games": []
+      "related_games": [],
+      "youtube_shorts": [
+        "n83zW2FNOgY",
+        "c8QeiYGYNys"
+      ]
     },
     {
       "id": "77",
@@ -2222,11 +2280,11 @@
       "slug": "sleep-wars",
       "description": "見られない間に居眠りする",
       "detail_description": "スリープウォーズは、見られない間に居眠りする。\n\n## ゲームの内容\n見られない間に居眠りする。\n\n## おすすめポイント\n- ブラウザでそのまま遊べます\n- マウス / タッチで操作します\n\n## 操作方法\nマウス / タッチで操作します。\n\n## 制作者情報\n制作者：不明",
-      "developer": "不明",
-      "developer_x": "",
+      "developer": "けぴ（@kepikepi_X）",
+      "developer_x": "@kepikepi_X",
       "developer_website": "",
       "official_url": "https://kepigame.com/games/sleep-wars.html",
-      "x_url": "",
+      "x_url": "https://x.com/kepikepi_X",
       "x_post_url": null,
       "thumbnail_url": "https://images.unsplash.com/photo-1515378791036-0648a3ef77b2?w=800&auto=format&fit=crop",
       "platform": [
@@ -2251,12 +2309,12 @@
       "slug": "buri-sabaki",
       "description": "ブリを3Dでさばく",
       "detail_description": "ぶりをさばいていくゲームは、ブリを3Dでさばく。\n\n## ゲームの内容\nブリを3Dでさばく。\n\n## おすすめポイント\n- ブラウザでそのまま遊べます\n- マウス / タッチで操作します\n\n## 操作方法\nマウス / タッチで操作します。\n\n## 制作者情報\n制作者：不明",
-      "developer": "不明",
-      "developer_x": "",
+      "developer": "KSKだぜGAMES",
+      "developer_x": "@kskdaze",
       "developer_website": "",
       "official_url": "https://kskdazegames.com/games/buri-sabaki/",
-      "x_url": "",
-      "x_post_url": null,
+      "x_url": "https://x.com/kskdaze",
+      "x_post_url": "https://x.com/kskdaze/status/2119768958249390084",
       "thumbnail_url": "https://images.unsplash.com/photo-1544216059-157e669f8659?w=800&auto=format&fit=crop",
       "platform": [
         "PC",
@@ -2272,7 +2330,10 @@
       "is_featured": false,
       "is_new": true,
       "published_at": "2026-11-16T00:00:00Z",
-      "related_games": []
+      "related_games": [],
+      "youtube_shorts": [
+        "w8Achm0Ch90"
+      ]
     },
     {
       "id": "79",
@@ -2280,11 +2341,11 @@
       "slug": "tsubokudari",
       "description": "壺を割らずに階段を下る",
       "detail_description": "壺くだりは、壺を割らずに階段を下る。\n\n## ゲームの内容\n壺を割らずに階段を下る。\n\n## おすすめポイント\n- ブラウザでそのまま遊べます\n- マウス / タッチで操作します\n\n## 操作方法\nマウス / タッチで操作します。\n\n## 制作者情報\n制作者：不明",
-      "developer": "不明",
-      "developer_x": "",
+      "developer": "アルト（@alto__games）",
+      "developer_x": "@alto__games",
       "developer_website": "",
       "official_url": "https://tsubokudari.newgnz17055.workers.dev/",
-      "x_url": "",
+      "x_url": "https://x.com/alto__games",
       "x_post_url": null,
       "thumbnail_url": "https://images.unsplash.com/photo-1578321272360-b52e19c67d43?w=800&auto=format&fit=crop",
       "platform": [
@@ -2309,12 +2370,12 @@
       "slug": "head-chef",
       "description": "厨房で料理人に指示を出す",
       "detail_description": "今日からヘッドシェフ！は、厨房で料理人に指示を出す。\n\n## ゲームの内容\n厨房で料理人に指示を出す。\n\n## おすすめポイント\n- ブラウザでそのまま遊べます\n- マウス / タッチで操作します\n\n## 操作方法\nマウス / タッチで操作します。\n\n## 制作者情報\n制作者：不明",
-      "developer": "不明",
-      "developer_x": "",
+      "developer": "ことこと（@EKotobaMuseum）",
+      "developer_x": "@EKotobaMuseum",
       "developer_website": "",
       "official_url": "https://italian-kitchen-service.pages.dev/",
-      "x_url": "",
-      "x_post_url": null,
+      "x_url": "https://x.com/EKotobaMuseum",
+      "x_post_url": "https://x.com/EKotobaMuseum/status/2121926341012726171",
       "thumbnail_url": "https://images.unsplash.com/photo-1556908193-769762a492d2?w=800&auto=format&fit=crop",
       "platform": [
         "PC",
@@ -2338,12 +2399,12 @@
       "slug": "nihon-chizu-saku",
       "description": "47都道府県を地図に配置する",
       "detail_description": "日本列島を作るゲームは、47都道府県を地図に配置する。\n\n## ゲームの内容\n47都道府県を地図に配置する。\n\n## おすすめポイント\n- ブラウザでそのまま遊べます\n- マウス / タッチで操作します\n\n## 操作方法\nマウス / タッチで操作します。\n\n## 制作者情報\n制作者：不明",
-      "developer": "不明",
-      "developer_x": "",
+      "developer": "カッツ（@team_timehack）",
+      "developer_x": "@team_timehack",
       "developer_website": "",
       "official_url": "https://nihonchizu-kaku.pages.dev/",
-      "x_url": "",
-      "x_post_url": null,
+      "x_url": "https://x.com/team_timehack",
+      "x_post_url": "https://x.com/team_timehack/status/2121176868758208588",
       "thumbnail_url": "https://images.unsplash.com/photo-1568745526177-8d78a0369cec?w=800&auto=format&fit=crop",
       "platform": [
         "PC",
@@ -2359,7 +2420,10 @@
       "is_featured": false,
       "is_new": true,
       "published_at": "2026-11-16T00:00:00Z",
-      "related_games": []
+      "related_games": [],
+      "youtube_shorts": [
+        "uuQgqDlpGEE"
+      ]
     },
     {
       "id": "82",
@@ -2367,12 +2431,12 @@
       "slug": "hitsujigari",
       "description": "羊の毛を刈ってお題の形にする",
       "detail_description": "ヒツジガリは、羊の毛を刈ってお題の形にする。\n\n## ゲームの内容\n羊の毛を刈ってお題の形にする。\n\n## おすすめポイント\n- ブラウザでそのまま遊べます\n- マウス / タッチで操作します\n\n## 操作方法\nマウス / タッチで操作します。\n\n## 制作者情報\n制作者：不明",
-      "developer": "不明",
-      "developer_x": "",
+      "developer": "ダンボーイ（@hitomise_com）",
+      "developer_x": "@hitomise_com",
       "developer_website": "",
       "official_url": "https://se-n.com/hitsujigari/",
-      "x_url": "",
-      "x_post_url": null,
+      "x_url": "https://x.com/hitomise_com",
+      "x_post_url": "https://x.com/hitomise_com/status/2121890952750973066",
       "thumbnail_url": "https://images.unsplash.com/photo-1550684838-f340895590a8?w=800&auto=format&fit=crop",
       "platform": [
         "PC",
@@ -2396,12 +2460,12 @@
       "slug": "girigiri-poripori",
       "description": "スティック菓子をギリギリまで食べる",
       "detail_description": "ギリギリ・ポリポリは、スティック菓子をギリギリまで食べる。\n\n## ゲームの内容\nスティック菓子をギリギリまで食べる。\n\n## おすすめポイント\n- ブラウザでそのまま遊べます\n- マウス / タッチで操作します\n\n## 操作方法\nマウス / タッチで操作します。\n\n## 制作者情報\n制作者：不明",
-      "developer": "不明",
-      "developer_x": "",
+      "developer": "まいにちらぼ（@mainichi_labo）",
+      "developer_x": "@mainichi_labo",
       "developer_website": "",
-      "official_url": "https://mainichilabo.com/girigiri-poripori/",
-      "x_url": "",
-      "x_post_url": null,
+      "official_url": "https://games.mainichilabo.com/girigiri-poripori/",
+      "x_url": "https://x.com/mainichi_labo",
+      "x_post_url": "https://x.com/mainichi_labo/status/2120479907000230396",
       "thumbnail_url": "https://images.unsplash.com/photo-1550684838-f340895590a8?w=800&auto=format&fit=crop",
       "platform": [
         "PC",
@@ -2425,12 +2489,12 @@
       "slug": "maemiro",
       "description": "歩きスマホの人のスマホを叩き落とす",
       "detail_description": "マエミロは、歩きスマホの人のスマホを叩き落とす。\n\n## ゲームの内容\n歩きスマホの人のスマホを叩き落とす。\n\n## おすすめポイント\n- ブラウザでそのまま遊べます\n- マウス / タッチで操作します\n\n## 操作方法\nマウス / タッチで操作します。\n\n## 制作者情報\n制作者：不明",
-      "developer": "不明",
-      "developer_x": "",
+      "developer": "ダンボーイ（@hitomise_com）",
+      "developer_x": "@hitomise_com",
       "developer_website": "",
       "official_url": "https://se-n.com/maemiro/",
-      "x_url": "",
-      "x_post_url": null,
+      "x_url": "https://x.com/hitomise_com",
+      "x_post_url": "https://x.com/hitomise_com/status/2119723465070756323",
       "thumbnail_url": "https://images.unsplash.com/photo-1556742049-0cfed4f7a06d?w=800&auto=format&fit=crop",
       "platform": [
         "PC",
@@ -2454,12 +2518,12 @@
       "slug": "shitanidasu",
       "description": "上司より低い位置で名刺を渡す",
       "detail_description": "シタニダスは、上司より低い位置で名刺を渡す。\n\n## ゲームの内容\n上司より低い位置で名刺を渡す。\n\n## おすすめポイント\n- ブラウザでそのまま遊べます\n- マウス / タッチで操作します\n\n## 操作方法\nマウス / タッチで操作します。\n\n## 制作者情報\n制作者：不明",
-      "developer": "不明",
-      "developer_x": "",
+      "developer": "ダンボーイ（@hitomise_com）",
+      "developer_x": "@hitomise_com",
       "developer_website": "",
       "official_url": "https://se-n.com/shitanidasu/",
-      "x_url": "",
-      "x_post_url": null,
+      "x_url": "https://x.com/hitomise_com",
+      "x_post_url": "https://x.com/hitomise_com/status/2121173728008511583",
       "thumbnail_url": "https://images.unsplash.com/photo-1556742049-0cfed4f7a06d?w=800&auto=format&fit=crop",
       "platform": [
         "PC",
@@ -2486,7 +2550,7 @@
       "developer": "不明",
       "developer_x": "",
       "developer_website": "",
-      "official_url": "https://keraunos.yugen-matsuni.chatgpt.site/",
+      "official_url": "https://keraunos.yugen-matsuni.workers.dev/",
       "x_url": "",
       "x_post_url": null,
       "thumbnail_url": "https://images.unsplash.com/photo-1539737861411-7a2a17e00fd7?w=800&auto=format&fit=crop",
@@ -2512,12 +2576,12 @@
       "slug": "akaijun",
       "description": "赤色の割合が多い順に色を並べる",
       "detail_description": "赤い順は、赤色の割合が多い順に色を並べる。\n\n## ゲームの内容\n赤色の割合が多い順に色を並べる。\n\n## おすすめポイント\n- ブラウザでそのまま遊べます\n- マウス / タッチで操作します\n\n## 操作方法\nマウス / タッチで操作します。\n\n## 制作者情報\n制作者：不明",
-      "developer": "不明",
-      "developer_x": "",
+      "developer": "ダンボーイ（@hitomise_com）",
+      "developer_x": "@hitomise_com",
       "developer_website": "",
       "official_url": "https://se-n.com/akaijun/",
-      "x_url": "",
-      "x_post_url": null,
+      "x_url": "https://x.com/hitomise_com",
+      "x_post_url": "https://x.com/hitomise_com/status/2120811340625580519",
       "thumbnail_url": "https://images.unsplash.com/photo-1550684838-f340895590a8?w=800&auto=format&fit=crop",
       "platform": [
         "PC",
@@ -2541,11 +2605,11 @@
       "slug": "akeraremasen",
       "description": "醤油の小袋を開けるゲーム",
       "detail_description": "どこからでも開けられませんは、醤油の小袋を開けるゲーム\n\n## ゲームの内容\n醤油の小袋を開けるゲーム\n\n## おすすめポイント\n- ブラウザでそのまま遊べます\n- マウス / タッチで操作します\n\n## 操作方法\nマウス / タッチで操作します。\n\n## 制作者情報\n制作者：不明",
-      "developer": "不明",
-      "developer_x": "",
+      "developer": "N.K. Works（たけちか.NK）",
+      "developer_x": "@vyaPudzd1E54661",
       "developer_website": "",
       "official_url": "https://nkworks-games.com/akeraremasen/",
-      "x_url": "",
+      "x_url": "https://x.com/vyaPudzd1E54661",
       "x_post_url": null,
       "thumbnail_url": "https://images.unsplash.com/photo-1550684838-f340895590a8?w=800&auto=format&fit=crop",
       "platform": [
@@ -2570,7 +2634,7 @@
       "slug": "otosuna-tanni",
       "description": "落ちてくる単位を拾う",
       "detail_description": "落とすな！単位！！！は、落ちてくる単位を拾う。\n\n## ゲームの内容\n落ちてくる単位を拾う。\n\n## おすすめポイント\n- ブラウザでそのまま遊べます\n- キーボード / タッチで操作します\n\n## 操作方法\nキーボード / タッチで操作します。\n\n## 制作者情報\n制作者：不明",
-      "developer": "不明",
+      "developer": "かぶと",
       "developer_x": "",
       "developer_website": "",
       "official_url": "https://otosuna-tanni.kabuto.workers.dev/",
@@ -2599,11 +2663,11 @@
       "slug": "lifting-quiz",
       "description": "リフティングしながらクイズに回答",
       "detail_description": "リフティングクイズは、リフティングしながらクイズに回答。\n\n## ゲームの内容\nリフティングしながらクイズに回答。\n\n## おすすめポイント\n- ブラウザでそのまま遊べます\n- キーボード / タッチで操作します\n\n## 操作方法\nキーボード / タッチで操作します。\n\n## 制作者情報\n制作者：不明",
-      "developer": "不明",
-      "developer_x": "",
+      "developer": "傘嫌い（@ZNZNkys）",
+      "developer_x": "@ZNZNkys",
       "developer_website": "",
       "official_url": "https://takolight.com/play/lifting/",
-      "x_url": "",
+      "x_url": "https://x.com/ZNZNkys",
       "x_post_url": null,
       "thumbnail_url": "https://images.unsplash.com/photo-1526504100264-44724b207175?w=800&auto=format&fit=crop",
       "platform": [
@@ -2628,12 +2692,12 @@
       "slug": "unaju-rta",
       "description": "うなぎをさばいて蒲焼にする",
       "detail_description": "うな重RTAは、うなぎをさばいて蒲焼にする。\n\n## ゲームの内容\nうなぎをさばいて蒲焼にする。\n\n## おすすめポイント\n- ブラウザでそのまま遊べます\n- マウス / タッチで操作します\n\n## 操作方法\nマウス / タッチで操作します。\n\n## 制作者情報\n制作者：不明",
-      "developer": "不明",
-      "developer_x": "",
+      "developer": "KSKだぜGAMES",
+      "developer_x": "@kskdaze",
       "developer_website": "",
       "official_url": "https://kskdazegames.com/games/unaju-rta/",
-      "x_url": "",
-      "x_post_url": null,
+      "x_url": "https://x.com/kskdaze",
+      "x_post_url": "https://x.com/kskdaze/status/2120116520340873563",
       "thumbnail_url": "https://images.unsplash.com/photo-1544216059-157e669f8659?w=800&auto=format&fit=crop",
       "platform": [
         "PC",
@@ -2657,11 +2721,11 @@
       "slug": "guruguru-kugi",
       "description": "回る丸太に釘を打ち込む",
       "detail_description": "ぐるぐる釘打ちは、回る丸太に釘を打ち込む。\n\n## ゲームの内容\n回る丸太に釘を打ち込む。\n\n## おすすめポイント\n- ブラウザでそのまま遊べます\n- マウス / タッチで操作します\n\n## 操作方法\nマウス / タッチで操作します。\n\n## 制作者情報\n制作者：不明",
-      "developer": "不明",
-      "developer_x": "",
+      "developer": "フレーメン（UNboringStudio）",
+      "developer_x": "@FlehmenStudio",
       "developer_website": "",
       "official_url": "https://unboring-studio.com/games/guruguru-kugi/",
-      "x_url": "",
+      "x_url": "https://x.com/FlehmenStudio",
       "x_post_url": null,
       "thumbnail_url": "https://images.unsplash.com/photo-1525352457866-9febf3143e9f?w=800&auto=format&fit=crop",
       "platform": [
@@ -2678,7 +2742,10 @@
       "is_featured": false,
       "is_new": true,
       "published_at": "2026-11-16T00:00:00Z",
-      "related_games": []
+      "related_games": [],
+      "youtube_shorts": [
+        "ZbCWm_vDOXQ"
+      ]
     },
     {
       "id": "93",
@@ -2715,11 +2782,11 @@
       "slug": "buttobi-daisharin",
       "description": "鉄棒で加速して飛距離を競う",
       "detail_description": "ぶっとび大車輪は、鉄棒で加速して飛距離を競う。\n\n## ゲームの内容\n鉄棒で加速して飛距離を競う。\n\n## おすすめポイント\n- ブラウザでそのまま遊べます\n- キーボード / タッチで操作します\n\n## 操作方法\nキーボード / タッチで操作します。\n\n## 制作者情報\n制作者：不明",
-      "developer": "不明",
-      "developer_x": "",
+      "developer": "まいにちらぼ（@mainichi_labo）",
+      "developer_x": "@mainichi_labo",
       "developer_website": "",
       "official_url": "https://mainichilabo.com/buttobi-daisharin/",
-      "x_url": "",
+      "x_url": "https://x.com/mainichi_labo",
       "x_post_url": null,
       "thumbnail_url": "https://images.unsplash.com/photo-1532342396823-b9d2a9240455?w=800&auto=format&fit=crop",
       "platform": [
@@ -2744,11 +2811,11 @@
       "slug": "elevator-girl",
       "description": "語呂合わせを解いて客を案内する",
       "detail_description": "エレベーターガール 〜語呂の導き〜は、語呂合わせを解いて客を案内する。\n\n## ゲームの内容\n語呂合わせを解いて客を案内する。\n\n## おすすめポイント\n- ブラウザでそのまま遊べます\n- マウス / タッチで操作します\n\n## 操作方法\nマウス / タッチで操作します。\n\n## 制作者情報\n制作者：不明",
-      "developer": "不明",
-      "developer_x": "",
+      "developer": "fukurahagi（@fukurahagi_ai）",
+      "developer_x": "@fukurahagi_ai",
       "developer_website": "",
       "official_url": "https://pocketful.games/g/kakushi-kai/",
-      "x_url": "",
+      "x_url": "https://x.com/fukurahagi_ai",
       "x_post_url": null,
       "thumbnail_url": "https://images.unsplash.com/photo-1550684838-f340895590a8?w=800&auto=format&fit=crop",
       "platform": [
@@ -2773,11 +2840,11 @@
       "slug": "tarenazori",
       "description": "マヨネーズでお好み焼きに絵を描く",
       "detail_description": "タレナゾリは、マヨネーズでお好み焼きに絵を描く。\n\n## ゲームの内容\nマヨネーズでお好み焼きに絵を描く。\n\n## おすすめポイント\n- ブラウザでそのまま遊べます\n- マウス / タッチで操作します\n\n## 操作方法\nマウス / タッチで操作します。\n\n## 制作者情報\n制作者：不明",
-      "developer": "不明",
-      "developer_x": "",
+      "developer": "ダンボーイ（@hitomise_com）",
+      "developer_x": "@hitomise_com",
       "developer_website": "",
       "official_url": "https://se-n.com/tarenazori/",
-      "x_url": "",
+      "x_url": "https://x.com/hitomise_com",
       "x_post_url": null,
       "thumbnail_url": "https://images.unsplash.com/photo-1550751371-adc38448a05e?w=800&auto=format&fit=crop",
       "platform": [
@@ -2831,11 +2898,11 @@
       "slug": "bremen-jump",
       "description": "動物たちでジャンプ距離を競う",
       "detail_description": "ブレーメン音楽隊の幅跳びは、動物たちでジャンプ距離を競う。\n\n## ゲームの内容\n動物たちでジャンプ距離を競う。\n\n## おすすめポイント\n- ブラウザでそのまま遊べます\n- マウス / タッチで操作します\n\n## 操作方法\nマウス / タッチで操作します。\n\n## 制作者情報\n制作者：不明",
-      "developer": "不明",
-      "developer_x": "",
+      "developer": "Sirobeta（@sirobeta_wfh）",
+      "developer_x": "@sirobeta_wfh",
       "developer_website": "",
       "official_url": "https://sirobeta.pages.dev/games/bremen-jump/",
-      "x_url": "",
+      "x_url": "https://x.com/sirobeta_wfh",
       "x_post_url": null,
       "thumbnail_url": "https://images.unsplash.com/photo-1552005657-c77d77e98734?w=800&auto=format&fit=crop",
       "platform": [
@@ -2860,12 +2927,12 @@
       "slug": "mame-wakeru",
       "description": "あずきと黒豆を仕分ける",
       "detail_description": "まめ、わける。は、あずきと黒豆を仕分ける。\n\n## ゲームの内容\nあずきと黒豆を仕分ける。\n\n## おすすめポイント\n- ブラウザでそのまま遊べます\n- マウス / タッチで操作します\n\n## 操作方法\nマウス / タッチで操作します。\n\n## 制作者情報\n制作者：不明",
-      "developer": "不明",
-      "developer_x": "",
+      "developer": "クロノ・ネコノ・ナナコ（@tsuyonew_nanako）",
+      "developer_x": "@tsuyonew_nanako",
       "developer_website": "",
       "official_url": "https://mame-wakeru.fast-calf-5963.chatgpt.site/",
-      "x_url": "",
-      "x_post_url": null,
+      "x_url": "https://x.com/tsuyonew_nanako",
+      "x_post_url": "https://x.com/tsuyonew_nanako/status/2121192223970861200",
       "thumbnail_url": "https://images.unsplash.com/photo-1550684838-f340895590a8?w=800&auto=format&fit=crop",
       "platform": [
         "PC",
@@ -2889,7 +2956,7 @@
       "slug": "yugiri",
       "description": "麺を落とさず湯切りする",
       "detail_description": "カップ焼きそばの湯切りで、麺を1本も落とすな。は、麺を落とさず湯切りする。\n\n## ゲームの内容\n麺を落とさず湯切りする。\n\n## おすすめポイント\n- ブラウザでそのまま遊べます\n- マウス / タッチで操作します\n\n## 操作方法\nマウス / タッチで操作します。\n\n## 制作者情報\n制作者：不明",
-      "developer": "不明",
+      "developer": "kzaaa00",
       "developer_x": "",
       "developer_website": "",
       "official_url": "https://tapitta.com/yugiri/",
@@ -2918,11 +2985,11 @@
       "slug": "nihon-juushin",
       "description": "日本地図を棒一本で支える",
       "detail_description": "日本の重心は、日本地図を棒一本で支える。\n\n## ゲームの内容\n日本地図を棒一本で支える。\n\n## おすすめポイント\n- ブラウザでそのまま遊べます\n- マウス / タッチで操作します\n\n## 操作方法\nマウス / タッチで操作します。\n\n## 制作者情報\n制作者：不明",
-      "developer": "不明",
-      "developer_x": "",
+      "developer": "N.K. Works（たけちか.NK）",
+      "developer_x": "@vyaPudzd1E54661",
       "developer_website": "",
       "official_url": "https://nkworks-games.com/nihon-juushin/",
-      "x_url": "",
+      "x_url": "https://x.com/vyaPudzd1E54661",
       "x_post_url": null,
       "thumbnail_url": "https://images.unsplash.com/photo-1568745526177-8d78a0369cec?w=800&auto=format&fit=crop",
       "platform": [
@@ -2947,11 +3014,11 @@
       "slug": "tapioca-dake",
       "description": "タピオカを残さず飲み切る",
       "detail_description": "タピオカだけ残るは、タピオカを残さず飲み切る。\n\n## ゲームの内容\nタピオカを残さず飲み切る。\n\n## おすすめポイント\n- ブラウザでそのまま遊べます\n- マウス / タッチで操作します\n\n## 操作方法\nマウス / タッチで操作します。\n\n## 制作者情報\n制作者：不明",
-      "developer": "不明",
-      "developer_x": "",
+      "developer": "fukurahagi（@fukurahagi_ai）",
+      "developer_x": "@fukurahagi_ai",
       "developer_website": "",
       "official_url": "https://pocketful.games/g/tapioca-dake/",
-      "x_url": "",
+      "x_url": "https://x.com/fukurahagi_ai",
       "x_post_url": null,
       "thumbnail_url": "https://images.unsplash.com/photo-1561290517-d07644c6808f?w=800&auto=format&fit=crop",
       "platform": [
@@ -2976,11 +3043,11 @@
       "slug": "barikan",
       "description": "注文通りに髪を刈る",
       "detail_description": "バリカン一発勝負は、注文通りに髪を刈る。\n\n## ゲームの内容\n注文通りに髪を刈る。\n\n## おすすめポイント\n- ブラウザでそのまま遊べます\n- マウス / タッチで操作します\n\n## 操作方法\nマウス / タッチで操作します。\n\n## 制作者情報\n制作者：不明",
-      "developer": "不明",
-      "developer_x": "",
+      "developer": "su10（@su10_game）",
+      "developer_x": "@su10_game",
       "developer_website": "",
       "official_url": "https://game.su10.dev/barikan/",
-      "x_url": "",
+      "x_url": "https://x.com/su10_game",
       "x_post_url": null,
       "thumbnail_url": "https://images.unsplash.com/photo-1550751371-adc38448a05e?w=800&auto=format&fit=crop",
       "platform": [
@@ -3005,11 +3072,11 @@
       "slug": "aun",
       "description": "夫婦でタイミングを合わせる",
       "detail_description": "あ、うん。は、夫婦でタイミングを合わせる。\n\n## ゲームの内容\n夫婦でタイミングを合わせる。\n\n## おすすめポイント\n- ブラウザでそのまま遊べます\n- マウス / タッチで操作します\n\n## 操作方法\nマウス / タッチで操作します。\n\n## 制作者情報\n制作者：不明",
-      "developer": "不明",
-      "developer_x": "",
+      "developer": "fukurahagi（@fukurahagi_ai）",
+      "developer_x": "@fukurahagi_ai",
       "developer_website": "",
       "official_url": "https://pocketful.games/g/aun/",
-      "x_url": "",
+      "x_url": "https://x.com/fukurahagi_ai",
       "x_post_url": null,
       "thumbnail_url": "https://images.unsplash.com/photo-1550684838-f340895590a8?w=800&auto=format&fit=crop",
       "platform": [
@@ -3142,7 +3209,10 @@
       "is_featured": false,
       "is_new": true,
       "published_at": "2026-11-16T00:00:00Z",
-      "related_games": []
+      "related_games": [],
+      "youtube_shorts": [
+        "kufXQVC8l4g"
+      ]
     },
     {
       "id": "109",
@@ -3208,11 +3278,11 @@
       "slug": "cozy-lisbon",
       "description": "小型飛行機でリスボンを飛ぶ",
       "detail_description": "Cozy Lisbonは、小型飛行機でリスボンを飛ぶ。\n\n## ゲームの内容\n小型飛行機でリスボンを飛ぶ。\n\n## おすすめポイント\n- ブラウザでそのまま遊べます\n- キーボード / タッチで操作します\n\n## 操作方法\nキーボード / タッチで操作します。\n\n## 制作者情報\n制作者：不明",
-      "developer": "不明",
-      "developer_x": "",
+      "developer": "Goncalo Canhoto（@goncalo_canhoto）",
+      "developer_x": "@goncalo_canhoto",
       "developer_website": "",
       "official_url": "https://cozylisbon.vercel.app/",
-      "x_url": "",
+      "x_url": "https://x.com/goncalo_canhoto",
       "x_post_url": null,
       "thumbnail_url": "https://images.unsplash.com/photo-1523843430318-a49dfa8a30c7?w=800&auto=format&fit=crop",
       "platform": [
@@ -3237,7 +3307,7 @@
       "slug": "samguk-shooter",
       "description": "三国志テーマのバブルシューター",
       "detail_description": "Samguk Shooterは、三国志テーマのバブルシューター。\n\n## ゲームの内容\n三国志テーマのバブルシューター。\n\n## おすすめポイント\n- ブラウザでそのまま遊べます\n- マウス / タッチで操作します\n\n## 操作方法\nマウス / タッチで操作します。\n\n## 制作者情報\n制作者：不明",
-      "developer": "不明",
+      "developer": "6chado",
       "developer_x": "",
       "developer_website": "",
       "official_url": "https://6chado.github.io/samgukshooter/",
@@ -3295,7 +3365,7 @@
       "slug": "voxel4wd",
       "description": "ブロックを組み立てて四駆を作りレース",
       "detail_description": "ボクセル四駆は、ブロックを組み立てて四駆を作りレース。\n\n## ゲームの内容\nブロックを組み立てて四駆を作りレース。\n\n## おすすめポイント\n- ブラウザでそのまま遊べます\n- キーボード / タッチで操作します\n\n## 操作方法\nキーボード / タッチで操作します。\n\n## 制作者情報\n制作者：不明",
-      "developer": "不明",
+      "developer": "wamo2351",
       "developer_x": "",
       "developer_website": "",
       "official_url": "https://wamo2351.github.io/voxel4wd/",
@@ -3354,11 +3424,11 @@
       "slug": "cerebro-de-letras",
       "description": "スペイン語の文字探しパズル",
       "detail_description": "Cerebro de Letrasは、スペイン語の文字探しパズル。\n\n## ゲームの内容\nスペイン語の文字探しパズル。\n\n## おすすめポイント\n- ブラウザでそのまま遊べます\n- マウス / タッチで操作します\n\n## 操作方法\nマウス / タッチで操作します。\n\n## 制作者情報\n制作者：不明",
-      "developer": "不明",
-      "developer_x": "",
+      "developer": "フレーメン（UNboringStudio）",
+      "developer_x": "@FlehmenStudio",
       "developer_website": "",
       "official_url": "https://unboring-studio.com/games/cerebro-de-letras/",
-      "x_url": "",
+      "x_url": "https://x.com/FlehmenStudio",
       "x_post_url": null,
       "thumbnail_url": "https://images.unsplash.com/photo-1550684838-f340895590a8?w=800&auto=format&fit=crop",
       "platform": [
@@ -3694,7 +3764,10 @@
       "is_featured": false,
       "is_new": true,
       "published_at": "2026-12-10T00:00:00Z",
-      "related_games": []
+      "related_games": [],
+      "youtube_shorts": [
+        "umIjAeO2OIg"
+      ]
     },
     {
       "id": "128",
@@ -4419,7 +4492,8 @@
       "is_featured": false,
       "is_new": true,
       "published_at": "2026-12-10T00:00:00Z",
-      "related_games": []
+      "related_games": [],
+      "is_available": false
     },
     {
       "id": "153",
@@ -4427,7 +4501,7 @@
       "slug": "new-game-153",
       "description": "こころの余韻診断",
       "detail_description": "『こころの余韻診断』はブラウザで遊べるゲームです。\n\n## 操作方法\nマウス / タッチで操作します。\n\n## 制作者情報\n制作者：不明",
-      "developer": "不明",
+      "developer": "はくち",
       "developer_x": "",
       "developer_website": "",
       "official_url": "https://migiwa-hospital.pages.dev/",
@@ -4456,7 +4530,7 @@
       "slug": "new-game-154",
       "description": "まきまき太巻き工房",
       "detail_description": "『まきまき太巻き工房』はブラウザで遊べるゲームです。\n\n## 操作方法\nマウス / タッチで操作します。\n\n## 制作者情報\n制作者：Isws81U",
-      "developer": "Isws81U",
+      "developer": "Kosuke（@Isws81U）",
       "developer_x": "@Isws81U",
       "developer_website": "",
       "official_url": "https://buzzneta-kaisetsu.com/indie-game-matome/",
@@ -4477,7 +4551,8 @@
       "is_featured": false,
       "is_new": true,
       "published_at": "2026-12-10T00:00:00Z",
-      "related_games": []
+      "related_games": [],
+      "is_available": false
     },
     {
       "id": "155",
@@ -4738,7 +4813,10 @@
       "is_featured": false,
       "is_new": true,
       "published_at": "2026-12-10T00:00:00Z",
-      "related_games": []
+      "related_games": [],
+      "youtube_shorts": [
+        "3qwuth_zbo8"
+      ]
     },
     {
       "id": "164",
@@ -5231,7 +5309,10 @@
       "is_featured": false,
       "is_new": true,
       "published_at": "2026-12-10T00:00:00Z",
-      "related_games": []
+      "related_games": [],
+      "youtube_shorts": [
+        "mGGONI7maME"
+      ]
     },
     {
       "id": "181",
