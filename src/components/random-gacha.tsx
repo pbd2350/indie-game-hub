@@ -6,6 +6,7 @@ import type { Game, Genre } from '@/data/games';
 import { GameCard } from '@/components/game-card';
 import { GENRE_EMOJI, GENRE_HIRAGANA, isKidSuitable, isShortGame } from '@/lib/game-select';
 import { Confetti } from '@/components/confetti';
+import { recordGacha } from '@/lib/user-data';
 
 type Condition = 'all' | 'kids' | 'short';
 
@@ -38,6 +39,7 @@ export function RandomGacha({
   const [pullCount, setPullCount] = useState(0);
   const intervalRef = useRef<number | null>(null);
   const timeoutRef = useRef<number | null>(null);
+  const latestSlugRef = useRef<string | null>(null);
 
   useEffect(() => {
     return () => {
@@ -74,11 +76,16 @@ export function RandomGacha({
     setPullCount((c) => c + 1);
     setPhase('rolling');
     intervalRef.current = window.setInterval(() => {
-      setDisplayGame(randomGame(pool));
+      const pick = randomGame(pool);
+      latestSlugRef.current = pick.slug;
+      setDisplayGame(pick);
     }, 70);
     timeoutRef.current = window.setTimeout(() => {
       if (intervalRef.current) window.clearInterval(intervalRef.current);
-      setDisplayGame((current) => randomGame(pool, current?.slug));
+      const finalPick = randomGame(pool, latestSlugRef.current ?? undefined);
+      latestSlugRef.current = finalPick.slug;
+      recordGacha(finalPick.slug);
+      setDisplayGame(finalPick);
       setPhase('done');
     }, 900);
   };

@@ -7,12 +7,14 @@ export const FAVORITES_EVENT = 'igh:favorites-changed';
 export const HISTORY_EVENT = 'igh:history-changed';
 export const REVIEWS_EVENT = 'igh:reviews-changed';
 export const ACCESS_EVENT = 'igh:access-changed';
+export const GACHA_EVENT = 'igh:gacha-changed';
 export const KIDS_EVENT = 'igh:kids-changed';
 
 const FAVORITES_KEY = 'igh:favorites';
 const HISTORY_KEY = 'igh:history';
 const REVIEWS_KEY = 'igh:reviews';
 const ACCESS_KEY = 'igh:access-log';
+const GACHA_KEY = 'igh:gacha-log';
 const KIDS_KEY = 'igh:kids-mode';
 const HISTORY_LIMIT = 20;
 
@@ -296,3 +298,43 @@ export const getEmptyKidsLevel = (): KidsLevel => 0;
 export const subscribeDark = (cb: () => void) => subscribeTo(DARK_EVENT, cb);
 export const getDarkSnapshot = () => readDarkMode();
 export const getEmptyDark = () => false;
+
+// ----- gacha pulls (collection log on this device) -----
+
+export interface GachaEntry {
+  slug: string;
+  at: number;
+}
+
+export function readGachaLog(): GachaEntry[] {
+  const value = readJson<unknown>(GACHA_KEY, []);
+  if (!Array.isArray(value)) return [];
+  return value.filter(
+    (v): v is GachaEntry =>
+      typeof v === 'object' &&
+      v !== null &&
+      typeof (v as GachaEntry).slug === 'string' &&
+      typeof (v as GachaEntry).at === 'number',
+  );
+}
+
+export function recordGacha(slug: string): void {
+  const next = [{ slug, at: Date.now() }, ...readGachaLog()].slice(0, 100);
+  writeJson(GACHA_KEY, next);
+  emit(GACHA_EVENT);
+}
+
+export const subscribeGacha = (cb: () => void) => subscribeTo(GACHA_EVENT, cb);
+
+export const EMPTY_GACHA: GachaEntry[] = [];
+export const getEmptyGacha = () => EMPTY_GACHA;
+
+let gachaCache: { raw: string | null; value: GachaEntry[] } | null = null;
+export function getGachaSnapshot(): GachaEntry[] {
+  if (typeof window === 'undefined') return EMPTY_GACHA;
+  const raw = window.localStorage.getItem(GACHA_KEY);
+  if (gachaCache && gachaCache.raw === raw) return gachaCache.value;
+  const value = readGachaLog();
+  gachaCache = { raw, value };
+  return value;
+}

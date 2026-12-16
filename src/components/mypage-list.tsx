@@ -2,7 +2,7 @@
 
 import { useMemo, useSyncExternalStore } from 'react';
 import Link from 'next/link';
-import { Clock, Heart, Star, TrendingUp } from 'lucide-react';
+import { CalendarDays, Clock, Dices, Heart, Star, TrendingUp } from 'lucide-react';
 import type { Game } from '@/data/games';
 import { GameCard } from '@/components/game-card';
 import { StampRow } from '@/components/stamp-row';
@@ -21,7 +21,29 @@ import {
   subscribeFavorites,
   subscribeHistory,
   subscribeReviews,
+  getEmptyGacha,
+  getGachaSnapshot,
+  localDateString,
+  subscribeGacha,
 } from '@/lib/user-data';
+
+const emptySubscribe = () => () => {};
+const EMPTY_WEEK: string[] = [];
+let weekCache: { today: string; keys: string[] } | null = null;
+
+function getWeekKeysSnapshot(): string[] {
+  const today = localDateString(new Date());
+  if (weekCache?.today === today) return weekCache.keys;
+  const keys: string[] = [];
+  for (let i = 6; i >= 0; i--) {
+    const d = new Date();
+    d.setDate(d.getDate() - i);
+    keys.push(localDateString(d));
+  }
+  weekCache = { today, keys };
+  return keys;
+}
+const getEmptyWeek = () => EMPTY_WEEK;
 
 function bySlugs(games: Game[], slugs: string[]): Game[] {
   const bySlug = new Map(games.map((g) => [g.slug, g]));
@@ -50,6 +72,8 @@ export function MyPageList({ games }: { games: Game[] }) {
   const history = useSyncExternalStore(subscribeHistory, getHistorySnapshot, getEmptyHistory);
   const reviews = useSyncExternalStore(subscribeReviews, getReviewsSnapshot, getEmptyReviews);
   const accessLog = useSyncExternalStore(subscribeAccess, getAccessSnapshot, getEmptyAccess);
+  const gachaLog = useSyncExternalStore(subscribeGacha, getGachaSnapshot, getEmptyGacha);
+  const weekKeys = useSyncExternalStore(emptySubscribe, getWeekKeysSnapshot, getEmptyWeek);
 
   const favoriteGames = useMemo(() => bySlugs(games, favorites), [games, favorites]);
   const historyGames = useMemo(
@@ -81,6 +105,32 @@ export function MyPageList({ games }: { games: Game[] }) {
     return { totalViews: total, topViewed: totals.slice(0, 5) };
   }, [accessLog, games]);
 
+  const gachaUniqueGames = useMemo(
+    () => bySlugs(games, [...new Set(gachaLog.map((e) => e.slug))]),
+    [games, gachaLog],
+  );
+
+  const weekly = useMemo(() => {
+    const bySlug = new Map(games.map((g) => [g.slug, g]));
+    let views = 0;
+    const perGame = new Map<string, number>();
+    for (const [slug, perDate] of Object.entries(accessLog)) {
+      let slugViews = 0;
+      for (const key of weekKeys) slugViews += perDate[key] ?? 0;
+      views += slugViews;
+      if (slugViews > 0) perGame.set(slug, slugViews);
+    }
+    let topGame: Game | null = null;
+    let topCount = 0;
+    for (const [slug, count] of perGame) {
+      if (count > topCount) {
+        topCount = count;
+        topGame = bySlug.get(slug) ?? null;
+      }
+    }
+    return { views, gameCount: perGame.size, topGame, topCount };
+  }, [accessLog, games, weekKeys]);
+
   const emptyBox = (text: string) => (
     <div className="rounded-xl border border-dashed border-gray-300 bg-gray-50 px-6 py-8 text-center text-sm text-gray-500">
       {text}
@@ -108,6 +158,30 @@ export function MyPageList({ games }: { games: Game[] }) {
       </div>
 
       <StampRow />
+
+      <section>
+        <h2 className="mb-4 flex items-center gap-2 text-2xl font-bold text-gray-900">
+          <CalendarDays className="h-6 w-6 text-sky-500" /> 今週のレポート
+        </h2>
+        <div className="grid grid-cols-3 gap-3">
+          <div className="rounded-2xl border border-gray-200 bg-white p-4 text-center">
+            <div className="text-xl font-bold text-gray-900">{weekly.views}回</div>
+            <div className="text-xs text-gray-500">今週の閲覧回数</div>
+          </div>
+          <div className="rounded-2xl border border-gray-200 bg-white p-4 text-center">
+            <div className="text-xl font-bold text-gray-900">{weekly.gameCount}種類</div>
+            <div className="text-xs text-gray-500">今週見たゲーム</div>
+          </div>
+          <div className="rounded-2xl border border-gray-200 bg-white p-4 text-center">
+            <div className="line-clamp-1 text-base font-bold text-gray-900">
+              {weekly.topGame ? withFurigana(weekly.topGame.title) : 'まだなし'}
+            </div>
+            <div className="text-xs text-gray-500">
+              一番見たゲーム{weekly.topGame ? `（${weekly.topCount}回）` : ''}
+            </div>
+          </div>
+        </div>
+      </section>
 
       <section>
         <h2 className="mb-4 flex items-center gap-2 text-2xl font-bold text-gray-900">
@@ -171,6 +245,26 @@ export function MyPageList({ games }: { games: Game[] }) {
               </li>
             ))}
           </ol>
+        )}
+      </section>
+
+      <section>
+        <h2 className="mb-4 flex items-center gap-2 text-2xl font-bold text-gray-900">
+          <Dices className="h-6 w-6 text-pink-500" /> ガチャコレクション
+        </h2>
+        {gachaUniqueGames.length === 0 ? (
+          emptyBox('まだガチャを引いていません。トップページのランダムガチャで引いたゲームがここに集まります。')
+        ) : (
+          <>
+            <p className="mb-4 text-sm text-gray-600">
+              今までに{gachaLog.length}回引いて、{gachaUniqueGames.length}種類ゲットしています。
+            </p>
+            <div className="grid grid-cols-2 gap-4 md:grid-cols-3 lg:grid-cols-4">
+              {gachaUniqueGames.slice(0, 12).map((game) => (
+                <GameCard key={game.id} game={game} />
+              ))}
+            </div>
+          </>
         )}
       </section>
 

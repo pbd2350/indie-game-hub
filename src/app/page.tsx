@@ -5,6 +5,7 @@ import { games, genres } from '@/data/games';
 import { MyGamesSection } from '@/components/my-games-list';
 import { RandomGacha } from '@/components/random-gacha';
 import { TodayRecommend } from '@/components/today-recommend';
+import { TodayPicks } from '@/components/today-picks';
 import { KidsToggle } from '@/components/kids-toggle';
 import { Mascot } from '@/components/mascot';
 import { isKidSuitable, isHonkakuIndie, isShortGame } from '@/lib/game-select';
@@ -80,6 +81,8 @@ export default function Home() {
           </div>
         </div>
       </section>
+
+      <TodayPicks games={publicGames} />
 
       <div id="gacha" className="grid scroll-mt-24 gap-6 lg:grid-cols-2">
         <RandomGacha games={publicGames} genres={genres} />
