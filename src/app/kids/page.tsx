@@ -43,6 +43,9 @@ export default function KidsPage() {
           キッズモードをオンにすると、文字が大きくなり、大人向け作品が一覧から隠れます。
         </p>
         <KidsToggle variant="page" />
+        <p className="text-sm text-gray-500">
+          このページを開くとキッズモードが自動でオンになります。大人向けの表示に戻すときはヘッダーの「キッズ」ボタンでオフにできます。
+        </p>
       </header>
 
       <KidsHome games={kidGames} genres={genres} />

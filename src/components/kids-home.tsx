@@ -1,14 +1,21 @@
 'use client';
 
-import { useMemo, useState } from 'react';
+import { useEffect, useMemo, useState } from 'react';
 import type { Game, Genre } from '@/data/games';
 import { GameCard } from '@/components/game-card';
 import { StampRow } from '@/components/stamp-row';
+import { RandomGacha } from '@/components/random-gacha';
 import { GENRE_EMOJI, GENRE_HIRAGANA } from '@/lib/game-select';
+import { readKidsLevel, setKidsLevel } from '@/lib/user-data';
 
 /** Kids-first game picker: big emoji genre chips + large cards. */
 export function KidsHome({ games, genres }: { games: Game[]; genres: Genre[] }) {
   const [genreSlug, setGenreSlug] = useState('all');
+
+  // Entering the kids landing turns kids mode on (unless already stricter).
+  useEffect(() => {
+    if (readKidsLevel() === 0) setKidsLevel(1);
+  }, []);
 
   const chips = useMemo(() => {
     const counts = new Map<string, number>();
@@ -36,6 +43,8 @@ export function KidsHome({ games, genres }: { games: Game[]; genres: Genre[] }) 
   return (
     <div className="space-y-6">
       <StampRow />
+
+      <RandomGacha games={games} genres={genres} hideConditions />
 
       <div>
         <p className="mb-3 text-lg font-bold text-gray-900">

@@ -1,13 +1,13 @@
 import Link from 'next/link';
 import { GameCard } from '@/components/game-card';
-import { ArrowRight, Sparkles, TrendingUp, ShieldCheck } from 'lucide-react';
+import { ArrowRight, Sparkles, TrendingUp, ShieldCheck, Clock } from 'lucide-react';
 import { games, genres } from '@/data/games';
 import { MyGamesSection } from '@/components/my-games-list';
 import { RandomGacha } from '@/components/random-gacha';
 import { TodayRecommend } from '@/components/today-recommend';
 import { KidsToggle } from '@/components/kids-toggle';
 import { Mascot } from '@/components/mascot';
-import { isKidSuitable } from '@/lib/game-select';
+import { isKidSuitable, isHonkakuIndie, isShortGame } from '@/lib/game-select';
 import { isAdultGame } from '@/lib/game-select';
 
 // Adult-oriented games (hidden in kids mode) are not shown on the top page.
@@ -20,6 +20,9 @@ const pickupGames = [...featuredGames, ...newestGames.filter((g) => !g.is_featur
 const newGames = newestGames.slice(0, 12);
 const popularGames = publicGames.slice(0, 6);
 const kidsGameCount = publicGames.filter(isKidSuitable).length;
+const honkakuGameCount = games.filter(isHonkakuIndie).length;
+const trendingGameCount = games.filter((g) => g.x_post_url).length;
+const shortGameCount = games.filter(isShortGame).length;
 
 export default function Home() {
   return (
@@ -50,6 +53,20 @@ export default function Home() {
               検索
             </button>
           </form>
+          <div className="mt-6 flex flex-wrap gap-3">
+            <a
+              href="#gacha"
+              className="inline-flex min-h-[48px] items-center rounded-full bg-white px-6 py-3 font-bold text-indigo-700 shadow hover:bg-indigo-50"
+            >
+              ランダムガチャで遊ぶ
+            </a>
+            <Link
+              href="/games"
+              className="inline-flex min-h-[48px] items-center rounded-full bg-white/20 px-6 py-3 font-bold text-white backdrop-blur hover:bg-white/30"
+            >
+              ゲームを探す
+            </Link>
+          </div>
           <div className="mt-8 flex flex-wrap gap-3">
             {genres.slice(0, 4).map((g) => (
               <Link
@@ -61,6 +78,52 @@ export default function Home() {
               </Link>
             ))}
           </div>
+        </div>
+      </section>
+
+      <div id="gacha" className="grid scroll-mt-24 gap-6 lg:grid-cols-2">
+        <RandomGacha games={publicGames} genres={genres} />
+        <TodayRecommend games={publicGames} />
+      </div>
+
+      <section>
+        <div className="flex items-center justify-between mb-6">
+          <h2 className="text-2xl font-bold text-gray-900">特集から探す</h2>
+          <Link href="/featured" className="text-sm text-indigo-600 hover:underline">
+            特集一覧を見る {<ArrowRight className="w-3 h-3 ml-1" />}
+          </Link>
+        </div>
+        <div className="grid gap-4 sm:grid-cols-3">
+          <Link
+            href="/featured/honkaku-indie"
+            className="rounded-2xl border border-gray-200 bg-white p-5 transition-shadow hover:shadow-md"
+          >
+            <Sparkles className="mb-3 h-8 w-8 text-violet-500" />
+            <h3 className="font-bold text-gray-900">本格インディー特集</h3>
+            <p className="mt-1 text-sm text-gray-600">
+              シミュレーション／RPG／シューティングの作り込みのある作品（{honkakuGameCount}作品）
+            </p>
+          </Link>
+          <Link
+            href="/featured/trending-on-x"
+            className="rounded-2xl border border-gray-200 bg-white p-5 transition-shadow hover:shadow-md"
+          >
+            <TrendingUp className="mb-3 h-8 w-8 text-amber-500" />
+            <h3 className="font-bold text-gray-900">Xで話題になったゲーム</h3>
+            <p className="mt-1 text-sm text-gray-600">
+              制作者の告知投稿がある作品（{trendingGameCount}作品）
+            </p>
+          </Link>
+          <Link
+            href="/featured/short-games"
+            className="rounded-2xl border border-gray-200 bg-white p-5 transition-shadow hover:shadow-md"
+          >
+            <Clock className="mb-3 h-8 w-8 text-sky-500" />
+            <h3 className="font-bold text-gray-900">短時間で終わる暇つぶし</h3>
+            <p className="mt-1 text-sm text-gray-600">
+              所要時間が明記された5分以内の作品（{shortGameCount}作品）
+            </p>
+          </Link>
         </div>
       </section>
 
@@ -78,6 +141,7 @@ export default function Home() {
           <p className="mb-4 max-w-2xl leading-relaxed text-white/90">
             大人向け作品を隠すキッズモードと、小学生向けに厳選した{kidsGameCount}作品を用意しています。
             厳格モードでは下ネタ系のタイトルも非表示になります。アカウント登録は不要です。
+            キッズページを開くとキッズモードが自動でオンになります。
           </p>
           <div className="flex flex-wrap items-center gap-3">
             <KidsToggle variant="page" />
@@ -90,11 +154,6 @@ export default function Home() {
           </div>
         </div>
       </section>
-
-      <div className="grid gap-6 lg:grid-cols-2">
-        <RandomGacha games={publicGames} genres={genres} />
-        <TodayRecommend games={publicGames} />
-      </div>
 
       <MyGamesSection games={games} />
 

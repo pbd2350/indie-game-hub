@@ -21,7 +21,16 @@ function randomGame(pool: Game[], excludeSlug?: string): Game {
   return pick;
 }
 
-export function RandomGacha({ games, genres }: { games: Game[]; genres: Genre[] }) {
+export function RandomGacha({
+  games,
+  genres,
+  hideConditions = false,
+}: {
+  games: Game[];
+  genres: Genre[];
+  /** Hide the all/kids/short condition chips (used on the kids page, where the pool is already kid-suitable). */
+  hideConditions?: boolean;
+}) {
   const [phase, setPhase] = useState<'idle' | 'rolling' | 'done'>('idle');
   const [displayGame, setDisplayGame] = useState<Game | null>(null);
   const [condition, setCondition] = useState<Condition>('all');
@@ -91,6 +100,7 @@ export function RandomGacha({ games, genres }: { games: Game[]; genres: Genre[] 
         条件を選んでボタンを押すと、ランダムなゲームを1作品表示します。次の出会いは何でしょう？
       </p>
 
+      {!hideConditions && (
       <div className="mb-3 flex flex-wrap gap-2" role="group" aria-label="ガチャの条件">
         <button
           type="button"
@@ -117,6 +127,7 @@ export function RandomGacha({ games, genres }: { games: Game[]; genres: Genre[] 
           短編だけ
         </button>
       </div>
+      )}
       <div className="mb-3 flex gap-2 overflow-x-auto pb-1" role="group" aria-label="ジャンルで絞る">
         <button
           type="button"
