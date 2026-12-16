@@ -5,6 +5,7 @@ import Link from 'next/link';
 import { Clock, Heart, Star, TrendingUp } from 'lucide-react';
 import type { Game } from '@/data/games';
 import { GameCard } from '@/components/game-card';
+import { StampRow } from '@/components/stamp-row';
 import { GameTile } from '@/components/game-tile';
 import { withFurigana } from '@/lib/furigana';
 import {
@@ -105,6 +106,8 @@ export function MyPageList({ games }: { games: Game[] }) {
           </div>
         ))}
       </div>
+
+      <StampRow />
 
       <section>
         <h2 className="mb-4 flex items-center gap-2 text-2xl font-bold text-gray-900">

@@ -6,6 +6,7 @@ import { MyGamesSection } from '@/components/my-games-list';
 import { RandomGacha } from '@/components/random-gacha';
 import { TodayRecommend } from '@/components/today-recommend';
 import { KidsToggle } from '@/components/kids-toggle';
+import { Mascot } from '@/components/mascot';
 import { isKidSuitable } from '@/lib/game-select';
 import { isAdultGame } from '@/lib/game-select';
 
@@ -66,6 +67,9 @@ export default function Home() {
       <section className="relative overflow-hidden rounded-3xl bg-gradient-to-r from-amber-400 via-orange-400 to-pink-500 p-6 text-white md:p-8">
         <div className="absolute -right-8 -top-8 h-32 w-32 rounded-full bg-white/20" />
         <div className="absolute -bottom-10 -left-4 h-36 w-36 rounded-full bg-black/10" />
+        <div className="absolute right-4 top-2 hidden w-24 opacity-90 lg:block" aria-hidden="true">
+          <Mascot className="mascot-float w-full" />
+        </div>
         <div className="relative">
           <h2 className="mb-2 flex items-center gap-2 text-2xl font-bold">
             <ShieldCheck className="h-6 w-6 flex-shrink-0" />

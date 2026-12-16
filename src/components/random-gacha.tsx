@@ -4,7 +4,8 @@ import { useEffect, useMemo, useRef, useState } from 'react';
 import { Dices, RefreshCw } from 'lucide-react';
 import type { Game, Genre } from '@/data/games';
 import { GameCard } from '@/components/game-card';
-import { isKidSuitable, isShortGame } from '@/lib/game-select';
+import { GENRE_EMOJI, GENRE_HIRAGANA, isKidSuitable, isShortGame } from '@/lib/game-select';
+import { Confetti } from '@/components/confetti';
 
 type Condition = 'all' | 'kids' | 'short';
 
@@ -25,6 +26,7 @@ export function RandomGacha({ games, genres }: { games: Game[]; genres: Genre[] 
   const [displayGame, setDisplayGame] = useState<Game | null>(null);
   const [condition, setCondition] = useState<Condition>('all');
   const [genreSlug, setGenreSlug] = useState('all');
+  const [pullCount, setPullCount] = useState(0);
   const intervalRef = useRef<number | null>(null);
   const timeoutRef = useRef<number | null>(null);
 
@@ -60,6 +62,7 @@ export function RandomGacha({ games, genres }: { games: Game[]; genres: Genre[] 
 
   const pull = () => {
     if (phase === 'rolling' || pool.length === 0) return;
+    setPullCount((c) => c + 1);
     setPhase('rolling');
     intervalRef.current = window.setInterval(() => {
       setDisplayGame(randomGame(pool));
@@ -79,7 +82,7 @@ export function RandomGacha({ games, genres }: { games: Game[]; genres: Genre[] 
     }`;
 
   return (
-    <section className="rounded-2xl border border-gray-200 bg-white p-6">
+    <section className="relative rounded-2xl border border-gray-200 bg-white p-6">
       <div className="flex items-center gap-2 mb-2">
         <Dices className="h-5 w-5 text-indigo-500" />
         <h2 className="text-2xl font-bold text-gray-900">ランダムガチャ</h2>
@@ -113,19 +116,32 @@ export function RandomGacha({ games, genres }: { games: Game[]; genres: Genre[] 
         >
           短編だけ
         </button>
-        <select
-          value={genreSlug}
-          onChange={(e) => applyGenre(e.target.value)}
-          aria-label="ジャンルで絞る"
-          className="min-h-[44px] rounded-full border border-gray-300 bg-white px-3 py-2 text-sm font-medium text-gray-700"
+      </div>
+      <div className="mb-3 flex gap-2 overflow-x-auto pb-1" role="group" aria-label="ジャンルで絞る">
+        <button
+          type="button"
+          onClick={() => applyGenre('all')}
+          aria-pressed={genreSlug === 'all'}
+          className={`inline-flex min-h-[44px] flex-shrink-0 items-center gap-1.5 rounded-full px-3 py-2 text-sm font-bold transition-colors ${
+            genreSlug === 'all' ? 'bg-indigo-600 text-white' : 'bg-gray-100 text-gray-700 hover:bg-gray-200'
+          }`}
         >
-          <option value="all">すべてのジャンル</option>
-          {genres.map((g) => (
-            <option key={g.id} value={g.slug}>
-              {g.name}
-            </option>
-          ))}
-        </select>
+          <span aria-hidden="true">🎮</span> すべて
+        </button>
+        {genres.map((g) => (
+          <button
+            key={g.id}
+            type="button"
+            onClick={() => applyGenre(g.slug)}
+            aria-pressed={genreSlug === g.slug}
+            className={`inline-flex min-h-[44px] flex-shrink-0 items-center gap-1.5 rounded-full px-3 py-2 text-sm font-bold transition-colors ${
+              genreSlug === g.slug ? 'bg-indigo-600 text-white' : 'bg-gray-100 text-gray-700 hover:bg-gray-200'
+            }`}
+          >
+            <span aria-hidden="true">{GENRE_EMOJI[g.name] ?? '🎮'}</span>
+            {GENRE_HIRAGANA[g.name] ?? g.name}
+          </button>
+        ))}
       </div>
       <p className="mb-4 text-xs text-gray-500">対象 {pool.length} 作品から引きます</p>
 
@@ -157,6 +173,7 @@ export function RandomGacha({ games, genres }: { games: Game[]; genres: Genre[] 
           </div>
         )}
       </div>
+      <Confetti burstKey={phase === 'done' ? pullCount : 0} pieceCount={42} />
     </section>
   );
 }

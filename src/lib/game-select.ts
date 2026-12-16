@@ -13,6 +13,53 @@ export function isAdultGame(game: Pick<Game, 'title' | 'genre'>): boolean {
   return game.genre === 'ホラー' || ADULT_TITLE_RE.test(game.title);
 }
 
+/**
+ * Recommended age label shown on game info cards.
+ * Rule-based (not per-game hand labelling):
+ * adult-oriented -> 中学生以上 / strict-only -> 小学生高学年以上 / otherwise -> 全年齢
+ */
+export function recommendedAgeLabel(game: Pick<Game, 'title' | 'genre'>): string {
+  if (isAdultGame(game)) return '中学生以上';
+  if (isStrictExcluded(game)) return '小学生高学年以上';
+  return '全年齢';
+}
+
+export const GENRE_EMOJI: Record<string, string> = {
+  アクション: '⚡',
+  RPG: '⚔️',
+  シューティング: '🎯',
+  パズル: '🧩',
+  謎解き: '🔍',
+  ホラー: '👻',
+  シミュレーション: '🏙️',
+  育成: '🌱',
+  '放置・インクリメンタル': '⏰',
+  'ボード・カード': '🎲',
+  レース: '🏎️',
+  スポーツ: '⚽',
+  '音楽・リズム': '🎵',
+  'ネタ・バカゲー': '🤪',
+  その他: '🎮',
+};
+
+export const GENRE_HIRAGANA: Record<string, string> = {
+  アクション: 'あくしょん',
+  RPG: 'あーるぴーじー',
+  シューティング: 'しゅーてぃんぐ',
+  パズル: 'ぱずる',
+  謎解き: 'なぞとき',
+  ホラー: 'ほらー',
+  シミュレーション: 'しみゅれーしょん',
+  育成: 'そだてる',
+  '放置・インクリメンタル': 'ほうっておく',
+  'ボード・カード': 'ぼーどかーど',
+  レース: 'れーす',
+  スポーツ: 'すぽーつ',
+  '音楽・リズム': 'おんがく',
+  'ネタ・バカゲー': 'ばかげー',
+  その他: 'そのた',
+};
+
 export function hasOfficialUrl(game: Pick<Game, 'official_url'>): boolean {
   return game.official_url.startsWith('http');
 }

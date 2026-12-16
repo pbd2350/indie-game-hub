@@ -4,7 +4,7 @@ import { cn } from '@/lib/utils';
 import { Game } from '@/data/games';
 import { FavoriteButton } from '@/components/favorite-button';
 import { GameTile } from '@/components/game-tile';
-import { isAdultGame, isStrictExcluded } from '@/lib/game-select';
+import { isAdultGame, isStrictExcluded, recommendedAgeLabel } from '@/lib/game-select';
 import { withFurigana } from '@/lib/furigana';
 
 interface GameCardProps {
@@ -65,6 +65,11 @@ export function GameCard({ game, variant = 'default' }: GameCardProps) {
             </>
           )}
           {game.price_type && <span>{game.price_type}</span>}
+          {recommendedAgeLabel(game) !== '全年齢' && (
+            <span className="rounded bg-red-100 px-1.5 py-0.5 font-bold text-red-700">
+              {recommendedAgeLabel(game)}
+            </span>
+          )}
         </div>
       </div>
     </Link>

@@ -10,6 +10,7 @@ import { HistoryTracker } from '@/components/history-tracker';
 import { ReviewBox } from '@/components/review-box';
 import { GameTile } from '@/components/game-tile';
 import { withFurigana } from '@/lib/furigana';
+import { recommendedAgeLabel } from '@/lib/game-select';
 
 /** Renders the markdown-ish detail text (## headings, - lists, 1. lists) as HTML. */
 function DetailDescription({ text }: { text: string }) {
@@ -262,6 +263,10 @@ export default async function GameDetailPage({
               <div className="flex flex-col">
                 <dt className="text-gray-500 text-xs uppercase tracking-wider">ジャンル</dt>
                 <dd className="text-gray-900">{game.genre || 'その他'}</dd>
+              </div>
+              <div className="flex flex-col">
+                <dt className="text-gray-500 text-xs uppercase tracking-wider">対象年齢</dt>
+                <dd className="text-gray-900">{recommendedAgeLabel(game)}</dd>
               </div>
               {game.play_time && (
                 <div className="flex flex-col">
