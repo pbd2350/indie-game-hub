@@ -38,7 +38,7 @@ export default function Home() {
             暇つぶしにぴったりな無料ブラウザゲーム集
           </h1>
           <p className="text-lg md:text-xl text-indigo-100 mb-8 max-w-xl">
-            まだ知らない、おもしろいゲームに出会おう。日本の個人・小規模チームが制作したブラウザゲームを集め、制作者の公式サイトで気軽に遊べます。
+            まだ知らない、おもしろいゲームに出会おう。
           </p>
           <form action="/games" method="get" className="flex flex-col sm:flex-row gap-4">
             <input
@@ -142,9 +142,7 @@ export default function Home() {
             子どもも安心して遊べる
           </h2>
           <p className="mb-4 max-w-2xl leading-relaxed text-white/90">
-            大人向け作品を隠すキッズモードと、小学生向けに厳選した{kidsGameCount}作品を用意しています。
-            厳格モードでは下ネタ系のタイトルも非表示になります。アカウント登録は不要です。
-            キッズページを開くとキッズモードが自動でオンになります。
+            小学生向けに厳選した{kidsGameCount}作品。キッズモードで大人向けを隠せます（厳格モード対応）。
           </p>
           <div className="flex flex-wrap items-center gap-3">
             <KidsToggle variant="page" />
