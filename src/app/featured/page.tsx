@@ -2,7 +2,7 @@ import Link from 'next/link';
 import type { Metadata } from 'next';
 import { Star } from 'lucide-react';
 import { games } from '@/data/games';
-import { isHonkakuIndie } from '@/lib/game-select';
+import { isHonkakuIndie, isShortGame } from '@/lib/game-select';
 
 export const metadata: Metadata = {
   title: '特集',
@@ -14,6 +14,7 @@ const honkakuGameCount = games.filter(isHonkakuIndie).length;
 const trendingGameCount = games.filter((g) => g.x_post_url).length;
 const diagnosisGameCount = games.filter((g) => /診断|当てます|年齢|何歳|占い/.test(`${g.title} ${g.description}`)).length;
 const smartphoneGameCount = games.filter((g) => g.platform.includes('スマートフォン')).length;
+const shortGameCount = games.filter(isShortGame).length;
 
 const collections = [
   {
@@ -55,6 +56,14 @@ const collections = [
     thumbnail_url: 'https://images.unsplash.com/photo-1542751371-adc38448a05e?w=600&auto=format&fit=crop',
     game_count: smartphoneGameCount,
     slug: 'smartphone',
+  },
+  {
+    id: '7',
+    title: '短時間で終わる暇つぶしゲーム',
+    description: '所要時間が明記された5分以内の作品を集めました',
+    thumbnail_url: 'https://images.unsplash.com/photo-1542751371-adc38448a05e?w=600&auto=format&fit=crop',
+    game_count: shortGameCount,
+    slug: 'short-games',
   },
 ];
 

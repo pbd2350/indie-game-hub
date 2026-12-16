@@ -55,7 +55,7 @@ export function GameTile({
 
   return (
     <div
-      className="relative flex aspect-video w-full items-center justify-center overflow-hidden text-white"
+      className="relative flex aspect-video w-full items-center justify-center overflow-hidden text-white transition-transform duration-300 group-hover:scale-105"
       role="img"
       aria-label={game.title}
     >

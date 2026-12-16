@@ -68,3 +68,6 @@ html.dark .border-gray-200 { border-color: #374151; }
 html.dark .border-gray-300 { border-color: #4b5563; }
 html.dark .hover\:bg-gray-50:hover { background-color: #1f2937; }
 html.dark .hover\:bg-gray-100:hover { background-color: #1f2937; }
+html.dark .bg-amber-50 { background-color: #451a03; }
+html.dark .text-amber-700 { color: #fcd34d; }
+html.dark .border-amber-200 { border-color: #92400e; }

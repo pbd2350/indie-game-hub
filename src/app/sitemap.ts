@@ -15,6 +15,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     '/featured/trending-on-x',
     '/featured/diagnosis',
     '/featured/smartphone',
+    '/featured/short-games',
     '/ranking',
     '/ranking/trending',
     '/new',

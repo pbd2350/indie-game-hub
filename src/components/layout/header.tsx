@@ -31,7 +31,7 @@ export function Header() {
           href="/"
           className="flex items-center gap-2 font-bold text-xl text-gray-900"
         >
-          <div className="w-8 h-8 rounded-lg bg-indigo-600 flex items-center justify-center text-white">
+          <div className="flex h-8 w-8 items-center justify-center rounded-xl bg-gradient-to-br from-indigo-500 to-pink-500 text-white">
             <Gamepad2 className="h-5 w-5" />
           </div>
           <span className="tracking-tight whitespace-nowrap text-lg md:text-xl">暇つぶしブラウザゲーム</span>

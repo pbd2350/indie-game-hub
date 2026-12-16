@@ -263,6 +263,12 @@ export default async function GameDetailPage({
                 <dt className="text-gray-500 text-xs uppercase tracking-wider">ジャンル</dt>
                 <dd className="text-gray-900">{game.genre || 'その他'}</dd>
               </div>
+              {game.play_time && (
+                <div className="flex flex-col">
+                  <dt className="text-gray-500 text-xs uppercase tracking-wider">プレイ時間の目安</dt>
+                  <dd className="text-gray-900">{game.play_time}</dd>
+                </div>
+              )}
               <div className="flex flex-col">
                 <dt className="text-gray-500 text-xs uppercase tracking-wider">プレイ人数</dt>
                 <dd className="text-gray-900">{game.player_count}</dd>

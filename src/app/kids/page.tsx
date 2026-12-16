@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import { ShieldCheck } from 'lucide-react';
 import { games } from '@/data/games';
 import { GameCard } from '@/components/game-card';
 import { KidsToggle } from '@/components/kids-toggle';
@@ -29,6 +30,19 @@ export default function KidsPage() {
           ※選出はジャンルとタイトル・説明文による自動判定です。各ゲームの内容は公式サイトで確認してください。
         </p>
       </header>
+
+      <section className="rounded-2xl border border-amber-200 bg-amber-50 p-6">
+        <h2 className="mb-3 flex items-center gap-2 text-lg font-bold text-gray-900">
+          <ShieldCheck className="h-5 w-5 text-amber-600" />
+          保護者の方へ：選出基準
+        </h2>
+        <ul className="list-disc space-y-1 pl-5 text-sm leading-relaxed text-gray-700">
+          <li>ホラージャンルと「浮気・死ぬ・ジャンプスケア・ゾンビ」を含むタイトルを大人向けとして除外しています</li>
+          <li>公式サイトへのリンクとゲームの説明文がある作品だけを選んでいます</li>
+          <li>キッズ厳格モードでは「うんこ・フン・鼻の角栓・埋没毛」を含むタイトルも非表示になります</li>
+          <li>選出は自動判定のため、最終確認は各ゲームの公式サイトでお願いします</li>
+        </ul>
+      </section>
 
       <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4">
         {kidGames.map((game) => (

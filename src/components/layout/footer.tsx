@@ -18,7 +18,7 @@ export function Footer() {
         <div className="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-5 gap-8 mb-12">
           <div className="col-span-2 md:col-span-1">
             <div className="flex items-center gap-2 mb-4">
-              <div className="w-6 h-6 rounded bg-indigo-500 flex items-center justify-center text-white">
+              <div className="flex h-6 w-6 items-center justify-center rounded-lg bg-gradient-to-br from-indigo-500 to-pink-500 text-white">
                 <Gamepad2 className="h-4 w-4" />
               </div>
               <span className="font-bold text-white text-lg tracking-tight">
@@ -51,6 +51,11 @@ export function Footer() {
               <li>
                 <Link href="/genres" className="hover:text-indigo-400 transition-colors">
                   ジャンルから探す
+                </Link>
+              </li>
+              <li>
+                <Link href="/mypage" className="hover:text-indigo-400 transition-colors">
+                  私の棚
                 </Link>
               </li>
               <li>
