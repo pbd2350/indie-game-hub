@@ -65,6 +65,9 @@ export default function RootLayout({
 }) {
   return (
     <html lang="ja" className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}>
+      <head>
+        <meta name="google-adsense-account" content="ca-pub-2755003001050079" />
+      </head>
       <body className="min-h-full flex flex-col bg-gray-50 text-gray-900">
         <script
           type="application/ld+json"
