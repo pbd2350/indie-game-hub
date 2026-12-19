@@ -4,6 +4,7 @@ import { ArrowRight, Sparkles, TrendingUp, ShieldCheck, Clock } from 'lucide-rea
 import { games, genres } from '@/data/games';
 import { MyGamesSection } from '@/components/my-games-list';
 import { RandomGacha } from '@/components/random-gacha';
+import { WelcomeGacha } from '@/components/welcome-gacha';
 import { TodayRecommend } from '@/components/today-recommend';
 import { TodayPicks } from '@/components/today-picks';
 import { KidsToggle } from '@/components/kids-toggle';
@@ -28,6 +29,7 @@ const shortGameCount = games.filter(isShortGame).length;
 export default function Home() {
   return (
     <div className="space-y-12">
+      <WelcomeGacha games={publicGames} />
       {/* メインビジュアル */}
       <section className="relative overflow-hidden rounded-3xl bg-gradient-to-br from-indigo-600 via-violet-600 to-pink-500 text-white p-8 md:p-16">
         <div className="absolute inset-0 opacity-20 bg-[url('https://images.unsplash.com/photo-1542751371-adc38448a05e?w=1920&q=80')] bg-cover bg-center" />

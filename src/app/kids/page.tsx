@@ -3,6 +3,7 @@ import { ShieldCheck } from 'lucide-react';
 import { games, genres } from '@/data/games';
 import { KidsToggle } from '@/components/kids-toggle';
 import { KidsHome } from '@/components/kids-home';
+import { WelcomeGacha } from '@/components/welcome-gacha';
 import { Mascot } from '@/components/mascot';
 import { isKidSuitable } from '@/lib/game-select';
 
@@ -18,6 +19,7 @@ export default function KidsPage() {
 
   return (
     <div className="space-y-8">
+      <WelcomeGacha games={kidGames} />
       <header className="space-y-4">
         <div className="flex items-end gap-3">
           <Mascot className="mascot-float w-24 flex-shrink-0 sm:w-32" />
