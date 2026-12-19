@@ -18,18 +18,25 @@ const geistMono = Geist_Mono({
   subsets: ['latin'],
 });
 
+const SITE_URL = 'https://indie-game-hubpbd2350.vercel.app';
 const SITE_NAME = '暇つぶしブラウザゲーム';
 const SITE_DESCRIPTION =
   '日本の個人・小規模チームが制作した無料ブラウザゲームを集めた発見サイト。スマホでも遊べる暇つぶしゲームをジャンル別・新着・人気から探せます。';
 
+const ADSENSE_ID = 'ca-pub-2755003001050079';
+
 export const metadata: Metadata = {
-  metadataBase: new URL('https://indie-game-hub.netlify.app'),
+  metadataBase: new URL(SITE_URL),
   title: {
     default: '暇つぶしブラウザゲーム｜無料で遊べる個人制作ゲーム集',
     template: '%s｜暇つぶしブラウザゲーム',
   },
   description: SITE_DESCRIPTION,
-  keywords: 'ブラウザゲーム, 無料ゲーム, 暇つぶしゲーム, 個人制作ゲーム, インディーゲーム, スマホゲーム',
+  keywords:
+    'ブラウザゲーム, 無料ゲーム, 暇つぶしゲーム, 個人制作ゲーム, インディーゲーム, スマホゲーム',
+  alternates: {
+    canonical: '/',
+  },
   openGraph: {
     type: 'website',
     siteName: SITE_NAME,
@@ -49,11 +56,11 @@ const websiteSchema = {
   '@context': 'https://schema.org',
   '@type': 'WebSite',
   name: SITE_NAME,
-  url: 'https://indie-game-hub.netlify.app/',
+  url: `${SITE_URL}/`,
   inLanguage: 'ja',
   potentialAction: {
     '@type': 'SearchAction',
-    target: 'https://indie-game-hub.netlify.app/games?q={search_term_string}',
+    target: `${SITE_URL}/games?q={search_term_string}`,
     'query-input': 'required name=search_term_string',
   },
 };
@@ -64,29 +71,42 @@ export default function RootLayout({
   children: React.ReactNode;
 }) {
   return (
-    <html lang="ja" className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}>
+    <html
+      lang="ja"
+      className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
+    >
       <head>
-        <meta name="google-adsense-account" content="ca-pub-2755003001050079" />
+        <meta name="google-adsense-account" content={ADSENSE_ID} />
+
+        <Script
+          id="google-adsense"
+          strategy="beforeInteractive"
+          async
+          src={`https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${ADSENSE_ID}`}
+          crossOrigin="anonymous"
+        />
       </head>
+
       <body className="min-h-full flex flex-col bg-gray-50 text-gray-900">
         <script
           type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(websiteSchema) }}
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify(websiteSchema),
+          }}
         />
-        {/* Google AdSense スクリプト（パブリッシャーIDは公/ads.txt と合わせて設定してください） */}
-        <Script
-          strategy="afterInteractive"
-          src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2755003001050079"
-          async
-        />
+
         <KidsModeApplier />
         <DarkModeApplier />
         <Header />
+
         {/* ヘッダーバナー広告 */}
         <AdSense slot="header-banner" className="my-4" />
+
         <main className="flex-1">{children}</main>
+
         {/* フッターバナー広告 */}
         <AdSense slot="footer-banner" className="my-4" />
+
         <Footer />
       </body>
     </html>

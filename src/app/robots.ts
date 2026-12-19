@@ -1,6 +1,7 @@
+
 import type { MetadataRoute } from 'next';
 
-const BASE_URL = 'https://indie-game-hub.netlify.app';
+const BASE_URL = 'https://indie-game-hubpbd2350.vercel.app';
 
 export default function robots(): MetadataRoute.Robots {
   return {
@@ -10,6 +11,5 @@ export default function robots(): MetadataRoute.Robots {
       disallow: ['/admin/', '/favorites', '/history', '/mypage'],
     },
     sitemap: `${BASE_URL}/sitemap.xml`,
-    host: BASE_URL,
   };
 }

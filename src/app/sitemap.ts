@@ -1,7 +1,8 @@
+
 import type { MetadataRoute } from 'next';
 import { games, genres, gameGenres } from '@/data/games';
 
-const BASE_URL = 'https://indie-game-hub.netlify.app';
+const BASE_URL = 'https://indie-game-hubpbd2350.vercel.app';
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const staticPaths = [
@@ -46,3 +47,4 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   return [...staticRoutes, ...genreRoutes, ...gameRoutes];
 }
+
