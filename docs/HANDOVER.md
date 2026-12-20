@@ -73,6 +73,7 @@
 - sitemap.xml自動生成: 251URL（静的ページ19＋有効ジャンル13＋検索対象ゲーム219件）。robots.txtは/admin・/favorites・/history・/mypageを除外
 - 構造化データ: 全ページにWebSite（サイト内検索）、作品ページにVideoGameとBreadcrumb
 - 薄いページ対策: 説明文がタイトルと同一の作品は2件のみで、いずれも公式URL無しのため非表示（説明を充実させれば自動で戻る）
+- ゲーム画像: 公式ページのog:imageを162作品に登録し、詳細ページのOG画像・ヒーローとカード表示に使用（無い作品はジャンル別タイル画像）。旧Unsplash画像は除去済み
 - 未実施: Google Search Consoleへの登録とsitemap送信（アカウント側作業が必要）
 - 多言語表示: 英語（/en/）・簡体字中国語（/zh/）・ヒンディー語（/hi/）に対応。URLプレフィックスはproxy（src/proxy.ts）が日本語ルートへrewriteし、表示はGoogle翻訳ウィジェット（components/google-translate.tsx）が実行時に自動翻訳する。初回はAccept-Languageで自動判定（日本語環境では従来通り無変化）、ヘッダーの言語セレクタで切替可。sitemapは日本語URLのみ
 
