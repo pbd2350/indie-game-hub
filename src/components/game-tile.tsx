@@ -25,17 +25,57 @@ function gradientFor(genre?: string): string {
   return `linear-gradient(135deg, ${from} 0%, ${to} 100%)`;
 }
 
+/** Real game image (official og:image) usable for display; legacy stock photos are excluded. */
+function usableImage(url?: string): string | null {
+  if (!url || !url.startsWith('http')) return null;
+  if (url.includes('images.unsplash.com')) return null;
+  return url;
+}
+
 /**
  * Title tile shown in place of (often unrelated or broken) stock photos.
+ * When a verified official image (thumbnail_url from the game's own page)
+ * exists it is shown instead; otherwise the genre gradient tile is used.
  * `card`: compact tile inside GameCard. `detail`: large header tile.
  */
 export function GameTile({
   game,
   variant = 'card',
 }: {
-  game: Pick<Game, 'title' | 'genre'>;
+  game: Pick<Game, 'title' | 'genre'> & { thumbnail_url?: string };
   variant?: 'card' | 'detail';
 }) {
+  const imageUrl = usableImage(game.thumbnail_url);
+
+  if (imageUrl) {
+    if (variant === 'detail') {
+      return (
+        <div
+          className="relative aspect-video w-full overflow-hidden rounded-xl"
+          style={{ background: gradientFor(game.genre) }}
+        >
+          {/* eslint-disable-next-line @next/next/no-img-element -- external official images */}
+          <img
+            src={imageUrl}
+            alt={game.title}
+            className="h-full w-full object-cover"
+          />
+        </div>
+      );
+    }
+    return (
+      <div className="relative aspect-video w-full overflow-hidden">
+        {/* eslint-disable-next-line @next/next/no-img-element -- external official images */}
+        <img
+          src={imageUrl}
+          alt={game.title}
+          loading="lazy"
+          className="h-full w-full object-cover transition-transform duration-300 group-hover:scale-105"
+        />
+      </div>
+    );
+  }
+
   if (variant === 'detail') {
     return (
       <div

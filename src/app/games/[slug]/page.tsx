@@ -91,8 +91,25 @@ export async function generateMetadata({
   const game = getGameBySlug(slug);
   if (!game) return {};
 
-  const description = game.description.slice(0, 120);
+  // Enriched meta description: one-liner plus genre / play time / creator
+  // when known, so search snippets carry more of the game's identity.
+  const metaExtras: string[] = [];
+  if (game.genre) metaExtras.push(`ジャンル：${game.genre}`);
+  if (game.play_time) metaExtras.push(`プレイ時間の目安：${game.play_time}`);
+  if (game.developer && game.developer !== '不明') {
+    metaExtras.push(`制作者：${game.developer}`);
+  }
+  const baseDescription = game.description.replace(/。$/, '');
+  const description = (
+    metaExtras.length > 0
+      ? `${baseDescription}（${metaExtras.join('、')}）`
+      : baseDescription
+  ).slice(0, 140);
   const isThin = game.description === game.title;
+  const ogImage =
+    game.thumbnail_url && game.thumbnail_url.startsWith('http') && !game.thumbnail_url.includes('images.unsplash.com')
+      ? game.thumbnail_url
+      : undefined;
 
   return {
     title: game.title,
@@ -107,6 +124,13 @@ export async function generateMetadata({
       siteName: '暇つぶしブラウザゲーム',
       type: 'website',
       locale: 'ja_JP',
+      ...(ogImage ? { images: [{ url: ogImage, alt: game.title }] } : {}),
+    },
+    twitter: {
+      card: ogImage ? 'summary_large_image' : 'summary',
+      title: `${game.title}｜暇つぶしブラウザゲーム`,
+      description,
+      ...(ogImage ? { images: [ogImage] } : {}),
     },
   };
 }
