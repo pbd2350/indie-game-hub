@@ -34,7 +34,7 @@ export function ReviewBox({ slug, title }: { slug: string; title: string }) {
     saveReview(slug, rating, comment.trim());
     setDraftRating(null);
     setDraftComment(null);
-    setMessage('保存しました（この端末のみに保存されます）');
+    setMessage('保存しました');
   };
 
   const shown = hover || rating;
@@ -43,7 +43,7 @@ export function ReviewBox({ slug, title }: { slug: string; title: string }) {
     <section className="bg-white border border-gray-200 rounded-xl p-6">
       <h2 className="text-lg font-bold text-gray-900 mb-1">評価とメモ</h2>
       <p className="text-sm text-gray-500 mb-4">
-        「{title}」へのあなたの評価です。公開レビューではなく、この端末にのみ保存されます（全ユーザーと共有するにはサーバーが必要です）。
+        自分用の評価・メモです（公開レビューではありません）。お気に入りが「あとで探すための保存」なのに対して、評価は自分用の感想メモとしてこの端末にだけ保存されます。
       </p>
 
       <div className="flex items-center gap-1 mb-4" role="radiogroup" aria-label="星評価">

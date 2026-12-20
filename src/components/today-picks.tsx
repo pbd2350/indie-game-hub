@@ -67,7 +67,7 @@ export function TodayPicks({ games }: { games: Game[] }) {
     <section>
       <div className="mb-2 flex items-center gap-2">
         <Sparkles className="h-6 w-6 text-pink-500" />
-        <h2 className="text-2xl font-bold text-gray-900">今日の3本</h2>
+        <h2 className="text-2xl font-bold text-gray-900">今日のおすすめ</h2>
       </div>
       <p className="mb-6 text-sm text-gray-600">
         {dateLabel ? `${dateLabel}の厳選3作品です（毎日変わります）。` : '今日の厳選3作品です（毎日変わります）。'}

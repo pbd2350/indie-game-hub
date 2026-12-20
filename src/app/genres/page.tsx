@@ -1,6 +1,7 @@
 import Link from 'next/link';
 import type { Metadata } from 'next';
 import { LayoutList, Gamepad2 } from 'lucide-react';
+import { games, genres as genreDefs } from '@/data/games';
 
 export const metadata: Metadata = {
   title: 'ジャンル一覧',
@@ -8,23 +9,14 @@ export const metadata: Metadata = {
   alternates: { canonical: '/genres' },
 };
 
-const genres = [
-  { name: 'アクション', slug: 'action', count: 12 },
-  { name: 'RPG', slug: 'rpg', count: 8 },
-  { name: 'シューティング', slug: 'shooting', count: 10 },
-  { name: 'パズル', slug: 'puzzle', count: 15 },
-  { name: '謎解き', slug: 'mystery', count: 6 },
-  { name: 'ホラー', slug: 'horror', count: 5 },
-  { name: 'シミュレーション', slug: 'simulation', count: 7 },
-  { name: '育成', slug: 'training', count: 4 },
-  { name: '放置・インクリメンタル', slug: 'idle', count: 5 },
-  { name: 'ボード・カード', slug: 'board_card', count: 3 },
-  { name: 'レース', slug: 'racing', count: 3 },
-  { name: 'スポーツ', slug: 'sports', count: 4 },
-  { name: '音楽・リズム', slug: 'music', count: 2 },
-  { name: 'ネタ・バカゲー', slug: 'gag', count: 3 },
-  { name: 'その他', slug: 'other', count: 4 },
-];
+// Genre counts are computed from the actual displayed games.
+const genres = genreDefs
+  .map((g) => ({
+    name: g.name,
+    slug: g.slug,
+    count: games.filter((game) => game.genre === g.name).length,
+  }))
+  .filter((g) => g.count > 0);
 
 export default function GenresPage() {
   return (

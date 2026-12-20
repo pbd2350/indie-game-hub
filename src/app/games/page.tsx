@@ -2,6 +2,7 @@ import { Suspense } from 'react';
 import type { Metadata } from 'next';
 import { games, genres } from '@/data/games';
 import { GamesExplorer } from '@/components/games-explorer';
+import { GameCard } from '@/components/game-card';
 
 export const metadata: Metadata = {
   title: 'ゲーム一覧',
@@ -14,9 +15,18 @@ export default function GamesPage() {
     <div className="space-y-8">
       <Suspense
         fallback={
-          <div className="py-16 text-center text-gray-500">
-            <h1 className="text-3xl font-bold text-gray-900 mb-3">ゲーム一覧</h1>
-            <p>読み込み中…</p>
+          <div className="space-y-8">
+            <header>
+              <h1 className="text-3xl font-bold text-gray-900 mb-2">ゲーム一覧</h1>
+              <p className="text-gray-600">
+                無料で遊べるブラウザゲーム全{games.length}作品から探せます。
+              </p>
+            </header>
+            <div className="grid grid-cols-2 gap-4 md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-6">
+              {games.slice(0, 24).map((game) => (
+                <GameCard key={game.id} game={game} />
+              ))}
+            </div>
           </div>
         }
       >

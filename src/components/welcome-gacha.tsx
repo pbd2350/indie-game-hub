@@ -1,7 +1,7 @@
 'use client';
 
 import { useEffect, useMemo, useRef, useState } from 'react';
-import { Dices, Play, RefreshCw, Search } from 'lucide-react';
+import { Dices, Play, RefreshCw, Search, X } from 'lucide-react';
 import type { Game } from '@/data/games';
 import { GameTile } from '@/components/game-tile';
 import { Confetti } from '@/components/confetti';
@@ -188,6 +188,17 @@ export function WelcomeGacha({ games }: { games: Game[] }) {
                 <p className="mt-2 text-center text-xs text-gray-500">
                   プレイ動画はまだ登録されていません
                 </p>
+                {displayGame.x_post_url && (
+                  <a
+                    href={displayGame.x_post_url}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="mt-2 flex min-h-[44px] items-center justify-center gap-2 rounded-full bg-black px-4 py-2 text-sm font-bold text-white hover:bg-gray-800"
+                  >
+                    <X className="h-4 w-4" aria-hidden="true" />
+                    告知ポストで動画を見る（X）
+                  </a>
+                )}
               </div>
             ) : (
               <div className="flex aspect-[9/16] h-[min(48vh,480px)] items-center justify-center rounded-xl bg-gray-100 text-gray-400">

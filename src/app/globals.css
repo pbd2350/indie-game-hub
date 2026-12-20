@@ -110,3 +110,19 @@ html.dark .hover\:bg-gray-100:hover { background-color: #1f2937; }
 html.dark .bg-amber-50 { background-color: #451a03; }
 html.dark .text-amber-700 { color: #fcd34d; }
 html.dark .border-amber-200 { border-color: #92400e; }
+
+/* Google Translate widget (driven programmatically by GoogleTranslate):
+   hide its banner/toolbar so translated pages look like the original. */
+.goog-te-banner-frame.skiptranslate,
+.goog-te-gadget-icon,
+#goog-gt-tt,
+.goog-te-balloon-frame {
+  display: none !important;
+}
+body {
+  top: 0 !important;
+}
+.goog-text-highlight {
+  background: none !important;
+  box-shadow: none !important;
+}

@@ -19,7 +19,7 @@ export default function SmartphonePage() {
       <header>
         <h1 className="text-3xl font-bold text-gray-900 mb-2">スマホで遊べる無料ゲーム</h1>
         <p className="text-gray-600 leading-relaxed">
-          スマートフォンのブラウザで遊べる作品を集めています（全{smartphoneGames.length}作品）。
+          対応端末に「スマートフォン」を含む作品を集めています（全{smartphoneGames.length}作品）。
           インストール不要でタップ操作に対応したものが多く、空き時間の暇つぶしにぴったりです。
         </p>
       </header>

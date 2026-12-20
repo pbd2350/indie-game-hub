@@ -4,7 +4,7 @@ import { useEffect, useMemo, useRef, useState } from 'react';
 import { Dices, RefreshCw } from 'lucide-react';
 import type { Game, Genre } from '@/data/games';
 import { GameCard } from '@/components/game-card';
-import { GENRE_EMOJI, GENRE_HIRAGANA, isKidSuitable, isShortGame } from '@/lib/game-select';
+import { GENRE_EMOJI, isKidSuitable, isShortGame } from '@/lib/game-select';
 import { Confetti } from '@/components/confetti';
 import { recordGacha } from '@/lib/user-data';
 
@@ -157,11 +157,11 @@ export function RandomGacha({
             }`}
           >
             <span aria-hidden="true">{GENRE_EMOJI[g.name] ?? '🎮'}</span>
-            {GENRE_HIRAGANA[g.name] ?? g.name}
+            {g.name}
           </button>
         ))}
       </div>
-      <p className="mb-4 text-xs text-gray-500">対象 {pool.length} 作品から引きます</p>
+      <p className="mb-4 text-xs text-gray-500">条件に合う {pool.length} 作品から引きます</p>
 
       <button
         type="button"

@@ -7,6 +7,7 @@ import { Footer } from '@/components/layout/footer';
 import { KidsModeApplier } from '@/components/kids-toggle';
 import { DarkModeApplier } from '@/components/dark-toggle';
 import { AdSense } from '@/components/adsense';
+import { GoogleTranslate } from '@/components/google-translate';
 
 const geistSans = Geist({
   variable: '--font-geist-sans',
@@ -97,6 +98,7 @@ export default function RootLayout({
 
         <KidsModeApplier />
         <DarkModeApplier />
+        <GoogleTranslate />
         <Header />
 
         {/* ヘッダーバナー広告 */}

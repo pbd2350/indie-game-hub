@@ -192,7 +192,7 @@ export default async function GameDetailPage({
         {/* 左：メイン */}
         <div className="lg:col-span-8 space-y-6">
           <div className="flex flex-col lg:flex-row gap-6 items-start">
-            <div className="w-full lg:w-80 flex-shrink-0">
+            <div className="w-full lg:w-96 flex-shrink-0">
               <GameTile game={game} variant="detail" />
             </div>
 
@@ -214,32 +214,35 @@ export default async function GameDetailPage({
               </h1>
               <p className="text-lg text-gray-600 mb-4">{game.description}</p>
 
-              <div className="flex items-center gap-3 mb-6">
-                <span className="text-sm text-gray-500">制作者：</span>
-                <span className="text-sm font-medium text-gray-900">{game.developer}</span>
-              </div>
+              {game.developer && game.developer !== '不明' && (
+                <div className="flex items-center gap-3 mb-6">
+                  <span className="text-sm text-gray-500">制作者：</span>
+                  <span className="text-sm font-medium text-gray-900">{game.developer}</span>
+                </div>
+              )}
 
               {/* 公式サイトで遊ぶボタン */}
               <a
                 href={game.official_url}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="block w-full lg:w-auto px-8 py-4 bg-indigo-600 text-white text-lg font-bold rounded-xl shadow-lg hover:bg-indigo-700 hover:shadow-xl transition-all flex items-center justify-center gap-2"
+                className="flex min-h-[56px] w-full items-center justify-center gap-2 rounded-xl bg-indigo-600 px-10 py-4 text-xl font-bold text-white shadow-lg transition-all hover:bg-indigo-700 hover:shadow-xl lg:w-auto"
               >
-                <LinkIcon className="w-5 h-5" />
-                公式サイトで遊ぶ
+                <LinkIcon className="h-6 w-6" />
+                無料で遊ぶ
               </a>
 
               <p className="mt-4 text-sm text-gray-500">
                 クリック後、制作者の公式サイトへ移動します
               </p>
 
-              {/* プレイ動画（YouTube）: next to the official play link */}
-              {game.youtube_shorts && game.youtube_shorts.length > 0 && (
+              {/* プレイ動画（YouTube）: next to the official play link.
+                  動画が未登録でも告知ポストURLがあれば、そのリンクをフォールバック表示する */}
+              {(game.youtube_shorts && game.youtube_shorts.length > 0) || game.x_post_url ? (
                 <div className="mt-4 w-full max-w-md">
-                  <YoutubeVideos videos={game.youtube_shorts} />
+                  <YoutubeVideos videos={game.youtube_shorts ?? []} xPostUrl={game.x_post_url} />
                 </div>
-              )}
+              ) : null}
 
               <div className="mt-4 flex flex-wrap items-center gap-2">
                 <FavoriteButton slug={game.slug} variant="detail" />
@@ -293,29 +296,51 @@ export default async function GameDetailPage({
             </dl>
           </div>
 
-          {/* 詳細紹介 */}
-          <div className="prose prose-lg max-w-none text-gray-700">
-            <h2 className="text-lg font-bold text-gray-900 mb-3">詳細紹介</h2>
-            <DetailDescription text={game.detail_description} />
-          </div>
+          {/* 詳細紹介（ゲーム固有の紹介文がある場合のみ表示） */}
+          {game.detail_description?.trim() && (
+            <div className="prose prose-lg max-w-none text-gray-700">
+              <h2 className="text-lg font-bold text-gray-900 mb-3">詳細紹介</h2>
+              <DetailDescription text={game.detail_description} />
+            </div>
+          )}
 
           {/* 評価とメモ（この端末のみ） */}
           <ReviewBox slug={game.slug} title={game.title} />
+
+          {/* ページ下部のプレイ導線 */}
+          <div className="rounded-2xl bg-gradient-to-r from-indigo-600 to-pink-500 p-6 text-center text-white">
+            <p className="mb-4 text-lg font-bold">このゲームで遊んでみる</p>
+            <a
+              href={game.official_url}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex min-h-[56px] w-full items-center justify-center gap-2 rounded-xl bg-white px-10 py-4 text-xl font-bold text-indigo-700 shadow-lg hover:bg-indigo-50 sm:w-auto"
+            >
+              <LinkIcon className="h-6 w-6" />
+              無料で遊ぶ
+            </a>
+            <p className="mt-3 text-sm text-indigo-100">
+              制作者の公式サイトへ移動します
+            </p>
+          </div>
         </div>
 
         {/* 右：サイドバー */}
         <div className="lg:col-span-4 space-y-6">
-          {/* 制作者情報 */}
+          {/* 制作者情報（分かる場合のみ表示） */}
+          {(game.developer && game.developer !== '不明') || game.developer_x || game.developer_website || game.x_post_url ? (
           <div className="bg-white border border-gray-200 rounded-xl p-6">
             <h2 className="text-lg font-bold text-gray-900 mb-4">制作者情報</h2>
             <div className="space-y-3">
-              <div className="flex items-center gap-3">
-                <User className="w-4 h-4 text-gray-400" />
-                <div>
-                  <div className="font-medium text-gray-900">{game.developer}</div>
-                  <div className="text-xs text-gray-500">制作者</div>
+              {game.developer && game.developer !== '不明' && (
+                <div className="flex items-center gap-3">
+                  <User className="w-4 h-4 text-gray-400" />
+                  <div>
+                    <div className="font-medium text-gray-900">{game.developer}</div>
+                    <div className="text-xs text-gray-500">制作者</div>
+                  </div>
                 </div>
-              </div>
+              )}
               {game.developer_x && (
                 <a
                   href={game.developer_x.startsWith('http') ? game.developer_x : `https://x.com/${game.developer_x.replace(/^@/, '')}`}
@@ -348,6 +373,7 @@ export default async function GameDetailPage({
               )}
             </div>
           </div>
+          ) : null}
 
           {/* 関連ゲーム */}
           {relatedGames.length > 0 && (

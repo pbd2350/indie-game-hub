@@ -5,7 +5,7 @@ import type { Game, Genre } from '@/data/games';
 import { GameCard } from '@/components/game-card';
 import { StampRow } from '@/components/stamp-row';
 import { RandomGacha } from '@/components/random-gacha';
-import { GENRE_EMOJI, GENRE_HIRAGANA } from '@/lib/game-select';
+import { GENRE_EMOJI } from '@/lib/game-select';
 import { readKidsLevel, setKidsLevel } from '@/lib/user-data';
 
 /** Kids-first game picker: big emoji genre chips + large cards. */
@@ -72,7 +72,7 @@ export function KidsHome({ games, genres }: { games: Game[]; genres: Genre[] }) 
               <span aria-hidden="true" className="text-2xl">
                 {GENRE_EMOJI[genre.name] ?? '🎮'}
               </span>
-              {GENRE_HIRAGANA[genre.name] ?? genre.name}
+              {genre.name}
               <span className="text-sm font-normal">({count})</span>
             </button>
           ))}

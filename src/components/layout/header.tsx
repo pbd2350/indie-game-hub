@@ -5,20 +5,23 @@ import { useState } from 'react';
 import { Menu, X, Search, Gamepad2 } from 'lucide-react';
 import { KidsToggle } from '@/components/kids-toggle';
 import { DarkToggle } from '@/components/dark-toggle';
+import { LanguageSelector } from '@/components/language-selector';
 
 export function Header() {
   const [menuOpen, setMenuOpen] = useState(false);
 
   const navItems = [
-    { href: '/', label: 'ホーム' },
-    { href: '/games', label: <>ゲーム<ruby>一覧<rt>いちらん</rt></ruby></> },
-    { href: '/new', label: <><ruby>新着<rt>しんちゃく</rt></ruby></> },
-    { href: '/ranking', label: '人気ランキング' },
-    { href: '/ranking/trending', label: '話題ランキング' },
-    { href: '/genres', label: 'ジャンル' },
+    { href: '/games', label: 'ゲームを探す' },
+    { href: '/new', label: '新着' },
+    { href: '/ranking', label: 'ランキング' },
     { href: '/featured', label: '特集' },
     { href: '/favorites', label: 'お気に入り' },
-    { href: '/kids', label: 'キッズ' },
+  ];
+
+  const secondaryItems = [
+    { href: '/kids', label: 'キッズ（小学生向け）' },
+    { href: '/genres', label: 'ジャンル' },
+    { href: '/ranking/trending', label: '話題のゲーム' },
     { href: '/submit', label: '掲載申請' },
     { href: '/about', label: 'サイトについて' },
   ];
@@ -59,16 +62,11 @@ export function Header() {
               {item.label}
             </Link>
           ))}
-          <Link
-            href="/submit"
-            className="ml-2 px-4 py-2 rounded-lg bg-indigo-600 text-white transition-colors hover:bg-indigo-700"
-          >
-            掲載申請
-          </Link>
         </nav>
 
         <KidsToggle variant="header" />
         <DarkToggle />
+        <LanguageSelector />
 
         {/* Mobile menu toggle */}
         <button
@@ -103,13 +101,18 @@ export function Header() {
                 {item.label}
               </Link>
             ))}
-            <Link
-              href="/submit"
-              onClick={() => setMenuOpen(false)}
-              className="block px-4 py-3 rounded-lg bg-indigo-600 text-white text-center hover:bg-indigo-700"
-            >
-              掲載申請
-            </Link>
+            <div className="mt-2 space-y-2 border-t border-gray-200 pt-3">
+              {secondaryItems.map((item) => (
+                <Link
+                  key={item.href}
+                  href={item.href}
+                  onClick={() => setMenuOpen(false)}
+                  className="block px-4 py-2 rounded-lg text-sm text-gray-600 hover:bg-gray-100 hover:text-gray-900"
+                >
+                  {item.label}
+                </Link>
+              ))}
+            </div>
           </div>
         </div>
       )}

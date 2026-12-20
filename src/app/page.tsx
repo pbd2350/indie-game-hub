@@ -5,7 +5,6 @@ import { games, genres } from '@/data/games';
 import { MyGamesSection } from '@/components/my-games-list';
 import { RandomGacha } from '@/components/random-gacha';
 import { WelcomeGacha } from '@/components/welcome-gacha';
-import { TodayRecommend } from '@/components/today-recommend';
 import { TodayPicks } from '@/components/today-picks';
 import { KidsToggle } from '@/components/kids-toggle';
 import { Mascot } from '@/components/mascot';
@@ -17,10 +16,7 @@ const publicGames = games.filter((g) => !isAdultGame(g));
 const newestGames = [...publicGames].sort(
   (a, b) => b.published_at.localeCompare(a.published_at) || Number(b.id) - Number(a.id),
 );
-const featuredGames = publicGames.filter((g) => g.is_featured);
-const pickupGames = [...featuredGames, ...newestGames.filter((g) => !g.is_featured)].slice(0, 2);
 const newGames = newestGames.slice(0, 12);
-const popularGames = publicGames.slice(0, 6);
 const kidsGameCount = publicGames.filter(isKidSuitable).length;
 const honkakuGameCount = games.filter(isHonkakuIndie).length;
 const trendingGameCount = games.filter((g) => g.x_post_url).length;
@@ -86,9 +82,8 @@ export default function Home() {
 
       <TodayPicks games={publicGames} />
 
-      <div id="gacha" className="grid scroll-mt-24 gap-6 lg:grid-cols-2">
+      <div id="gacha" className="scroll-mt-24">
         <RandomGacha games={publicGames} genres={genres} />
-        <TodayRecommend games={publicGames} />
       </div>
 
       <section>
@@ -160,27 +155,12 @@ export default function Home() {
 
       <MyGamesSection games={games} />
 
-      {/* ピックアップ */}
-      <section>
-        <div className="flex items-center justify-between mb-6">
-          <h2 className="text-2xl font-bold text-gray-900">ピックアップ</h2>
-          <Link href="/featured" className="text-sm text-indigo-600 hover:underline">
-            特集一覧を見る {<ArrowRight className="w-3 h-3 ml-1" />}
-          </Link>
-        </div>
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-          {pickupGames.map((game) => (
-            <GameCard key={game.id} game={game} variant="featured" />
-          ))}
-        </div>
-      </section>
-
       {/* 新着ゲーム */}
       <section>
         <div className="flex items-center justify-between mb-6">
           <div className="flex items-center gap-2">
             <Sparkles className="w-5 h-5 text-indigo-500" />
-            <h2 className="text-2xl font-bold text-gray-900"><ruby>新着<rt>しんちゃく</rt></ruby>ゲーム</h2>
+            <h2 className="text-2xl font-bold text-gray-900">新着ゲーム</h2>
           </div>
           <Link href="/new" className="text-sm text-indigo-600 hover:underline">
             一覧を見る {<ArrowRight className="w-3 h-3 ml-1" />}
@@ -188,24 +168,6 @@ export default function Home() {
         </div>
         <div className="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-6 gap-4">
           {newGames.map((game) => (
-            <GameCard key={game.id} game={game} />
-          ))}
-        </div>
-      </section>
-
-      {/* 人気ゲーム */}
-      <section>
-        <div className="flex items-center justify-between mb-6">
-          <div className="flex items-center gap-2">
-            <TrendingUp className="w-5 h-5 text-amber-500" />
-            <h2 className="text-2xl font-bold text-gray-900"><ruby>人気<rt>にんき</rt></ruby>ゲーム</h2>
-          </div>
-          <Link href="/ranking" className="text-sm text-indigo-600 hover:underline">
-            ランキングを見る {<ArrowRight className="w-3 h-3 ml-1" />}
-          </Link>
-        </div>
-        <div className="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-6 gap-4">
-          {popularGames.map((game) => (
             <GameCard key={game.id} game={game} />
           ))}
         </div>

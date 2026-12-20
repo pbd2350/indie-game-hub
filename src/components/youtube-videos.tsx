@@ -1,17 +1,47 @@
 'use client';
 
 import { useState } from 'react';
-import { Play } from 'lucide-react';
+import { Play, X } from 'lucide-react';
 
 /**
  * Gameplay videos (YouTube). Shows a thumbnail facade first and only
  * loads the youtube-nocookie iframe when the visitor clicks play,
  * so pages stay light and no YouTube requests happen on initial view.
+ * When no video is registered yet but the creator's announcement post
+ * (xPostUrl) is known, shows a link to that post instead — announcement
+ * posts often carry a gameplay video on X itself.
  */
-export function YoutubeVideos({ videos }: { videos: string[] }) {
+export function YoutubeVideos({
+  videos,
+  xPostUrl,
+}: {
+  videos: string[];
+  xPostUrl?: string | null;
+}) {
   const [activeId, setActiveId] = useState<string | null>(null);
 
-  if (videos.length === 0) return null;
+  if (videos.length === 0) {
+    if (!xPostUrl) return null;
+    return (
+      <section>
+        <h2 className="mb-3 text-lg font-bold text-gray-900">プレイ動画</h2>
+        <div className="rounded-xl border-2 border-dashed border-gray-300 bg-gray-50 p-4">
+          <p className="text-sm text-gray-600">
+            プレイ動画はまだ登録されていません。制作者の告知ポストにゲームの様子（動画）が掲載されている場合があります。
+          </p>
+          <a
+            href={xPostUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="mt-3 inline-flex min-h-[44px] items-center justify-center gap-2 rounded-full bg-black px-5 py-2.5 text-sm font-bold text-white hover:bg-gray-800"
+          >
+            <X className="h-4 w-4" aria-hidden="true" />
+            告知ポストで動画を見る（X）
+          </a>
+        </div>
+      </section>
+    );
+  }
   const shown = videos.slice(0, 3);
 
   return (

@@ -69,37 +69,11 @@ type RawGame = Partial<Game> & {
 const data = gamesData as { games: RawGame[]; genres: Genre[] };
 
 function buildDetailDescription(game: Game): string {
-  if (game.detail_description) return game.detail_description;
-  if (game.description && game.description !== game.title) {
-    const d = /[。！？ゲーム方]$/.test(game.description)
-      ? game.description
-      : `${game.description}。`;
-    return [
-      `${game.title}は、${d}`,
-      ``,
-      `## ゲームの内容`,
-      d,
-      ``,
-      `## おすすめポイント`,
-      `- ブラウザでそのまま遊べます`,
-      `- ${game.controls}で操作します`,
-      ``,
-      `## 操作方法`,
-      `${game.controls}で操作します。`,
-      ``,
-      `## 制作者情報`,
-      `制作者：${game.developer}`,
-    ].join('\n');
-  }
-  return [
-    `『${game.title}』はブラウザで遊べるゲームです。`,
-    ``,
-    `## 操作方法`,
-    `${game.controls}で操作します。`,
-    ``,
-    `## 制作者情報`,
-    `制作者：${game.developer}`,
-  ].join('\n');
+  // Detailed introductions are only shown when the source data actually
+  // has game-specific text. Auto-generated boilerplate that merely repeats
+  // the one-line description was removed from games.json (2026-12-20), so
+  // an empty detail stays empty and the section is hidden on the page.
+  return game.detail_description?.trim() ? game.detail_description : '';
 }
 
 export const genres: Genre[] = data.genres;
