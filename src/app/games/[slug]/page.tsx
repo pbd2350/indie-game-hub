@@ -130,14 +130,16 @@ export default async function GameDetailPage({
   const platformList = game.platform.filter(Boolean);
   const languageList = game.language.filter(Boolean);
 
-  const canonicalUrl = `https://indie-game-hub.netlify.app/games/${game.slug}`;
+  const canonicalUrl = `https://indie-game-hubpbd2350.vercel.app/games/${game.slug}`;
   const videoGameSchema = {
     '@context': 'https://schema.org',
-    '@type': 'VideoGame',
+    '@type': ['VideoGame', 'MobileApplication'],
     name: game.title,
     description: game.description,
     url: canonicalUrl,
     inLanguage: 'ja',
+    applicationCategory: 'Game',
+    operatingSystem: 'Web',
     ...(game.genre ? { genre: game.genre } : {}),
     ...(platformList.length > 0 ? { gamePlatform: platformList } : {}),
     ...(game.developer && game.developer !== '不明'
@@ -158,8 +160,8 @@ export default async function GameDetailPage({
     '@context': 'https://schema.org',
     '@type': 'BreadcrumbList',
     itemListElement: [
-      { '@type': 'ListItem', position: 1, name: 'ホーム', item: 'https://indie-game-hub.netlify.app/' },
-      { '@type': 'ListItem', position: 2, name: 'ゲーム一覧', item: 'https://indie-game-hub.netlify.app/games' },
+      { '@type': 'ListItem', position: 1, name: 'ホーム', item: 'https://indie-game-hubpbd2350.vercel.app/' },
+      { '@type': 'ListItem', position: 2, name: 'ゲーム一覧', item: 'https://indie-game-hubpbd2350.vercel.app/games' },
       { '@type': 'ListItem', position: 3, name: game.title, item: canonicalUrl },
     ],
   };

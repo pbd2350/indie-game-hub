@@ -5,9 +5,18 @@ import { GamesExplorer } from '@/components/games-explorer';
 import { GameCard } from '@/components/game-card';
 
 export const metadata: Metadata = {
-  title: 'ゲーム一覧',
+  title: 'ゲーム一覧 - 無料ブラウザゲーム201作品',
   description: `無料で遊べるブラウザゲーム全${games.length}作品を、ジャンル・対応端末（PC/スマホ）・料金で絞り込んで探せる一覧ページです。`,
-  alternates: { canonical: '/games' },
+  alternates: {
+    canonical: 'https://indie-game-hubpbd2350.vercel.app/games',
+  },
+  openGraph: {
+    title: 'ゲーム一覧 - 無料ブラウザゲーム201作品｜暇つぶしブラウザゲーム',
+    description: `無料で遊べるブラウザゲーム全${games.length}作品を、ジャンル・対応端末（PC/スマホ）・料金で絞り込んで探せる一覧ページです。`,
+    type: 'website',
+    locale: 'ja_JP',
+    siteName: '暇つぶしブラウザゲーム',
+  },
 };
 
 export default function GamesPage() {
