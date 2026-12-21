@@ -107,7 +107,9 @@ export async function generateMetadata({
   ).slice(0, 140);
   const isThin = game.description === game.title;
   const ogImage =
-    game.thumbnail_url && game.thumbnail_url.startsWith('http') && !game.thumbnail_url.includes('images.unsplash.com')
+    game.thumbnail_url &&
+    (game.thumbnail_url.startsWith('http') || game.thumbnail_url.startsWith('/')) &&
+    !game.thumbnail_url.includes('images.unsplash.com')
       ? game.thumbnail_url
       : undefined;
 

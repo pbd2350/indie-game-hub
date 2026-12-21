@@ -27,7 +27,7 @@ function gradientFor(genre?: string): string {
 
 /** Real game image (official og:image) usable for display; legacy stock photos are excluded. */
 function usableImage(url?: string): string | null {
-  if (!url || !url.startsWith('http')) return null;
+  if (!url || !(url.startsWith('http') || url.startsWith('/'))) return null;
   if (url.includes('images.unsplash.com')) return null;
   return url;
 }
