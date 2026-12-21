@@ -135,14 +135,14 @@
       "title": "浮気した夫はどこまで逃げられるか",
       "slug": "cheating-husband-escape",
       "description": "妻から逃げ続けるランゲーム",
-      "detail_description": "",
+      "detail_description": "浮気がばれた夜、家を飛び出した夫が5,000m逃げ切ることを目指すゲームです。道ばたには浮気相手がいて、助けてくれる人もそうでない人もいます。知らない女性を口説くこともできますが、妻は見ています。\n\n## 操作方法\n- スマホ: 左右にスワイプでよける／上で飛ぶ／下ですべる\n- PC: ←→でよける／↑かスペースで飛ぶ／↓ですべる\n\n## 制作者情報\n制作者：ムシツギ（YOSHITAKEapp）",
       "developer": "ムシツギ（YOSHITAKEapp）",
       "developer_x": "@yoshitakeapp",
       "developer_website": "https://yoshitakeapp.com/",
       "official_url": "https://yoshitakeapp.com/games/uwaki-nige/",
       "x_url": "https://x.com/yoshitakeapp",
       "x_post_url": null,
-      "thumbnail_url": "https://yoshitakeapp.com/assets/og/uwaki-nige.png",
+      "thumbnail_url": "/games/cheating-husband-escape.jpg",
       "platform": [
         "PC",
         "スマートフォン"
@@ -152,8 +152,8 @@
       "language": [
         "日本語"
       ],
-      "controls": "キーボード / タッチ",
-      "genre": "シミュレーション",
+      "controls": "スワイプ（左右でよける・上で飛ぶ・下ですべる）/ ←→↑↓・スペース",
+      "genre": "アクション",
       "is_featured": false,
       "is_new": true,
       "published_at": "2026-12-02T00:00:00Z",
@@ -845,14 +845,14 @@
       "title": "博士の試薬棚",
       "slug": "doctors-chemical-shelf",
       "description": "試薬の性質から中身を推理する",
-      "detail_description": "",
+      "detail_description": "博士に頼まれた試薬を実験台から取り、正しい性質を書いたラベルを貼るゲームです。まちがえるとライフが減ります。\n\n## 遊び方\n- 「試薬を取る」と「系統分析」のモードがあります\n- 元素の範囲（非金属元素・典型金属元素・遷移元素・すべて等）と依頼の数、ライフ（♥3・5・7）を選べます\n- 博士の頼み方（名称・性質・ランダム）で依頼が出されます\n\n## 制作者情報\n制作者：しゃきん2（@shakin_2）",
       "developer": "しゃきん2（@shakin_2）",
       "developer_x": "@shakin_2",
       "developer_website": "",
       "official_url": "https://shakin-2.github.io/hakasenoshiyakudana/",
       "x_url": "https://x.com/shakin_2",
       "x_post_url": "https://x.com/shakin_2/status/2123755292093747426",
-      "thumbnail_url": "",
+      "thumbnail_url": "/games/doctors-chemical-shelf.jpg",
       "platform": [
         "PC",
         "スマートフォン"
@@ -5159,7 +5159,7 @@
         "日本語"
       ],
       "controls": "マウス / タッチ",
-      "genre": "その他",
+      "genre": "ボード・カード",
       "is_featured": false,
       "is_new": true,
       "published_at": "2026-12-10T00:00:00Z",
@@ -7272,6 +7272,267 @@
       "youtube_shorts": [
         "y-oFtvVFBk8"
       ]
+    },
+    {
+      "id": "243",
+      "title": "オーボエ奏者になってチューニングだけで演奏会を終わらせよう",
+      "slug": "oboe-tuning",
+      "description": "オーボエのチューニングだけで演奏会を終わらせるゲーム",
+      "detail_description": "オーボエ奏者になってチューニングだけで演奏会を終わらせようは、オーボエのチューニングだけで演奏会を終わらせるゲーム\n\n## ゲームの内容\nオーボエのチューニングだけで演奏会を終わらせるゲーム\n\n## おすすめポイント\n- ブラウザでそのまま遊べます\n- マウス / タッチで操作します\n\n## 操作方法\nマウス / タッチで操作します。\n\n## 制作者情報\n制作者：やまもとしょう（@moya_vc）",
+      "developer": "やまもとしょう（@moya_vc）",
+      "developer_x": "@moya_vc",
+      "developer_website": "",
+      "official_url": "https://kimyou-museum.com/oboe/",
+      "x_url": "https://x.com/moya_vc",
+      "x_post_url": "https://x.com/moya_vc/status/2134982240056774804",
+      "thumbnail_url": "",
+      "platform": [
+        "PC",
+        "スマートフォン"
+      ],
+      "player_count": "1人",
+      "price_type": "無料",
+      "language": [
+        "日本語"
+      ],
+      "controls": "マウス / タッチ",
+      "genre": "音楽・リズム",
+      "is_featured": false,
+      "is_new": true,
+      "published_at": "2026-12-22T00:00:00Z",
+      "related_games": []
+    },
+    {
+      "id": "244",
+      "title": "既読を付けるな",
+      "slug": "kidoku-tsukeruna",
+      "description": "既読を付けずにチャットをやり取りするゲーム",
+      "detail_description": "既読を付けるなは、既読を付けずにチャットをやり取りするゲーム\n\n## ゲームの内容\n既読を付けずにチャットをやり取りするゲーム\n\n## おすすめポイント\n- ブラウザでそのまま遊べます\n- マウス / タッチで操作します\n\n## 操作方法\nマウス / タッチで操作します。\n\n## 制作者情報\n制作者：@14071407kdkdkd",
+      "developer": "@14071407kdkdkd",
+      "developer_x": "@14071407kdkdkd",
+      "developer_website": "",
+      "official_url": "https://kidoku-tsukeruna.gem-crate.workers.dev",
+      "x_url": "https://x.com/14071407kdkdkd",
+      "x_post_url": "https://x.com/14071407kdkdkd/status/2134978230830723562",
+      "thumbnail_url": "",
+      "platform": [
+        "PC",
+        "スマートフォン"
+      ],
+      "player_count": "1人",
+      "price_type": "無料",
+      "language": [
+        "日本語"
+      ],
+      "controls": "マウス / タッチ",
+      "genre": "その他",
+      "is_featured": false,
+      "is_new": true,
+      "published_at": "2026-12-22T00:00:00Z",
+      "related_games": []
+    },
+    {
+      "id": "245",
+      "title": "終電零時",
+      "slug": "shuden-reiji",
+      "description": "23時59分、いつもの終電から降りられるかを試す、異変50種のホラーゲーム",
+      "detail_description": "終電零時は、23時59分、いつもの終電から降りられるかを試す、異変50種のホラーゲーム\n\n## ゲームの内容\n23時59分、いつもの終電から降りられるかを試す、異変50種のホラーゲーム\n\n## おすすめポイント\n- ブラウザでそのまま遊べます\n- マウス / タッチで操作します\n\n## 操作方法\nマウス / タッチで操作します。\n\n## 制作者情報\n制作者：クロノ・ネコノ・ナナコ（@tsuyonew_nanako）",
+      "developer": "クロノ・ネコノ・ナナコ（@tsuyonew_nanako）",
+      "developer_x": "@tsuyonew_nanako",
+      "developer_website": "",
+      "official_url": "https://shuden-reiji.fast-calf-5963.chatgpt.site/",
+      "x_url": "https://x.com/tsuyonew_nanako",
+      "x_post_url": "https://x.com/tsuyonew_nanako/status/2134955665970045196",
+      "thumbnail_url": "",
+      "platform": [
+        "PC",
+        "スマートフォン"
+      ],
+      "player_count": "1人",
+      "price_type": "無料",
+      "language": [
+        "日本語"
+      ],
+      "controls": "マウス / タッチ",
+      "genre": "ホラー",
+      "is_featured": false,
+      "is_new": true,
+      "published_at": "2026-12-22T00:00:00Z",
+      "related_games": []
+    },
+    {
+      "id": "246",
+      "title": "乳首を探せ！ PINPOINT",
+      "slug": "modokashi-pinpoint",
+      "description": "画面の中から指定の場所を探し当てるPINPOINTゲーム",
+      "detail_description": "乳首を探せ！ PINPOINTは、画面の中から指定の場所を探し当てるPINPOINTゲーム\n\n## ゲームの内容\n画面の中から指定の場所を探し当てるPINPOINTゲーム\n\n## おすすめポイント\n- ブラウザでそのまま遊べます\n- マウス / タッチで操作します\n\n## 操作方法\nマウス / タッチで操作します。\n\n## 制作者情報\n制作者：@jchaichol",
+      "developer": "@jchaichol",
+      "developer_x": "@jchaichol",
+      "developer_website": "",
+      "official_url": "https://modokashi-pinpoint.pages.dev",
+      "x_url": "https://x.com/jchaichol",
+      "x_post_url": "https://x.com/jchaichol/status/2134947997146558684",
+      "thumbnail_url": "",
+      "platform": [
+        "PC",
+        "スマートフォン"
+      ],
+      "player_count": "1人",
+      "price_type": "無料",
+      "language": [
+        "日本語"
+      ],
+      "controls": "マウス / タッチ",
+      "genre": "その他",
+      "is_featured": false,
+      "is_new": true,
+      "published_at": "2026-12-22T00:00:00Z",
+      "related_games": []
+    },
+    {
+      "id": "247",
+      "title": "この氷、どこで切る？",
+      "slug": "kono-kori",
+      "description": "グラスの上の大きな氷を線を引いて3回だけ切り、グラスを氷でいっぱいにする3Dパズル",
+      "detail_description": "この氷、どこで切る？は、グラスの上の大きな氷を線を引いて3回だけ切り、グラスを氷でいっぱいにする3Dパズル。\n\n## ゲームの内容\nグラスの上の大きな氷を線を引いて3回だけ切り、グラスを氷でいっぱいにする3Dパズル。\n\n## おすすめポイント\n- ブラウザでそのまま遊べます\n- マウス / タッチで操作します\n\n## 操作方法\nマウス / タッチで操作します。\n\n## 制作者情報\n制作者：N.K. Works（たけちか.NK）",
+      "developer": "N.K. Works（たけちか.NK）",
+      "developer_x": "@vyaPudzd1E54661",
+      "developer_website": "",
+      "official_url": "https://nkworks-games.com/kono-kori/",
+      "x_url": "https://x.com/vyaPudzd1E54661",
+      "x_post_url": "https://x.com/vyaPudzd1E54661/status/2134985789562094072",
+      "thumbnail_url": "",
+      "platform": [
+        "PC",
+        "スマートフォン"
+      ],
+      "player_count": "1人",
+      "price_type": "無料",
+      "language": [
+        "日本語"
+      ],
+      "controls": "マウス / タッチ",
+      "genre": "パズル",
+      "is_featured": false,
+      "is_new": true,
+      "published_at": "2026-12-22T00:00:00Z",
+      "related_games": []
+    },
+    {
+      "id": "248",
+      "title": "ただいま、会議中。",
+      "slug": "tadaima-kaigichu",
+      "description": "30秒のオンライン会議で、上司にバレずに悪ふざけをしてスコアを稼ぐステルスゲーム",
+      "detail_description": "ただいま、会議中。は、30秒のオンライン会議で、上司にバレずに悪ふざけをしてスコアを稼ぐステルスゲーム\n\n## ゲームの内容\n30秒のオンライン会議で、上司にバレずに悪ふざけをしてスコアを稼ぐステルスゲーム\n\n## おすすめポイント\n- ブラウザでそのまま遊べます\n- マウス / タッチで操作します\n\n## 操作方法\nマウス / タッチで操作します。\n\n## 制作者情報\n制作者：遊び道場（@game_daisuki14）",
+      "developer": "遊び道場（@game_daisuki14）",
+      "developer_x": "@game_daisuki14",
+      "developer_website": "",
+      "official_url": "https://asobi-dojo.com/tadaima-kaigichu/",
+      "x_url": "https://x.com/game_daisuki14",
+      "x_post_url": "https://x.com/game_daisuki14/status/2134980145123643773",
+      "thumbnail_url": "",
+      "platform": [
+        "PC",
+        "スマートフォン"
+      ],
+      "player_count": "1人",
+      "price_type": "無料",
+      "language": [
+        "日本語"
+      ],
+      "controls": "マウス / タッチ",
+      "genre": "ネタ・バカゲー",
+      "is_featured": false,
+      "is_new": true,
+      "published_at": "2026-12-22T00:00:00Z",
+      "related_games": []
+    },
+    {
+      "id": "249",
+      "title": "らくがきぬい",
+      "slug": "rakugaki-nui",
+      "description": "描いた落書きがふわふわのぬいぐるみになるゲーム。綿の詰め具合は自分で決めて、お店の棚へ並べます",
+      "detail_description": "らくがきぬいは、描いた落書きがふわふわのぬいぐるみになるゲーム。綿の詰め具合は自分で決めて、お店の棚へ並べます。\n\n## ゲームの内容\n描いた落書きがふわふわのぬいぐるみになるゲーム。綿の詰め具合は自分で決めて、お店の棚へ並べます。\n\n## おすすめポイント\n- ブラウザでそのまま遊べます\n- マウス / タッチで操作します\n\n## 操作方法\nマウス / タッチで操作します。\n\n## 制作者情報\n制作者：gunhana（@gunhana_games）",
+      "developer": "gunhana（@gunhana_games）",
+      "developer_x": "@gunhana_games",
+      "developer_website": "",
+      "official_url": "https://gunhana.com/rakugaki-nui/",
+      "x_url": "https://x.com/gunhana_games",
+      "x_post_url": "https://x.com/gunhana_games/status/2134966822852329894",
+      "thumbnail_url": "",
+      "platform": [
+        "PC",
+        "スマートフォン"
+      ],
+      "player_count": "1人",
+      "price_type": "無料",
+      "language": [
+        "日本語"
+      ],
+      "controls": "マウス / タッチ",
+      "genre": "シミュレーション",
+      "is_featured": false,
+      "is_new": true,
+      "published_at": "2026-12-22T00:00:00Z",
+      "related_games": []
+    },
+    {
+      "id": "250",
+      "title": "えびの背わた抜き",
+      "slug": "ebi-sewata",
+      "description": "竹串で引っ掛けてそっと引き抜く、えびの背わた抜き触感ゲーム",
+      "detail_description": "えびの背わた抜きは、竹串で引っ掛けてそっと引き抜く、えびの背わた抜き触感ゲーム\n\n## ゲームの内容\n竹串で引っ掛けてそっと引き抜く、えびの背わた抜き触感ゲーム\n\n## おすすめポイント\n- ブラウザでそのまま遊べます\n- マウス / タッチで操作します\n\n## 操作方法\nマウス / タッチで操作します。\n\n## 制作者情報\n制作者：NazoCat（@nazocat_game）",
+      "developer": "NazoCat（@nazocat_game）",
+      "developer_x": "@nazocat_game",
+      "developer_website": "",
+      "official_url": "https://nazocat.itch.io/ebi-sewata",
+      "x_url": "https://x.com/nazocat_game",
+      "x_post_url": "https://x.com/nazocat_game/status/2134926859276325145",
+      "thumbnail_url": "",
+      "platform": [
+        "PC",
+        "スマートフォン"
+      ],
+      "player_count": "1人",
+      "price_type": "無料",
+      "language": [
+        "日本語"
+      ],
+      "controls": "マウス / タッチ",
+      "genre": "シミュレーション",
+      "is_featured": false,
+      "is_new": true,
+      "published_at": "2026-12-22T00:00:00Z",
+      "related_games": []
+    },
+    {
+      "id": "251",
+      "title": "配信事件｜都市伝説の地下鉄駅編",
+      "slug": "haishin-jiken-3",
+      "description": "都市伝説の地下鉄駅を舞台にした、配信ホラーゲームシリーズ第3弾",
+      "detail_description": "配信事件｜都市伝説の地下鉄駅編は、都市伝説の地下鉄駅を舞台にした、配信ホラーゲームシリーズ第3弾。\n\n## ゲームの内容\n都市伝説の地下鉄駅を舞台にした、配信ホラーゲームシリーズ第3弾。\n\n## おすすめポイント\n- ブラウザでそのまま遊べます\n- マウス / タッチで操作します\n\n## 操作方法\nマウス / タッチで操作します。\n\n## 制作者情報\n制作者：STUDIO INARI（@studioinari_net）",
+      "developer": "STUDIO INARI（@studioinari_net）",
+      "developer_x": "@studioinari_net",
+      "developer_website": "",
+      "official_url": "https://studioinari.net/haishin-jiken-3/",
+      "x_url": "https://x.com/studioinari_net",
+      "x_post_url": "https://x.com/studioinari_net/status/2134970986101612822",
+      "thumbnail_url": "",
+      "platform": [
+        "PC",
+        "スマートフォン"
+      ],
+      "player_count": "1人",
+      "price_type": "無料",
+      "language": [
+        "日本語"
+      ],
+      "controls": "マウス / タッチ",
+      "genre": "ホラー",
+      "is_featured": false,
+      "is_new": true,
+      "published_at": "2026-12-22T00:00:00Z",
+      "related_games": []
     }
   ],
   "genres": [
