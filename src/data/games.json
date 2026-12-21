@@ -233,7 +233,7 @@
       "title": "鼻の角栓除去",
       "slug": "nose-blackhead-removal",
       "description": "鼻の角栓を押し出して取る",
-      "detail_description": "",
+      "detail_description": "部長の鼻の角栓を、コメドプッシャーで押し出すゲームです。蒸しタオルであたため、押し出して、ウェットティッシュでふきとります。スマホですぐ遊べます。\n\n## 制作者情報\n制作者：大市こんにゃく (@oichi_konnyaku)",
       "developer": "大市こんにゃく (@oichi_konnyaku)",
       "developer_x": "@oichi_konnyaku",
       "developer_website": "https://oichikonnyaku.com/",
@@ -874,7 +874,7 @@
       "title": "突入30秒",
       "slug": "rush-30-seconds",
       "description": "廊下を進みながら的を撃つ",
-      "detail_description": "",
+      "detail_description": "進むのは自動で、指1本で判断するゲームです。赤い輪の的が出たらすぐにタップして撃ち、青い札の的は味方なのでタップしません。輪が閉じる前に撃てないと被弾になります。30秒後、あなたの画像が1枚残ります。\n\n## 制作者情報\n制作者：@SixRods_llllll",
       "developer": "@SixRods_llllll",
       "developer_x": "@SixRods_llllll",
       "developer_website": "",
@@ -5192,7 +5192,8 @@
       "is_featured": false,
       "is_new": true,
       "published_at": "2026-12-10T00:00:00Z",
-      "related_games": []
+      "related_games": [],
+      "is_available": false
     },
     {
       "id": "174",
@@ -7533,6 +7534,135 @@
       "is_new": true,
       "published_at": "2026-12-22T00:00:00Z",
       "related_games": []
+    },
+    {
+      "id": "252",
+      "title": "ひとふりチャーハン",
+      "slug": "hitofuri-chahan",
+      "description": "鍋を振れるのは一回だけ。その一振りで米と具を混ぜ切れるか挑む3Dチャーハンゲーム",
+      "detail_description": "ひとふりチャーハンは、鍋を振れるのは一回だけ。その一振りで米と具を混ぜ切れるか挑む3Dチャーハンゲーム\n\n## ゲームの内容\n鍋を振れるのは一回だけ。その一振りで米と具を混ぜ切れるか挑む3Dチャーハンゲーム\n\n## おすすめポイント\n- ブラウザでそのまま遊べます\n- マウス / タッチで操作します\n\n## 操作方法\nマウス / タッチで操作します。\n\n## 制作者情報\n制作者：@oab10don",
+      "developer": "@oab10don",
+      "developer_x": "@oab10don",
+      "developer_website": "",
+      "official_url": "https://hitofuri-chahan.pages.dev/",
+      "x_url": "https://x.com/oab10don",
+      "x_post_url": null,
+      "thumbnail_url": "",
+      "platform": [
+        "PC",
+        "スマートフォン"
+      ],
+      "player_count": "1人",
+      "price_type": "無料",
+      "language": [
+        "日本語"
+      ],
+      "controls": "マウス / タッチ",
+      "genre": "シミュレーション",
+      "is_featured": false,
+      "is_new": true,
+      "published_at": "2026-12-22T00:00:00Z",
+      "related_games": [],
+      "youtube_shorts": [
+        "w9fNr2TKoiE",
+        "u3KRwAAMQGE"
+      ]
+    },
+    {
+      "id": "253",
+      "title": "彼女を乗せてバック駐車",
+      "slug": "kanojo-back-chusha",
+      "description": "助手席の彼女にガミガミ言われながらバック駐車するミニゲーム。黄色い枠の真ん中にまっすぐ止めるほど高得点",
+      "detail_description": "彼女を乗せてバック駐車は、助手席の彼女にガミガミ言われながらバック駐車するミニゲーム。黄色い枠の真ん中にまっすぐ止めるほど高得点。\n\n## ゲームの内容\n助手席の彼女にガミガミ言われながらバック駐車するミニゲーム。黄色い枠の真ん中にまっすぐ止めるほど高得点。\n\n## おすすめポイント\n- ブラウザでそのまま遊べます\n- マウス / タッチで操作します\n\n## 操作方法\nマウス / タッチで操作します。\n\n## 制作者情報\n制作者：ぷにぽ運営",
+      "developer": "ぷにぽ運営",
+      "developer_x": "",
+      "developer_website": "",
+      "official_url": "https://punipo.com/game/1074/",
+      "x_url": "",
+      "x_post_url": null,
+      "thumbnail_url": "",
+      "platform": [
+        "PC",
+        "スマートフォン"
+      ],
+      "player_count": "1人",
+      "price_type": "無料",
+      "language": [
+        "日本語"
+      ],
+      "controls": "マウス / タッチ",
+      "genre": "レース",
+      "is_featured": false,
+      "is_new": true,
+      "published_at": "2026-12-22T00:00:00Z",
+      "related_games": [],
+      "youtube_shorts": [
+        "UE0yIxYPT0s"
+      ]
+    },
+    {
+      "id": "254",
+      "title": "ドローキャメル",
+      "slug": "draw-camel",
+      "description": "ラクダの背中にコブを描いて人を乗せ、100m先のゴールまで運ぶ物理ゲーム",
+      "detail_description": "ドローキャメルは、ラクダの背中にコブを描いて人を乗せ、100m先のゴールまで運ぶ物理ゲーム\n\n## ゲームの内容\nラクダの背中にコブを描いて人を乗せ、100m先のゴールまで運ぶ物理ゲーム\n\n## おすすめポイント\n- ブラウザでそのまま遊べます\n- マウス / タッチで操作します\n\n## 操作方法\nマウス / タッチで操作します。\n\n## 制作者情報\n制作者：トドネロ（@x282665）",
+      "developer": "トドネロ（@x282665）",
+      "developer_x": "@x282665",
+      "developer_website": "",
+      "official_url": "https://x282665.com/games/draw-camel/",
+      "x_url": "https://x.com/x282665",
+      "x_post_url": null,
+      "thumbnail_url": "",
+      "platform": [
+        "PC",
+        "スマートフォン"
+      ],
+      "player_count": "1人",
+      "price_type": "無料",
+      "language": [
+        "日本語"
+      ],
+      "controls": "マウス / タッチ",
+      "genre": "パズル",
+      "is_featured": false,
+      "is_new": true,
+      "published_at": "2026-12-22T00:00:00Z",
+      "related_games": [],
+      "youtube_shorts": [
+        "Yl-yVOZZDyk"
+      ]
+    },
+    {
+      "id": "255",
+      "title": "黒猫つつき",
+      "slug": "kuroneko-tsutsuki",
+      "description": "月明かりの草むらから現れる黒猫をタップしてつつくミニゲーム。コンボをつないでハイスコアを目指します",
+      "detail_description": "黒猫つつきは、月明かりの草むらから現れる黒猫をタップしてつつくミニゲーム。コンボをつないでハイスコアを目指します。\n\n## ゲームの内容\n月明かりの草むらから現れる黒猫をタップしてつつくミニゲーム。コンボをつないでハイスコアを目指します。\n\n## おすすめポイント\n- ブラウザでそのまま遊べます\n- マウス / タッチで操作します\n\n## 操作方法\nマウス / タッチで操作します。\n\n## 制作者情報\n制作者：黒猫千鶴（@kuro9neko6）",
+      "developer": "黒猫千鶴（@kuro9neko6）",
+      "developer_x": "@kuro9neko6",
+      "developer_website": "",
+      "official_url": "https://kuroneko-tsutsuki.kuroneko-kobo.com/",
+      "x_url": "https://x.com/kuro9neko6",
+      "x_post_url": "https://x.com/kuro9neko6/status/2134164618964840837",
+      "thumbnail_url": "",
+      "platform": [
+        "PC",
+        "スマートフォン"
+      ],
+      "player_count": "1人",
+      "price_type": "無料",
+      "language": [
+        "日本語"
+      ],
+      "controls": "マウス / タッチ",
+      "genre": "アクション",
+      "is_featured": false,
+      "is_new": true,
+      "published_at": "2026-12-22T00:00:00Z",
+      "related_games": [],
+      "youtube_shorts": [
+        "itm7tbPb0HE"
+      ]
     }
   ],
   "genres": [
