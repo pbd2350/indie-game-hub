@@ -272,7 +272,7 @@
       "official_url": "https://otaku-deep.pages.dev/",
       "x_url": "https://x.com/sugi_tea_sugi",
       "x_post_url": null,
-      "thumbnail_url": "",
+      "thumbnail_url": "/games/otaku-depth-diagnosis.jpg",
       "platform": [
         "PC",
         "スマートフォン"
@@ -473,14 +473,14 @@
       "title": "パワーオセロ3D",
       "slug": "power-othello-3d",
       "description": "石の衝撃で周囲の石も返す3Dオセロ",
-      "detail_description": "",
+      "detail_description": "石を叩きつけて周りも返す、通常のリバーシとは違う3Dリバーシです。\n\n## 遊び方\n- 「CPUと対戦」と「ふたりで対戦」のモードが選べます\n- 石を叩きつける衝撃で、周りの石まで返すのが特徴です\n\n## 制作者情報\n制作者：トドネロ（@x282665）",
       "developer": "トドネロ (@x282665)",
       "developer_x": "@x282665",
       "developer_website": "",
       "official_url": "https://x282665.com/games/power-othello-3d/",
       "x_url": "https://x.com/x282665",
       "x_post_url": null,
-      "thumbnail_url": "",
+      "thumbnail_url": "/games/power-othello-3d.jpg",
       "platform": [
         "PC",
         "スマートフォン"
@@ -5173,7 +5173,7 @@
       "title": "BMX Mountain",
       "slug": "new-game-173",
       "description": "急なダートトレイルを高速で駆け下りるブラウザBMXゲーム。ダウンロード不要で無料で遊べる",
-      "detail_description": "『BMX Mountain』はブラウザで遊べるゲームです。\n\n## 操作方法\nマウス / タッチで操作します。\n\n## 制作者情報\n制作者：portner（@portner）",
+      "detail_description": "松林と黄金色のポプラの間を、急なダートトレイルを高速で駆け下りるBMXゲームです。傾斜カーブのバームを攻め、ローラー状の起伏を乗り越えてタイムを競います。ダウンロード不要で、ブラウザからすぐに遊べます。\n\n## 制作者情報\n制作者：portner（@portner）",
       "developer": "portner（@portner）",
       "developer_x": "@portner",
       "developer_website": "",
@@ -5191,7 +5191,7 @@
         "日本語"
       ],
       "controls": "マウス / タッチ",
-      "genre": "その他",
+      "genre": "レース",
       "is_featured": false,
       "is_new": true,
       "published_at": "2026-12-10T00:00:00Z",
