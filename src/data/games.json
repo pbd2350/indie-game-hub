@@ -289,7 +289,6 @@
       "published_at": "2026-12-06T00:00:00Z",
       "related_games": [],
       "youtube_shorts": [
-        "vyjCflPqoAg",
         "_vXP7VIxDNY"
       ]
     },
@@ -323,7 +322,8 @@
       "related_games": [],
       "youtube_shorts": [
         "0pqUAVBAd5c",
-        "IBVVQqOeb20"
+        "IBVVQqOeb20",
+        "UM5QUiF97ic"
       ]
     },
     {
@@ -360,7 +360,7 @@
       "title": "フィンガーパワー",
       "slug": "finger-power",
       "description": "スマホを叩いた衝撃を測定する",
-      "detail_description": "",
+      "detail_description": "指で押す力を測定するゲームです。センサー判定とゲージ判定の2つのモードがあり、自己ベスト（g）が記録されます。\n\n## 制作者情報\n制作者：めも (@uimemocho)",
       "developer": "めも (@uimemocho)",
       "developer_x": "@uimemocho",
       "developer_website": "",
@@ -755,7 +755,7 @@
       "title": "ミルフィーユのフィルムをはがすゲーム",
       "slug": "mille-feuille-film-removal",
       "description": "崩さずに包装フィルムをはがす",
-      "detail_description": "",
+      "detail_description": "ミルフィーユが崩れないように、フィルムをはがしていくゲームです。さいごのステージは20段となっています。\n\n## 制作者情報\n制作者：ニャンD（@nyand22）",
       "developer": "ニャンD（@nyand22）",
       "developer_x": "@nyand22",
       "developer_website": "",
@@ -1114,10 +1114,7 @@
       "is_featured": false,
       "is_new": true,
       "published_at": "2026-11-23T00:00:00Z",
-      "related_games": [],
-      "youtube_shorts": [
-        "i6E5cRu-ZOw"
-      ]
+      "related_games": []
     },
     {
       "id": "37",
@@ -5260,14 +5257,14 @@
       "title": "ギコギコ",
       "slug": "new-game-176",
       "description": "弓の速度で音が変わる「きらきら星」演奏ゲーム",
-      "detail_description": "『ギコギコ』はブラウザで遊べるゲームです。\n\n## 操作方法\nマウス / タッチで操作します。\n\n## 制作者情報\n制作者：ダンボーイ（@hitomise_com）",
+      "detail_description": "弓だけで名曲を弾くバイオリンゲームです。「きらきら星」「カノン」「四季『春』」などの曲が選べます。演奏中は「名演度」がリアルタイムで表示され、どれだけ上手く弾けたかが分かります。\n\n## 制作者情報\n制作者：ダンボーイ（@hitomise_com）",
       "developer": "ダンボーイ（@hitomise_com）",
       "developer_x": "@hitomise_com",
       "developer_website": "",
       "official_url": "https://se-n.com/gikogiko/",
       "x_url": "https://x.com/hitomise_com",
       "x_post_url": null,
-      "thumbnail_url": "https://se-n.com/gikogiko/og.png",
+      "thumbnail_url": "/games/gikogiko.jpg",
       "platform": [
         "PC",
         "スマートフォン"
@@ -7092,6 +7089,186 @@
         "WunfQwnxMSw",
         "Dvyg2ywW3Rw"
       ]
+    },
+    {
+      "id": "237",
+      "title": "泥だんご職人",
+      "slug": "dorodango-shokunin",
+      "description": "玉を転がして土を集め、色粉をまぶして布で磨く3Dの泥だんご作りゲーム。丸さ・なめらかさ・つやで100点満点採点されます",
+      "detail_description": "泥だんご職人は、玉を転がして土を集め、色粉をまぶして布で磨く3Dの泥だんご作りゲーム。丸さ・なめらかさ・つやで100点満点採点されます。\n\n## ゲームの内容\n玉を転がして土を集め、色粉をまぶして布で磨く3Dの泥だんご作りゲーム。丸さ・なめらかさ・つやで100点満点採点されます。\n\n## おすすめポイント\n- ブラウザでそのまま遊べます\n- マウス / タッチで操作します\n\n## 操作方法\nマウス / タッチで操作します。\n\n## 制作者情報\n制作者：がむしろ（@slotgamu）",
+      "developer": "がむしろ（@slotgamu）",
+      "developer_x": "@slotgamu",
+      "developer_website": "",
+      "official_url": "https://pgandslot.com/dorodango/",
+      "x_url": "https://x.com/slotgamu",
+      "x_post_url": null,
+      "thumbnail_url": "",
+      "platform": [
+        "PC",
+        "スマートフォン"
+      ],
+      "player_count": "1人",
+      "price_type": "無料",
+      "language": [
+        "日本語"
+      ],
+      "controls": "マウス / タッチ",
+      "genre": "シミュレーション",
+      "is_featured": false,
+      "is_new": true,
+      "published_at": "2026-12-21T00:00:00Z",
+      "related_games": []
+    },
+    {
+      "id": "238",
+      "title": "好きに裁ける裁判官",
+      "slug": "sukini-sabakeru-saibankan",
+      "description": "裁判官になって木槌で丸をたたき、無罪から死刑まで好きに判決を下すバカゲー。席をおりて直接なぐりに行くこともできます",
+      "detail_description": "好きに裁ける裁判官は、裁判官になって木槌で丸をたたき、無罪から死刑まで好きに判決を下すバカゲー。席をおりて直接なぐりに行くこともできます。\n\n## ゲームの内容\n裁判官になって木槌で丸をたたき、無罪から死刑まで好きに判決を下すバカゲー。席をおりて直接なぐりに行くこともできます。\n\n## おすすめポイント\n- ブラウザでそのまま遊べます\n- マウス / タッチで操作します\n\n## 操作方法\nマウス / タッチで操作します。\n\n## 制作者情報\n制作者：けいゲームズ（@keigameslog）",
+      "developer": "けいゲームズ（@keigameslog）",
+      "developer_x": "@keigameslog",
+      "developer_website": "",
+      "official_url": "https://keigamesstudio.com/baka/saibankan",
+      "x_url": "https://x.com/keigameslog",
+      "x_post_url": null,
+      "thumbnail_url": "",
+      "platform": [
+        "PC",
+        "スマートフォン"
+      ],
+      "player_count": "1人",
+      "price_type": "無料",
+      "language": [
+        "日本語"
+      ],
+      "controls": "マウス / タッチ",
+      "genre": "ネタ・バカゲー",
+      "is_featured": false,
+      "is_new": true,
+      "published_at": "2026-12-21T00:00:00Z",
+      "related_games": [],
+      "youtube_shorts": [
+        "WSq2rrcIldk"
+      ]
+    },
+    {
+      "id": "239",
+      "title": "らくがきマッチ",
+      "slug": "rakugaki-match",
+      "description": "お題を送るとランダムな誰かが5分で絵を描いて送り返すオンラインお絵描きゲーム。描く側にも回れます",
+      "detail_description": "らくがきマッチは、お題を送るとランダムな誰かが5分で絵を描いて送り返すオンラインお絵描きゲーム。描く側にも回れます。\n\n## ゲームの内容\nお題を送るとランダムな誰かが5分で絵を描いて送り返すオンラインお絵描きゲーム。描く側にも回れます。\n\n## おすすめポイント\n- ブラウザでそのまま遊べます\n- マウス / タッチで操作します\n\n## 操作方法\nマウス / タッチで操作します。\n\n## 制作者情報\n制作者：しらすめし@ひとくちゲーム（@uravide0）",
+      "developer": "しらすめし@ひとくちゲーム（@uravide0）",
+      "developer_x": "@uravide0",
+      "developer_website": "",
+      "official_url": "https://rakugaki-match.pages.dev/",
+      "x_url": "https://x.com/uravide0",
+      "x_post_url": null,
+      "thumbnail_url": "",
+      "platform": [
+        "PC",
+        "スマートフォン"
+      ],
+      "player_count": "1人",
+      "price_type": "無料",
+      "language": [
+        "日本語"
+      ],
+      "controls": "マウス / タッチ",
+      "genre": "その他",
+      "is_featured": false,
+      "is_new": true,
+      "published_at": "2026-12-21T00:00:00Z",
+      "related_games": [],
+      "youtube_shorts": [
+        "HMGjCPduMbc"
+      ]
+    },
+    {
+      "id": "240",
+      "title": "読まずにハンコ",
+      "slug": "yomazu-ni-hanko",
+      "description": "流れてくる書類に読まずにハンコを押し続けるゲーム。「連帯保証人」だけは押さないようにします",
+      "detail_description": "読まずにハンコは、流れてくる書類に読まずにハンコを押し続けるゲーム。「連帯保証人」だけは押さないようにします。\n\n## ゲームの内容\n流れてくる書類に読まずにハンコを押し続けるゲーム。「連帯保証人」だけは押さないようにします。\n\n## おすすめポイント\n- ブラウザでそのまま遊べます\n- マウス / タッチで操作します\n\n## 操作方法\nマウス / タッチで操作します。\n\n## 制作者情報\n制作者：かみゆー（@kamiyuu4553）",
+      "developer": "かみゆー（@kamiyuu4553）",
+      "developer_x": "@kamiyuu4553",
+      "developer_website": "",
+      "official_url": "https://asobiba-games.com/hanko/",
+      "x_url": "https://x.com/kamiyuu4553",
+      "x_post_url": "https://x.com/kamiyuu4553/status/2134559362891043223",
+      "thumbnail_url": "",
+      "platform": [
+        "PC",
+        "スマートフォン"
+      ],
+      "player_count": "1人",
+      "price_type": "無料",
+      "language": [
+        "日本語"
+      ],
+      "controls": "マウス / タッチ",
+      "genre": "アクション",
+      "is_featured": false,
+      "is_new": true,
+      "published_at": "2026-12-21T00:00:00Z",
+      "related_games": []
+    },
+    {
+      "id": "241",
+      "title": "ロケラン絶校長",
+      "slug": "rokeran-zekkocho",
+      "description": "校長先生がロケットランチャーで、ざわざわしている全校生徒と先生300人を静かにさせるまでのタイムを競う3Dゲーム",
+      "detail_description": "ロケラン絶校長は、校長先生がロケットランチャーで、ざわざわしている全校生徒と先生300人を静かにさせるまでのタイムを競う3Dゲーム\n\n## ゲームの内容\n校長先生がロケットランチャーで、ざわざわしている全校生徒と先生300人を静かにさせるまでのタイムを競う3Dゲーム\n\n## おすすめポイント\n- ブラウザでそのまま遊べます\n- マウス / タッチで操作します\n\n## 操作方法\nマウス / タッチで操作します。\n\n## 制作者情報\n制作者：ru（@nemutai_ru）",
+      "developer": "ru（@nemutai_ru）",
+      "developer_x": "@nemutai_ru",
+      "developer_website": "",
+      "official_url": "https://tsukuruum.pages.dev/games/rokeran-zekkocho/",
+      "x_url": "https://x.com/nemutai_ru",
+      "x_post_url": null,
+      "thumbnail_url": "",
+      "platform": [
+        "PC",
+        "スマートフォン"
+      ],
+      "player_count": "1人",
+      "price_type": "無料",
+      "language": [
+        "日本語"
+      ],
+      "controls": "マウス / タッチ",
+      "genre": "アクション",
+      "is_featured": false,
+      "is_new": true,
+      "published_at": "2026-12-21T00:00:00Z",
+      "related_games": []
+    },
+    {
+      "id": "242",
+      "title": "Clean The Stadium",
+      "slug": "clean-the-stadium",
+      "description": "試合開始前に汚れたスタジアムの観客席を燃やして掃除し、現金やトロフィーを集めるRobloxシミュレーター",
+      "detail_description": "Clean The Stadiumは、試合開始前に汚れたスタジアムの観客席を燃やして掃除し、現金やトロフィーを集めるRobloxシミュレーター。\n\n## ゲームの内容\n試合開始前に汚れたスタジアムの観客席を燃やして掃除し、現金やトロフィーを集めるRobloxシミュレーター。\n\n## おすすめポイント\n- ブラウザでそのまま遊べます\n- マウス / タッチで操作します\n\n## 操作方法\nマウス / タッチで操作します。\n\n## 制作者情報\n制作者：SimpleStud",
+      "developer": "SimpleStud",
+      "developer_x": "",
+      "developer_website": "",
+      "official_url": "https://www.roblox.com/games/132638777097541/Clean-The-Stadium",
+      "x_url": "",
+      "x_post_url": null,
+      "thumbnail_url": "",
+      "platform": [
+        "PC",
+        "スマートフォン"
+      ],
+      "player_count": "最大4人で協力",
+      "price_type": "無料",
+      "language": [
+        "英語"
+      ],
+      "controls": "マウス / タッチ",
+      "genre": "シミュレーション",
+      "is_featured": false,
+      "is_new": true,
+      "published_at": "2026-12-21T00:00:00Z",
+      "related_games": []
     }
   ],
   "genres": [
