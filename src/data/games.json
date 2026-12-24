@@ -233,7 +233,7 @@
       "title": "鼻の角栓除去",
       "slug": "nose-blackhead-removal",
       "description": "鼻の角栓を押し出して取る",
-      "detail_description": "部長の鼻の角栓を、コメドプッシャーで押し出すゲームです。蒸しタオルであたため、押し出して、ウェットティッシュでふきとります。スマホですぐ遊べます。\n\n## 制作者情報\n制作者：大市こんにゃく (@oichi_konnyaku)",
+      "detail_description": "部長の鼻の角栓を、コメドプッシャーで押し出すゲームです。蒸しタオルであたため、押し出して、ウェットティッシュでふきとります。\n\n## 制作者情報\n制作者：大市こんにゃく (@oichi_konnyaku)",
       "developer": "大市こんにゃく (@oichi_konnyaku)",
       "developer_x": "@oichi_konnyaku",
       "developer_website": "https://oichikonnyaku.com/",
@@ -1599,7 +1599,7 @@
       "title": "あなたの指は何よりも大切です",
       "slug": "anatono-yubi-wa-nanimorimo-taisetsu-desu",
       "description": "指を大切にするゲーム",
-      "detail_description": "",
+      "detail_description": "指を失わないよう注意しながら進むホラーゲームです（マウスのみで操作）。unityroom掲載の作品で、想定時間は10分程度です。\n\n## 制作者情報\n制作者：わたあめのゆ",
       "developer": "わたあめのゆ",
       "developer_x": "@john95206",
       "developer_website": "https://unityroom.com/",
@@ -4485,7 +4485,7 @@
       "title": "矢じるしの迷宮",
       "slug": "new-game-150",
       "description": "からまった矢印をタップして抜き、檻の仲間を助ける矢印パズル。ハートが減るとリトライ",
-      "detail_description": "『矢じるしの迷宮』はブラウザで遊べるゲームです。\n\n## 操作方法\nマウス / タッチで操作します。\n\n## 制作者情報\n制作者：あそびの冒険広場",
+      "detail_description": "迷宮のまん中の檻に仲間がとらわれています。檻のまわりは、グネグネと折れ曲がった長い矢印でびっしりです。矢印をタップすると先の向きへまっすぐ進み、体も線にそってついていって盤の外へ抜けていきます。前に別の矢印があると止まってしまい、騎士リュウのハートがへってしまいます。\n\n## 制作者情報\n制作者：あそびの冒険広場",
       "developer": "あそびの冒険広場",
       "developer_x": "",
       "developer_website": "",
@@ -6755,14 +6755,14 @@
       "title": "Night Below ―地下道零時―",
       "slug": "night-below",
       "description": "深夜0〜3時と昼12〜13時だけ開く地下道を舞台にした短編ホラーゲーム",
-      "detail_description": "",
+      "detail_description": "深夜0〜3時と昼12〜13時だけ開く地下通路を舞台にした短編ホラーゲームです。発電機を直しながら、追跡者から逃げ切って脱出を目指します。隠れる・ダッシュ・ライトなどの操作が使えます。\n\n## 制作者情報\n制作者：ピコピコP（@piko2_p）",
       "developer": "ピコピコP（@piko2_p）",
       "developer_x": "@piko2_p",
       "developer_website": "",
       "official_url": "https://piko2game.com/tunnel/",
       "x_url": "https://x.com/piko2_p",
       "x_post_url": "https://x.com/piko2_p/status/2111090035198149063",
-      "thumbnail_url": "https://piko2game.com/assets/tunnel-cover.jpg",
+      "thumbnail_url": "/games/night-below.jpg",
       "platform": [
         "PC",
         "スマートフォン"
@@ -6933,7 +6933,8 @@
       "published_at": "2026-12-21T00:00:00Z",
       "related_games": [],
       "youtube_shorts": [
-        "REwm-zLVWd8"
+        "REwm-zLVWd8",
+        "mxDOfCYxzLQ"
       ]
     },
     {
@@ -7149,7 +7150,8 @@
       "published_at": "2026-12-21T00:00:00Z",
       "related_games": [],
       "youtube_shorts": [
-        "WSq2rrcIldk"
+        "WSq2rrcIldk",
+        "XGXLhySxMig"
       ]
     },
     {
@@ -7663,6 +7665,412 @@
       "youtube_shorts": [
         "itm7tbPb0HE"
       ]
+    },
+    {
+      "id": "256",
+      "title": "くるくるクリーム！",
+      "slug": "kurukuru-cream",
+      "description": "絞り袋とパレットナイフで、ケーキの上面と側面を自由に仕上げるクリーム塗りゲーム",
+      "detail_description": "くるくるクリーム！は、絞り袋とパレットナイフで、ケーキの上面と側面を自由に仕上げるクリーム塗りゲーム\n\n## ゲームの内容\n絞り袋とパレットナイフで、ケーキの上面と側面を自由に仕上げるクリーム塗りゲーム\n\n## おすすめポイント\n- ブラウザでそのまま遊べます\n- マウス / タッチで操作します\n\n## 操作方法\nマウス / タッチで操作します。\n\n## 制作者情報\n制作者：@ZeroBitNova_1_",
+      "developer": "@ZeroBitNova_1_",
+      "developer_x": "@ZeroBitNova_1_",
+      "developer_website": "",
+      "official_url": "https://kurukuru-cream-1222.lovely-haven-4739.chatgpt.site",
+      "x_url": "https://x.com/ZeroBitNova_1_",
+      "x_post_url": "https://x.com/ZeroBitNova_1_/status/2135212958863307082",
+      "thumbnail_url": "",
+      "platform": [
+        "PC",
+        "スマートフォン"
+      ],
+      "player_count": "1人",
+      "price_type": "無料",
+      "language": [
+        "日本語"
+      ],
+      "controls": "マウス / タッチ",
+      "genre": "シミュレーション",
+      "is_featured": false,
+      "is_new": true,
+      "published_at": "2026-12-22T00:00:00Z",
+      "related_games": []
+    },
+    {
+      "id": "257",
+      "title": "EVERBLUE — A Fun Ocean Adventure",
+      "slug": "everblue",
+      "description": "深海に潜ってお宝をサルベージする3Dダイビング探索ゲーム。全22章・381種のお宝と7人のパートナー",
+      "detail_description": "EVERBLUE — A Fun Ocean Adventureは、深海に潜ってお宝をサルベージする3Dダイビング探索ゲーム。全22章・381種のお宝と7人のパートナー。\n\n## ゲームの内容\n深海に潜ってお宝をサルベージする3Dダイビング探索ゲーム。全22章・381種のお宝と7人のパートナー。\n\n## おすすめポイント\n- ブラウザでそのまま遊べます\n- マウス / タッチで操作します\n\n## 操作方法\nマウス / タッチで操作します。\n\n## 制作者情報\n制作者：@miharasan",
+      "developer": "@miharasan",
+      "developer_x": "@miharasan",
+      "developer_website": "",
+      "official_url": "https://byby.sub.jp/",
+      "x_url": "https://x.com/miharasan",
+      "x_post_url": "https://x.com/miharasan/status/2135238907931271318",
+      "thumbnail_url": "",
+      "platform": [
+        "PC",
+        "スマートフォン"
+      ],
+      "player_count": "1人",
+      "price_type": "無料",
+      "language": [
+        "日本語"
+      ],
+      "controls": "マウス / タッチ",
+      "genre": "アクション",
+      "is_featured": false,
+      "is_new": true,
+      "published_at": "2026-12-22T00:00:00Z",
+      "related_games": []
+    },
+    {
+      "id": "258",
+      "title": "好きなバンドからMBTI当てます",
+      "slug": "suki-band-mbti",
+      "description": "好きな邦ロックバンドを3〜5個選ぶだけ。全1025組からあなたのMBTIタイプを当てる診断ゲーム",
+      "detail_description": "好きなバンドからMBTI当てますは、好きな邦ロックバンドを3〜5個選ぶだけ。全1025組からあなたのMBTIタイプを当てる診断ゲーム\n\n## ゲームの内容\n好きな邦ロックバンドを3〜5個選ぶだけ。全1025組からあなたのMBTIタイプを当てる診断ゲーム\n\n## おすすめポイント\n- ブラウザでそのまま遊べます\n- マウス / タッチで操作します\n\n## 操作方法\nマウス / タッチで操作します。\n\n## 制作者情報\n制作者：@ponko_1109",
+      "developer": "@ponko_1109",
+      "developer_x": "@ponko_1109",
+      "developer_website": "",
+      "official_url": "https://ponchgame.com/mbti/",
+      "x_url": "https://x.com/ponko_1109",
+      "x_post_url": "https://x.com/ponko_1109/status/2135223130029469715",
+      "thumbnail_url": "",
+      "platform": [
+        "PC",
+        "スマートフォン"
+      ],
+      "player_count": "1人",
+      "price_type": "無料",
+      "language": [
+        "日本語"
+      ],
+      "controls": "マウス / タッチ",
+      "genre": "謎解き",
+      "is_featured": false,
+      "is_new": true,
+      "published_at": "2026-12-22T00:00:00Z",
+      "related_games": []
+    },
+    {
+      "id": "259",
+      "title": "離すよ？",
+      "slug": "hanasuyo",
+      "description": "ボールペンが落ちたらつかむだけ。瞬発力を試す反射神経ミニゲーム",
+      "detail_description": "離すよ？は、ボールペンが落ちたらつかむだけ。瞬発力を試す反射神経ミニゲーム\n\n## ゲームの内容\nボールペンが落ちたらつかむだけ。瞬発力を試す反射神経ミニゲーム\n\n## おすすめポイント\n- ブラウザでそのまま遊べます\n- マウス / タッチで操作します\n\n## 操作方法\nマウス / タッチで操作します。\n\n## 制作者情報\n制作者：@Ei_gamedev",
+      "developer": "@Ei_gamedev",
+      "developer_x": "@Ei_gamedev",
+      "developer_website": "",
+      "official_url": "https://hanasuyo.pages.dev/",
+      "x_url": "https://x.com/Ei_gamedev",
+      "x_post_url": "https://x.com/ei_gamedev/status/2134499069003538571",
+      "thumbnail_url": "",
+      "platform": [
+        "PC",
+        "スマートフォン"
+      ],
+      "player_count": "1人",
+      "price_type": "無料",
+      "language": [
+        "日本語"
+      ],
+      "controls": "マウス / タッチ",
+      "genre": "アクション",
+      "is_featured": false,
+      "is_new": true,
+      "published_at": "2026-12-22T00:00:00Z",
+      "related_games": []
+    },
+    {
+      "id": "260",
+      "title": "逃げろ！鹿せんべい",
+      "slug": "shika-senbei",
+      "description": "鹿せんべいになって鹿の大群をかわしながら100m先まで逃げ切るゲーム",
+      "detail_description": "逃げろ！鹿せんべいは、鹿せんべいになって鹿の大群をかわしながら100m先まで逃げ切るゲーム\n\n## ゲームの内容\n鹿せんべいになって鹿の大群をかわしながら100m先まで逃げ切るゲーム\n\n## おすすめポイント\n- ブラウザでそのまま遊べます\n- マウス / タッチで操作します\n\n## 操作方法\nマウス / タッチで操作します。\n\n## 制作者情報\n制作者：AKA（@AKA_studentdev）",
+      "developer": "AKA（@AKA_studentdev）",
+      "developer_x": "@AKA_studentdev",
+      "developer_website": "",
+      "official_url": "https://matatabigames.com/games/shika-senbei/",
+      "x_url": "https://x.com/AKA_studentdev",
+      "x_post_url": "https://x.com/AKA_studentdev/status/2134985020582568334",
+      "thumbnail_url": "",
+      "platform": [
+        "PC",
+        "スマートフォン"
+      ],
+      "player_count": "1人",
+      "price_type": "無料",
+      "language": [
+        "日本語"
+      ],
+      "controls": "マウス / タッチ",
+      "genre": "アクション",
+      "is_featured": false,
+      "is_new": true,
+      "published_at": "2026-12-22T00:00:00Z",
+      "related_games": []
+    },
+    {
+      "id": "261",
+      "title": "KITCHEN",
+      "slug": "kitchen-steak-horror",
+      "description": "顔の見えない料理長のもとで、写真と同じ肉を焼くホラー料理ゲーム。焦がさずに何皿出せるか試されます",
+      "detail_description": "KITCHENは、顔の見えない料理長のもとで、写真と同じ肉を焼くホラー料理ゲーム。焦がさずに何皿出せるか試されます。\n\n## ゲームの内容\n顔の見えない料理長のもとで、写真と同じ肉を焼くホラー料理ゲーム。焦がさずに何皿出せるか試されます。\n\n## おすすめポイント\n- ブラウザでそのまま遊べます\n- マウス / タッチで操作します\n\n## 操作方法\nマウス / タッチで操作します。\n\n## 制作者情報\n制作者：千寿FOREST（@chizuforest）",
+      "developer": "千寿FOREST（@chizuforest）",
+      "developer_x": "@chizuforest",
+      "developer_website": "",
+      "official_url": "https://chizuforest.com/kitchen/",
+      "x_url": "https://x.com/chizuforest",
+      "x_post_url": "https://x.com/chizuforest/status/2134947997146558684",
+      "thumbnail_url": "",
+      "platform": [
+        "PC",
+        "スマートフォン"
+      ],
+      "player_count": "1人",
+      "price_type": "無料",
+      "language": [
+        "日本語"
+      ],
+      "controls": "マウス / タッチ",
+      "genre": "ホラー",
+      "is_featured": false,
+      "is_new": true,
+      "published_at": "2026-12-22T00:00:00Z",
+      "related_games": []
+    },
+    {
+      "id": "262",
+      "title": "蚊、叩かれるな",
+      "slug": "ka-tatakareruna",
+      "description": "蚊になって血を吸いながら、落ちてくる手のひらをよけるゲーム。吸うほど体が重くなり、叩かれたら終わり",
+      "detail_description": "蚊、叩かれるなは、蚊になって血を吸いながら、落ちてくる手のひらをよけるゲーム。吸うほど体が重くなり、叩かれたら終わり。\n\n## ゲームの内容\n蚊になって血を吸いながら、落ちてくる手のひらをよけるゲーム。吸うほど体が重くなり、叩かれたら終わり。\n\n## おすすめポイント\n- ブラウザでそのまま遊べます\n- マウス / タッチで操作します\n\n## 操作方法\nマウス / タッチで操作します。\n\n## 制作者情報\n制作者：kzaaa00（@ordwxjhj）",
+      "developer": "kzaaa00（@ordwxjhj）",
+      "developer_x": "@ordwxjhj",
+      "developer_website": "",
+      "official_url": "https://tapitta.com/ka/",
+      "x_url": "https://x.com/ordwxjhj",
+      "x_post_url": null,
+      "thumbnail_url": "",
+      "platform": [
+        "PC",
+        "スマートフォン"
+      ],
+      "player_count": "1人",
+      "price_type": "無料",
+      "language": [
+        "日本語"
+      ],
+      "controls": "マウス / タッチ",
+      "genre": "アクション",
+      "is_featured": false,
+      "is_new": true,
+      "published_at": "2026-12-22T00:00:00Z",
+      "related_games": []
+    },
+    {
+      "id": "263",
+      "title": "飛べ、紙飛行機",
+      "slug": "kamihikoki",
+      "description": "線を引いて紙飛行機を折り、ゲージのまん中で投げるゲーム。きれいに折れたら町、富士山、成層圏、その先へ飛ばせます",
+      "detail_description": "飛べ、紙飛行機は、線を引いて紙飛行機を折り、ゲージのまん中で投げるゲーム。きれいに折れたら町、富士山、成層圏、その先へ飛ばせます。\n\n## ゲームの内容\n線を引いて紙飛行機を折り、ゲージのまん中で投げるゲーム。きれいに折れたら町、富士山、成層圏、その先へ飛ばせます。\n\n## おすすめポイント\n- ブラウザでそのまま遊べます\n- マウス / タッチで操作します\n\n## 操作方法\nマウス / タッチで操作します。\n\n## 制作者情報\n制作者：@yuaitech",
+      "developer": "@yuaitech",
+      "developer_x": "@yuaitech",
+      "developer_website": "",
+      "official_url": "https://play.mk-lab.app/kamihikoki/",
+      "x_url": "https://x.com/yuaitech",
+      "x_post_url": "https://x.com/yuaitech/status/2134952297453289931",
+      "thumbnail_url": "",
+      "platform": [
+        "PC",
+        "スマートフォン"
+      ],
+      "player_count": "1人",
+      "price_type": "無料",
+      "language": [
+        "日本語"
+      ],
+      "controls": "マウス / タッチ",
+      "genre": "パズル",
+      "is_featured": false,
+      "is_new": true,
+      "published_at": "2026-12-22T00:00:00Z",
+      "related_games": []
+    },
+    {
+      "id": "264",
+      "title": "チケ発RUSH｜整理番号A-1を狙え",
+      "slug": "ticket-rush",
+      "description": "販売開始の瞬間にタップして、券種・枚数・お目当て・支払いを最速で入力。完売ゲージが尽きる前に申込を完了させるゲーム",
+      "detail_description": "チケ発RUSH｜整理番号A-1を狙えは、販売開始の瞬間にタップして、券種・枚数・お目当て・支払いを最速で入力。完売ゲージが尽きる前に申込を完了させるゲーム\n\n## ゲームの内容\n販売開始の瞬間にタップして、券種・枚数・お目当て・支払いを最速で入力。完売ゲージが尽きる前に申込を完了させるゲーム\n\n## おすすめポイント\n- ブラウザでそのまま遊べます\n- マウス / タッチで操作します\n\n## 操作方法\nマウス / タッチで操作します。\n\n## 制作者情報\n制作者：@chz1xc",
+      "developer": "@chz1xc",
+      "developer_x": "@chz1xc",
+      "developer_website": "",
+      "official_url": "https://ticket-rush-game.mwzkhwp5z6.workers.dev/?v=3",
+      "x_url": "https://x.com/chz1xc",
+      "x_post_url": "https://x.com/chz1xc/status/2135635152890216832",
+      "thumbnail_url": "",
+      "platform": [
+        "PC",
+        "スマートフォン"
+      ],
+      "player_count": "1人",
+      "price_type": "無料",
+      "language": [
+        "日本語"
+      ],
+      "controls": "マウス / タッチ",
+      "genre": "アクション",
+      "is_featured": false,
+      "is_new": true,
+      "published_at": "2026-12-24T00:00:00Z",
+      "related_games": []
+    },
+    {
+      "id": "265",
+      "title": "まっくろじゅうたん洗い屋",
+      "slug": "makkuro-jutan-araiya",
+      "description": "真っ黒に汚れたじゅうたんを泡とブラシと洗浄機で洗い上げる掃除ゲーム。しみに合う薬剤を選び、検品で星を集めて道具を強化します",
+      "detail_description": "まっくろじゅうたん洗い屋は、真っ黒に汚れたじゅうたんを泡とブラシと洗浄機で洗い上げる掃除ゲーム。しみに合う薬剤を選び、検品で星を集めて道具を強化します。\n\n## ゲームの内容\n真っ黒に汚れたじゅうたんを泡とブラシと洗浄機で洗い上げる掃除ゲーム。しみに合う薬剤を選び、検品で星を集めて道具を強化します。\n\n## おすすめポイント\n- ブラウザでそのまま遊べます\n- マウス / タッチで操作します\n\n## 操作方法\nマウス / タッチで操作します。\n\n## 制作者情報\n制作者：ZANGE（@GeZAN477888）",
+      "developer": "ZANGE（@GeZAN477888）",
+      "developer_x": "@GeZAN477888",
+      "developer_website": "",
+      "official_url": "https://asobi-lounge.com/carpet",
+      "x_url": "https://x.com/GeZAN477888",
+      "x_post_url": null,
+      "thumbnail_url": "",
+      "platform": [
+        "PC",
+        "スマートフォン"
+      ],
+      "player_count": "1〜4人",
+      "price_type": "無料",
+      "language": [
+        "日本語"
+      ],
+      "controls": "マウス / タッチ",
+      "genre": "シミュレーション",
+      "is_featured": false,
+      "is_new": true,
+      "published_at": "2026-12-24T00:00:00Z",
+      "related_games": []
+    },
+    {
+      "id": "266",
+      "title": "いいねをつけるな",
+      "slug": "iine-tsukeruna",
+      "description": "SNSで反応してはいけない状況を描くゲーム（「既読を付けるな」の続編系）",
+      "detail_description": "いいねをつけるなは、SNSで反応してはいけない状況を描くゲーム（「既読を付けるな」の続編系）。\n\n## ゲームの内容\nSNSで反応してはいけない状況を描くゲーム（「既読を付けるな」の続編系）。\n\n## おすすめポイント\n- ブラウザでそのまま遊べます\n- マウス / タッチで操作します\n\n## 操作方法\nマウス / タッチで操作します。\n\n## 制作者情報\n制作者：@14071407kdkdkd",
+      "developer": "@14071407kdkdkd",
+      "developer_x": "@14071407kdkdkd",
+      "developer_website": "",
+      "official_url": "https://iine-tsukeruna.gem-crate.workers.dev",
+      "x_url": "https://x.com/14071407kdkdkd",
+      "x_post_url": null,
+      "thumbnail_url": "",
+      "platform": [
+        "PC",
+        "スマートフォン"
+      ],
+      "player_count": "1人",
+      "price_type": "無料",
+      "language": [
+        "日本語"
+      ],
+      "controls": "マウス / タッチ",
+      "genre": "その他",
+      "is_featured": false,
+      "is_new": true,
+      "published_at": "2026-12-24T00:00:00Z",
+      "related_games": []
+    },
+    {
+      "id": "267",
+      "title": "クリスマスも会議中にちゃぶ台返し",
+      "slug": "xmas-chabudai",
+      "description": "クリスマスイブの会議で怒ったらタップしてちゃぶ台を返し、飛んでいるあいだ連打して飛距離を伸ばすゲーム",
+      "detail_description": "クリスマスも会議中にちゃぶ台返しは、クリスマスイブの会議で怒ったらタップしてちゃぶ台を返し、飛んでいるあいだ連打して飛距離を伸ばすゲーム\n\n## ゲームの内容\nクリスマスイブの会議で怒ったらタップしてちゃぶ台を返し、飛んでいるあいだ連打して飛距離を伸ばすゲーム\n\n## おすすめポイント\n- ブラウザでそのまま遊べます\n- マウス / タッチで操作します\n\n## 操作方法\nマウス / タッチで操作します。\n\n## 制作者情報\n制作者：ちょいゲームズ（@choigames）",
+      "developer": "ちょいゲームズ（@choigames）",
+      "developer_x": "@choigames",
+      "developer_website": "",
+      "official_url": "https://choigames.win/games/xmaschabu",
+      "x_url": "https://x.com/choigames",
+      "x_post_url": null,
+      "thumbnail_url": "",
+      "platform": [
+        "PC",
+        "スマートフォン"
+      ],
+      "player_count": "1人",
+      "price_type": "無料",
+      "language": [
+        "日本語"
+      ],
+      "controls": "マウス / タッチ",
+      "genre": "アクション",
+      "is_featured": false,
+      "is_new": true,
+      "published_at": "2026-12-24T00:00:00Z",
+      "related_games": []
+    },
+    {
+      "id": "268",
+      "title": "好きなバンドで恋愛のクセ当てます",
+      "slug": "suki-band-renai",
+      "description": "好きなバンドを本命から3〜5組選ぶだけ。全1040組から恋愛のクセを20タイプで当てます",
+      "detail_description": "好きなバンドで恋愛のクセ当てますは、好きなバンドを本命から3〜5組選ぶだけ。全1040組から恋愛のクセを20タイプで当てます。\n\n## ゲームの内容\n好きなバンドを本命から3〜5組選ぶだけ。全1040組から恋愛のクセを20タイプで当てます。\n\n## おすすめポイント\n- ブラウザでそのまま遊べます\n- マウス / タッチで操作します\n\n## 操作方法\nマウス / タッチで操作します。\n\n## 制作者情報\n制作者：@ponko_1109",
+      "developer": "@ponko_1109",
+      "developer_x": "@ponko_1109",
+      "developer_website": "",
+      "official_url": "https://ponchgame.com/renai/",
+      "x_url": "https://x.com/ponko_1109",
+      "x_post_url": null,
+      "thumbnail_url": "",
+      "platform": [
+        "PC",
+        "スマートフォン"
+      ],
+      "player_count": "1人",
+      "price_type": "無料",
+      "language": [
+        "日本語"
+      ],
+      "controls": "マウス / タッチ",
+      "genre": "謎解き",
+      "is_featured": false,
+      "is_new": true,
+      "published_at": "2026-12-24T00:00:00Z",
+      "related_games": []
+    },
+    {
+      "id": "269",
+      "title": "ドパチンカス 〜あと千円だけ。〜",
+      "slug": "dopachinkasu",
+      "description": "財布1万円、家賃は6日後。パチンコとスロットと競馬でなんとかする人の話",
+      "detail_description": "ドパチンカス 〜あと千円だけ。〜は、財布1万円、家賃は6日後。パチンコとスロットと競馬でなんとかする人の話。\n\n## ゲームの内容\n財布1万円、家賃は6日後。パチンコとスロットと競馬でなんとかする人の話。\n\n## おすすめポイント\n- ブラウザでそのまま遊べます\n- マウス / タッチで操作します\n\n## 操作方法\nマウス / タッチで操作します。\n\n## 制作者情報\n制作者：@makishi7777",
+      "developer": "@makishi7777",
+      "developer_x": "@makishi7777",
+      "developer_website": "",
+      "official_url": "https://fictopia-asobi.web.app/pachi.html",
+      "x_url": "https://x.com/makishi7777",
+      "x_post_url": null,
+      "thumbnail_url": "",
+      "platform": [
+        "PC",
+        "スマートフォン"
+      ],
+      "player_count": "1人",
+      "price_type": "無料",
+      "language": [
+        "日本語"
+      ],
+      "controls": "マウス / タッチ",
+      "genre": "シミュレーション",
+      "is_featured": false,
+      "is_new": true,
+      "published_at": "2026-12-24T00:00:00Z",
+      "related_games": []
     }
   ],
   "genres": [
