@@ -3408,7 +3408,7 @@
       "title": "SKYFLARE",
       "slug": "skyflare",
       "description": "戦闘機で敵と戦う3Dゲーム",
-      "detail_description": "",
+      "detail_description": "敵意に満ちた海岸上空で戦うジェット戦闘ゲームです。ドリフトして機首を振り、ミサイルをロックオンして海峡を制圧します。F-017を操って、崖や森林、雪の峰の上を飛びます。\n\n## 制作者情報\n制作者：August（@AugustCastilIo）",
       "developer": "August（@AugustCastilIo）",
       "developer_x": "@AugustCastilIo",
       "developer_website": "",
@@ -6726,14 +6726,14 @@
       "title": "最期の5秒",
       "slug": "saigo-no-5byo",
       "description": "5秒間でダイイングメッセージを残すホラーゲーム",
-      "detail_description": "",
+      "detail_description": "5秒間でダイイングメッセージを残すホラーゲームです。指で血文字を描くホラーお絵かきツールとして、5秒の制限時間内にメッセージを書き上げます。\n\n## 制作者情報\n制作者：ハップ（@hap_inc）",
       "developer": "ハップ（@hap_inc）",
       "developer_x": "@hap_inc",
       "developer_website": "",
       "official_url": "https://game.hap.ne.jp/sai5/",
       "x_url": "https://x.com/hap_inc",
       "x_post_url": null,
-      "thumbnail_url": "",
+      "thumbnail_url": "/games/saigo-no-5byo.jpg",
       "platform": [
         "PC",
         "スマートフォン"
@@ -8070,6 +8070,876 @@
       "is_featured": false,
       "is_new": true,
       "published_at": "2026-12-24T00:00:00Z",
+      "related_games": []
+    },
+    {
+      "id": "270",
+      "title": "電車、どこ座る？",
+      "slug": "densha-doko-suwaru",
+      "description": "日本の電車マナーを空気読みで答えるゲーム。全11問、あなたはどこに座る？",
+      "detail_description": "電車、どこ座る？は、日本の電車マナーを空気読みで答えるゲーム。全11問、あなたはどこに座る？\n\n## ゲームの内容\n日本の電車マナーを空気読みで答えるゲーム。全11問、あなたはどこに座る？\n\n## おすすめポイント\n- ブラウザでそのまま遊べます\n- マウス / タッチで操作します\n\n## 操作方法\nマウス / タッチで操作します。\n\n## 制作者情報\n制作者：@minigemu",
+      "developer": "@minigemu",
+      "developer_x": "@minigemu",
+      "developer_website": "",
+      "official_url": "https://minigemu.com/play/train-seat-etiquette",
+      "x_url": "https://x.com/minigemu",
+      "x_post_url": "https://x.com/minigemu/status/2135873101921423512",
+      "thumbnail_url": "",
+      "platform": [
+        "PC",
+        "スマートフォン"
+      ],
+      "player_count": "1人",
+      "price_type": "無料",
+      "language": [
+        "日本語"
+      ],
+      "controls": "マウス / タッチ",
+      "genre": "謎解き",
+      "is_featured": false,
+      "is_new": true,
+      "published_at": "2026-12-25T00:00:00Z",
+      "related_games": []
+    },
+    {
+      "id": "271",
+      "title": "ガラス抜き",
+      "slug": "garasu-nuki",
+      "description": "1万5千枚のガラスに、たった1発で何枚割れるか挑むパチンコ風ゲーム",
+      "detail_description": "ガラス抜きは、1万5千枚のガラスに、たった1発で何枚割れるか挑むパチンコ風ゲーム\n\n## ゲームの内容\n1万5千枚のガラスに、たった1発で何枚割れるか挑むパチンコ風ゲーム\n\n## おすすめポイント\n- ブラウザでそのまま遊べます\n- マウス / タッチで操作します\n\n## 操作方法\nマウス / タッチで操作します。\n\n## 制作者情報\n制作者：@ten_10_game",
+      "developer": "@ten_10_game",
+      "developer_x": "@ten_10_game",
+      "developer_website": "",
+      "official_url": "https://ten-webworkus.github.io/garasu-nuki/",
+      "x_url": "https://x.com/ten_10_game",
+      "x_post_url": "https://x.com/ten_10_game/status/2135970859445800961",
+      "thumbnail_url": "",
+      "platform": [
+        "PC",
+        "スマートフォン"
+      ],
+      "player_count": "1人",
+      "price_type": "無料",
+      "language": [
+        "日本語"
+      ],
+      "controls": "マウス / タッチ",
+      "genre": "アクション",
+      "is_featured": false,
+      "is_new": true,
+      "published_at": "2026-12-25T00:00:00Z",
+      "related_games": []
+    },
+    {
+      "id": "272",
+      "title": "チョコプレートにメッセージを書くゲーム",
+      "slug": "choco-plate-message",
+      "description": "パティシエになって、ケーキのチョコプレートにチョコペンでメッセージを書くゲーム",
+      "detail_description": "チョコプレートにメッセージを書くゲームは、パティシエになって、ケーキのチョコプレートにチョコペンでメッセージを書くゲーム\n\n## ゲームの内容\nパティシエになって、ケーキのチョコプレートにチョコペンでメッセージを書くゲーム\n\n## おすすめポイント\n- ブラウザでそのまま遊べます\n- マウス / タッチで操作します\n\n## 操作方法\nマウス / タッチで操作します。\n\n## 制作者情報\n制作者：@gingaruten",
+      "developer": "@gingaruten",
+      "developer_x": "@gingaruten",
+      "developer_website": "",
+      "official_url": "https://gingaruten.itch.io/choco-plate-message",
+      "x_url": "https://x.com/gingaruten",
+      "x_post_url": "https://x.com/gingaruten/status/2136080860348923924",
+      "thumbnail_url": "",
+      "platform": [
+        "PC",
+        "スマートフォン"
+      ],
+      "player_count": "1人",
+      "price_type": "無料",
+      "language": [
+        "日本語"
+      ],
+      "controls": "マウス / タッチ",
+      "genre": "シミュレーション",
+      "is_featured": false,
+      "is_new": true,
+      "published_at": "2026-12-25T00:00:00Z",
+      "related_games": []
+    },
+    {
+      "id": "273",
+      "title": "あーん！歯科クリニック",
+      "slug": "dental-clinic",
+      "description": "歯石を落とし、虫歯を治して、15分で何人診られるかに挑む歯科助手ゲーム",
+      "detail_description": "あーん！歯科クリニックは、歯石を落とし、虫歯を治して、15分で何人診られるかに挑む歯科助手ゲーム\n\n## ゲームの内容\n歯石を落とし、虫歯を治して、15分で何人診られるかに挑む歯科助手ゲーム\n\n## おすすめポイント\n- ブラウザでそのまま遊べます\n- マウス / タッチで操作します\n\n## 操作方法\nマウス / タッチで操作します。\n\n## 制作者情報\n制作者：@samaote",
+      "developer": "@samaote",
+      "developer_x": "@samaote",
+      "developer_website": "",
+      "official_url": "https://www.samaote.com/ja/game/dental-clinic/",
+      "x_url": "https://x.com/samaote",
+      "x_post_url": "https://x.com/samaote/status/2135587731556520091",
+      "thumbnail_url": "",
+      "platform": [
+        "PC",
+        "スマートフォン"
+      ],
+      "player_count": "1人",
+      "price_type": "無料",
+      "language": [
+        "日本語"
+      ],
+      "controls": "マウス / タッチ",
+      "genre": "シミュレーション",
+      "is_featured": false,
+      "is_new": true,
+      "published_at": "2026-12-25T00:00:00Z",
+      "related_games": []
+    },
+    {
+      "id": "274",
+      "title": "けぬき",
+      "slug": "kenuki",
+      "description": "毛穴がひらいた時にゆっくり引いて、1本の毛を根元からきれいに抜くゲーム",
+      "detail_description": "けぬきは、毛穴がひらいた時にゆっくり引いて、1本の毛を根元からきれいに抜くゲーム\n\n## ゲームの内容\n毛穴がひらいた時にゆっくり引いて、1本の毛を根元からきれいに抜くゲーム\n\n## おすすめポイント\n- ブラウザでそのまま遊べます\n- マウス / タッチで操作します\n\n## 操作方法\nマウス / タッチで操作します。\n\n## 制作者情報\n制作者：ちょいゲームズ（@choigames）",
+      "developer": "ちょいゲームズ（@choigames）",
+      "developer_x": "@choigames",
+      "developer_website": "",
+      "official_url": "https://choigames.win/games/kenuki",
+      "x_url": "https://x.com/choigames",
+      "x_post_url": "https://x.com/choigames/status/2135870566313648253",
+      "thumbnail_url": "",
+      "platform": [
+        "PC",
+        "スマートフォン"
+      ],
+      "player_count": "1人",
+      "price_type": "無料",
+      "language": [
+        "日本語"
+      ],
+      "controls": "マウス / タッチ",
+      "genre": "シミュレーション",
+      "is_featured": false,
+      "is_new": true,
+      "published_at": "2026-12-25T00:00:00Z",
+      "related_games": []
+    },
+    {
+      "id": "275",
+      "title": "55男　タピオカ店ワンオペ生活",
+      "slug": "tapioca-55man",
+      "description": "台湾のタピオカ店でお茶を振り続けるワンオペ生活ゲーム",
+      "detail_description": "55男　タピオカ店ワンオペ生活は、台湾のタピオカ店でお茶を振り続けるワンオペ生活ゲーム\n\n## ゲームの内容\n台湾のタピオカ店でお茶を振り続けるワンオペ生活ゲーム\n\n## おすすめポイント\n- ブラウザでそのまま遊べます\n- マウス / タッチで操作します\n\n## 操作方法\nマウス / タッチで操作します。\n\n## 制作者情報\n制作者：@samaote",
+      "developer": "@samaote",
+      "developer_x": "@samaote",
+      "developer_website": "",
+      "official_url": "https://www.samaote.com/ja/game/55man/",
+      "x_url": "https://x.com/samaote",
+      "x_post_url": "https://x.com/samaote/status/2135994986844045328",
+      "thumbnail_url": "",
+      "platform": [
+        "PC",
+        "スマートフォン"
+      ],
+      "player_count": "1人",
+      "price_type": "無料",
+      "language": [
+        "日本語"
+      ],
+      "controls": "マウス / タッチ",
+      "genre": "シミュレーション",
+      "is_featured": false,
+      "is_new": true,
+      "published_at": "2026-12-25T00:00:00Z",
+      "related_games": []
+    },
+    {
+      "id": "276",
+      "title": "エレベーターマナー",
+      "slug": "elevator-etiquette",
+      "description": "エレベーターの乗車マナーを学ぶゲーム",
+      "detail_description": "エレベーターマナーは、エレベーターの乗車マナーを学ぶゲーム\n\n## ゲームの内容\nエレベーターの乗車マナーを学ぶゲーム\n\n## おすすめポイント\n- ブラウザでそのまま遊べます\n- マウス / タッチで操作します\n\n## 操作方法\nマウス / タッチで操作します。\n\n## 制作者情報\n制作者：@minigemu",
+      "developer": "@minigemu",
+      "developer_x": "@minigemu",
+      "developer_website": "",
+      "official_url": "https://minigemu.com/play/elevator-etiquette",
+      "x_url": "https://x.com/minigemu",
+      "x_post_url": "https://x.com/minigemu/status/2135963686695264417",
+      "thumbnail_url": "",
+      "platform": [
+        "PC",
+        "スマートフォン"
+      ],
+      "player_count": "1人",
+      "price_type": "無料",
+      "language": [
+        "日本語"
+      ],
+      "controls": "マウス / タッチ",
+      "genre": "謎解き",
+      "is_featured": false,
+      "is_new": true,
+      "published_at": "2026-12-25T00:00:00Z",
+      "related_games": []
+    },
+    {
+      "id": "277",
+      "title": "名探偵の育てかた",
+      "slug": "meitantei-sodatekata",
+      "description": "犯人が探偵を育てるミステリーADV。無人島の24時間生配信で起きた密室殺人の謎を解きます",
+      "detail_description": "名探偵の育てかたは、犯人が探偵を育てるミステリーADV。無人島の24時間生配信で起きた密室殺人の謎を解きます。\n\n## ゲームの内容\n犯人が探偵を育てるミステリーADV。無人島の24時間生配信で起きた密室殺人の謎を解きます。\n\n## おすすめポイント\n- ブラウザでそのまま遊べます\n- マウス / タッチで操作します\n\n## 操作方法\nマウス / タッチで操作します。\n\n## 制作者情報\n制作者：@yanikawa_ch",
+      "developer": "@yanikawa_ch",
+      "developer_x": "@yanikawa_ch",
+      "developer_website": "",
+      "official_url": "https://meitantei-no-sodatekata.com/",
+      "x_url": "https://x.com/yanikawa_ch",
+      "x_post_url": "https://x.com/yanikawa_ch/status/2135948509409087554",
+      "thumbnail_url": "",
+      "platform": [
+        "PC",
+        "スマートフォン"
+      ],
+      "player_count": "1人",
+      "price_type": "無料",
+      "language": [
+        "日本語"
+      ],
+      "controls": "マウス / タッチ",
+      "genre": "謎解き",
+      "is_featured": false,
+      "is_new": true,
+      "published_at": "2026-12-25T00:00:00Z",
+      "related_games": []
+    },
+    {
+      "id": "278",
+      "title": "中山競馬場怪異斬り 〜有馬記念を開催させろ〜",
+      "slug": "nakayama-kaii",
+      "description": "ハズレ馬券の怨霊も迷惑おじさんの怨みも祓いのムチで厄払いし、有馬記念を開催させる3Dアクション（非公式ファンゲーム）",
+      "detail_description": "中山競馬場怪異斬り 〜有馬記念を開催させろ〜は、ハズレ馬券の怨霊も迷惑おじさんの怨みも祓いのムチで厄払いし、有馬記念を開催させる3Dアクション（非公式ファンゲーム）。\n\n## ゲームの内容\nハズレ馬券の怨霊も迷惑おじさんの怨みも祓いのムチで厄払いし、有馬記念を開催させる3Dアクション（非公式ファンゲーム）。\n\n## おすすめポイント\n- ブラウザでそのまま遊べます\n- マウス / タッチで操作します\n\n## 操作方法\nマウス / タッチで操作します。\n\n## 制作者情報\n制作者：@cityinctap",
+      "developer": "@cityinctap",
+      "developer_x": "@cityinctap",
+      "developer_website": "",
+      "official_url": "https://nakayama-kaii.pages.dev",
+      "x_url": "https://x.com/cityinctap",
+      "x_post_url": "https://x.com/cityinctap/status/2136255862931181764",
+      "thumbnail_url": "",
+      "platform": [
+        "PC",
+        "スマートフォン"
+      ],
+      "player_count": "1人",
+      "price_type": "無料",
+      "language": [
+        "日本語"
+      ],
+      "controls": "マウス / タッチ",
+      "genre": "アクション",
+      "is_featured": false,
+      "is_new": true,
+      "published_at": "2026-12-25T00:00:00Z",
+      "related_games": []
+    },
+    {
+      "id": "279",
+      "title": "線を踏んだら死ぬ（Mind the Line）",
+      "slug": "mind-the-line",
+      "description": "長押しで足を持ち上げてマスの中で離すだけ。線をふむと下のマグマに落ちる3Dゲーム",
+      "detail_description": "線を踏んだら死ぬ（Mind the Line）は、長押しで足を持ち上げてマスの中で離すだけ。線をふむと下のマグマに落ちる3Dゲーム\n\n## ゲームの内容\n長押しで足を持ち上げてマスの中で離すだけ。線をふむと下のマグマに落ちる3Dゲーム\n\n## おすすめポイント\n- ブラウザでそのまま遊べます\n- マウス / タッチで操作します\n\n## 操作方法\nマウス / タッチで操作します。\n\n## 制作者情報\n制作者：@nyanparlor_dev",
+      "developer": "@nyanparlor_dev",
+      "developer_x": "@nyanparlor_dev",
+      "developer_website": "",
+      "official_url": "https://funigames.com/mind-the-line",
+      "x_url": "https://x.com/nyanparlor_dev",
+      "x_post_url": "https://x.com/nyanparlor_dev/status/2135976779366158649",
+      "thumbnail_url": "",
+      "platform": [
+        "PC",
+        "スマートフォン"
+      ],
+      "player_count": "1人",
+      "price_type": "無料",
+      "language": [
+        "日本語"
+      ],
+      "controls": "マウス / タッチ",
+      "genre": "アクション",
+      "is_featured": false,
+      "is_new": true,
+      "published_at": "2026-12-25T00:00:00Z",
+      "related_games": []
+    },
+    {
+      "id": "280",
+      "title": "ヨリミチ 富士見台店",
+      "slug": "yorimichi-konbini",
+      "description": "強盗も客も蹴りとばせ。借金100万円を7日で返すゲーム",
+      "detail_description": "ヨリミチ 富士見台店は、強盗も客も蹴りとばせ。借金100万円を7日で返すゲーム\n\n## ゲームの内容\n強盗も客も蹴りとばせ。借金100万円を7日で返すゲーム\n\n## おすすめポイント\n- ブラウザでそのまま遊べます\n- マウス / タッチで操作します\n\n## 操作方法\nマウス / タッチで操作します。\n\n## 制作者情報\n制作者：@mogmogvr",
+      "developer": "@mogmogvr",
+      "developer_x": "@mogmogvr",
+      "developer_website": "",
+      "official_url": "https://conata.github.io/yorimichi/",
+      "x_url": "https://x.com/mogmogvr",
+      "x_post_url": "https://x.com/mogmogvr/status/2135920449741803889",
+      "thumbnail_url": "",
+      "platform": [
+        "PC",
+        "スマートフォン"
+      ],
+      "player_count": "1人",
+      "price_type": "無料",
+      "language": [
+        "日本語"
+      ],
+      "controls": "マウス / タッチ",
+      "genre": "アクション",
+      "is_featured": false,
+      "is_new": true,
+      "published_at": "2026-12-25T00:00:00Z",
+      "related_games": []
+    },
+    {
+      "id": "281",
+      "title": "ザブーム",
+      "slug": "zaboom",
+      "description": "左右に揺れて波を起こし、お風呂の水をあふれさせるゲーム",
+      "detail_description": "ザブームは、左右に揺れて波を起こし、お風呂の水をあふれさせるゲーム\n\n## ゲームの内容\n左右に揺れて波を起こし、お風呂の水をあふれさせるゲーム\n\n## おすすめポイント\n- ブラウザでそのまま遊べます\n- マウス / タッチで操作します\n\n## 操作方法\nマウス / タッチで操作します。\n\n## 制作者情報\n制作者：@ramie1e",
+      "developer": "@ramie1e",
+      "developer_x": "@ramie1e",
+      "developer_website": "",
+      "official_url": "https://zaboom.ramie.workers.dev/",
+      "x_url": "https://x.com/ramie1e",
+      "x_post_url": "https://x.com/ramie1e/status/2136039946918183178",
+      "thumbnail_url": "",
+      "platform": [
+        "PC",
+        "スマートフォン"
+      ],
+      "player_count": "1人",
+      "price_type": "無料",
+      "language": [
+        "日本語"
+      ],
+      "controls": "マウス / タッチ",
+      "genre": "シミュレーション",
+      "is_featured": false,
+      "is_new": true,
+      "published_at": "2026-12-25T00:00:00Z",
+      "related_games": []
+    },
+    {
+      "id": "282",
+      "title": "やらかして、出世しろ。",
+      "slug": "yarakashi-shusse",
+      "description": "失敗は評価、成功は減給。1分で何円やらかせるか、カバンで会社も消せるゲーム",
+      "detail_description": "やらかして、出世しろ。は、失敗は評価、成功は減給。1分で何円やらかせるか、カバンで会社も消せるゲーム\n\n## ゲームの内容\n失敗は評価、成功は減給。1分で何円やらかせるか、カバンで会社も消せるゲーム\n\n## おすすめポイント\n- ブラウザでそのまま遊べます\n- マウス / タッチで操作します\n\n## 操作方法\nマウス / タッチで操作します。\n\n## 制作者情報\n制作者：@SND_IN31",
+      "developer": "@SND_IN31",
+      "developer_x": "@SND_IN31",
+      "developer_website": "",
+      "official_url": "https://yarakashi-shusse.pages.dev",
+      "x_url": "https://x.com/SND_IN31",
+      "x_post_url": "https://x.com/SND_IN31/status/2136018549005295896",
+      "thumbnail_url": "",
+      "platform": [
+        "PC",
+        "スマートフォン"
+      ],
+      "player_count": "1人",
+      "price_type": "無料",
+      "language": [
+        "日本語"
+      ],
+      "controls": "マウス / タッチ",
+      "genre": "ネタ・バカゲー",
+      "is_featured": false,
+      "is_new": true,
+      "published_at": "2026-12-25T00:00:00Z",
+      "related_games": []
+    },
+    {
+      "id": "283",
+      "title": "ピンポンダッシュ！",
+      "slug": "pinpon-dash",
+      "description": "ピンポンダッシュをするミニゲーム",
+      "detail_description": "ピンポンダッシュ！は、ピンポンダッシュをするミニゲーム\n\n## ゲームの内容\nピンポンダッシュをするミニゲーム\n\n## おすすめポイント\n- ブラウザでそのまま遊べます\n- マウス / タッチで操作します\n\n## 操作方法\nマウス / タッチで操作します。\n\n## 制作者情報\n制作者：@msslittleangel",
+      "developer": "@msslittleangel",
+      "developer_x": "@msslittleangel",
+      "developer_website": "",
+      "official_url": "https://modokashi-games.pages.dev/pinpon/",
+      "x_url": "https://x.com/msslittleangel",
+      "x_post_url": "https://x.com/msslittleangel/status/2136047954519851326",
+      "thumbnail_url": "",
+      "platform": [
+        "PC",
+        "スマートフォン"
+      ],
+      "player_count": "1人",
+      "price_type": "無料",
+      "language": [
+        "日本語"
+      ],
+      "controls": "マウス / タッチ",
+      "genre": "その他",
+      "is_featured": false,
+      "is_new": true,
+      "published_at": "2026-12-25T00:00:00Z",
+      "related_games": []
+    },
+    {
+      "id": "284",
+      "title": "採血10人チャレンジ",
+      "slug": "saiketsu-10",
+      "description": "採血に挑戦するミニゲーム",
+      "detail_description": "採血10人チャレンジは、採血に挑戦するミニゲーム\n\n## ゲームの内容\n採血に挑戦するミニゲーム\n\n## おすすめポイント\n- ブラウザでそのまま遊べます\n- マウス / タッチで操作します\n\n## 操作方法\nマウス / タッチで操作します。\n\n## 制作者情報\n制作者：@ramen_reigns",
+      "developer": "@ramen_reigns",
+      "developer_x": "@ramen_reigns",
+      "developer_website": "",
+      "official_url": "https://modokashi-games.pages.dev/saiketsu/",
+      "x_url": "https://x.com/ramen_reigns",
+      "x_post_url": "https://x.com/ramen_reigns/status/2136046596836229311",
+      "thumbnail_url": "",
+      "platform": [
+        "PC",
+        "スマートフォン"
+      ],
+      "player_count": "1人",
+      "price_type": "無料",
+      "language": [
+        "日本語"
+      ],
+      "controls": "マウス / タッチ",
+      "genre": "その他",
+      "is_featured": false,
+      "is_new": true,
+      "published_at": "2026-12-25T00:00:00Z",
+      "related_games": []
+    },
+    {
+      "id": "285",
+      "title": "ホラーサンタ",
+      "slug": "horror-santa",
+      "description": "ホラーなサンタを描くミニゲーム",
+      "detail_description": "ホラーサンタは、ホラーなサンタを描くミニゲーム\n\n## ゲームの内容\nホラーなサンタを描くミニゲーム\n\n## おすすめポイント\n- ブラウザでそのまま遊べます\n- マウス / タッチで操作します\n\n## 操作方法\nマウス / タッチで操作します。\n\n## 制作者情報\n制作者：@In_apuri",
+      "developer": "@In_apuri",
+      "developer_x": "@In_apuri",
+      "developer_website": "",
+      "official_url": "https://in-on.github.io/santa/",
+      "x_url": "https://x.com/In_apuri",
+      "x_post_url": "https://x.com/In_apuri/status/2136079964890182049",
+      "thumbnail_url": "",
+      "platform": [
+        "PC",
+        "スマートフォン"
+      ],
+      "player_count": "1人",
+      "price_type": "無料",
+      "language": [
+        "日本語"
+      ],
+      "controls": "マウス / タッチ",
+      "genre": "ホラー",
+      "is_featured": false,
+      "is_new": true,
+      "published_at": "2026-12-25T00:00:00Z",
+      "related_games": []
+    },
+    {
+      "id": "286",
+      "title": "刹那｜SETSUNA",
+      "slug": "setsuna",
+      "description": "「斬」が出たら指を離す、一瞬で勝負が決まるタップと長押しの侍勝負ミニゲーム",
+      "detail_description": "刹那｜SETSUNAは、「斬」が出たら指を離す、一瞬で勝負が決まるタップと長押しの侍勝負ミニゲーム\n\n## ゲームの内容\n「斬」が出たら指を離す、一瞬で勝負が決まるタップと長押しの侍勝負ミニゲーム\n\n## おすすめポイント\n- ブラウザでそのまま遊べます\n- マウス / タッチで操作します\n\n## 操作方法\nマウス / タッチで操作します。\n\n## 制作者情報\n制作者：@Masudar221",
+      "developer": "@Masudar221",
+      "developer_x": "@Masudar221",
+      "developer_website": "",
+      "official_url": "https://setsuna.daodaofamas.workers.dev",
+      "x_url": "https://x.com/Masudar221",
+      "x_post_url": "https://x.com/Masudar221/status/2134633438758183341",
+      "thumbnail_url": "",
+      "platform": [
+        "PC",
+        "スマートフォン"
+      ],
+      "player_count": "1人",
+      "price_type": "無料",
+      "language": [
+        "日本語"
+      ],
+      "controls": "マウス / タッチ",
+      "genre": "アクション",
+      "is_featured": false,
+      "is_new": true,
+      "published_at": "2026-12-25T00:00:00Z",
+      "related_games": []
+    },
+    {
+      "id": "287",
+      "title": "深層性癖診断",
+      "slug": "shinsou-seiheki",
+      "description": "15の質問から、あなたの隠れた好みを診断します",
+      "detail_description": "深層性癖診断は、15の質問から、あなたの隠れた好みを診断します。\n\n## ゲームの内容\n15の質問から、あなたの隠れた好みを診断します。\n\n## おすすめポイント\n- ブラウザでそのまま遊べます\n- マウス / タッチで操作します\n\n## 操作方法\nマウス / タッチで操作します。\n\n## 制作者情報\n制作者：@o_ooo763",
+      "developer": "@o_ooo763",
+      "developer_x": "@o_ooo763",
+      "developer_website": "",
+      "official_url": "https://game-center-o.pages.dev/games/shinsou/",
+      "x_url": "https://x.com/o_ooo763",
+      "x_post_url": "https://x.com/o_ooo763/status/2135918386702131701",
+      "thumbnail_url": "",
+      "platform": [
+        "PC",
+        "スマートフォン"
+      ],
+      "player_count": "1人",
+      "price_type": "無料",
+      "language": [
+        "日本語"
+      ],
+      "controls": "マウス / タッチ",
+      "genre": "謎解き",
+      "is_featured": false,
+      "is_new": true,
+      "published_at": "2026-12-25T00:00:00Z",
+      "related_games": []
+    },
+    {
+      "id": "288",
+      "title": "VALORANTエージェント適性診断",
+      "slug": "valorant-agent-shindan",
+      "description": "日常の質問から、あなたに合うVALORANTエージェントを診断します。全30エージェント対応",
+      "detail_description": "VALORANTエージェント適性診断は、日常の質問から、あなたに合うVALORANTエージェントを診断します。全30エージェント対応。\n\n## ゲームの内容\n日常の質問から、あなたに合うVALORANTエージェントを診断します。全30エージェント対応。\n\n## おすすめポイント\n- ブラウザでそのまま遊べます\n- マウス / タッチで操作します\n\n## 操作方法\nマウス / タッチで操作します。\n\n## 制作者情報\n制作者：@ManaLab_jp",
+      "developer": "@ManaLab_jp",
+      "developer_x": "@ManaLab_jp",
+      "developer_website": "",
+      "official_url": "https://manalab-jp.github.io/manalab-site/agent-shindan.html",
+      "x_url": "https://x.com/ManaLab_jp",
+      "x_post_url": "https://x.com/ManaLab_jp/status/2135869308119240971",
+      "thumbnail_url": "",
+      "platform": [
+        "PC",
+        "スマートフォン"
+      ],
+      "player_count": "1人",
+      "price_type": "無料",
+      "language": [
+        "日本語"
+      ],
+      "controls": "マウス / タッチ",
+      "genre": "謎解き",
+      "is_featured": false,
+      "is_new": true,
+      "published_at": "2026-12-25T00:00:00Z",
+      "related_games": []
+    },
+    {
+      "id": "289",
+      "title": "ghost-selfie",
+      "slug": "ghost-selfie",
+      "description": "ぎりぎりまで霊を引き付けて写真を撮るホラーミニゲーム。幽霊とのツーショットはいくらで売れる？",
+      "detail_description": "ghost-selfieは、ぎりぎりまで霊を引き付けて写真を撮るホラーミニゲーム。幽霊とのツーショットはいくらで売れる？\n\n## ゲームの内容\nぎりぎりまで霊を引き付けて写真を撮るホラーミニゲーム。幽霊とのツーショットはいくらで売れる？\n\n## おすすめポイント\n- ブラウザでそのまま遊べます\n- マウス / タッチで操作します\n\n## 操作方法\nマウス / タッチで操作します。\n\n## 制作者情報\n制作者：@o_ooo763",
+      "developer": "@o_ooo763",
+      "developer_x": "@o_ooo763",
+      "developer_website": "",
+      "official_url": "https://game-center-o.pages.dev/games/ghost-selfie/",
+      "x_url": "https://x.com/o_ooo763",
+      "x_post_url": "https://x.com/o_ooo763/status/2135299850426310956",
+      "thumbnail_url": "",
+      "platform": [
+        "PC",
+        "スマートフォン"
+      ],
+      "player_count": "1人",
+      "price_type": "無料",
+      "language": [
+        "日本語"
+      ],
+      "controls": "マウス / タッチ",
+      "genre": "ホラー",
+      "is_featured": false,
+      "is_new": true,
+      "published_at": "2026-12-25T00:00:00Z",
+      "related_games": []
+    },
+    {
+      "id": "290",
+      "title": "もう少しだけ、照らしてください。",
+      "slug": "searchlight-horror",
+      "description": "行方不明は10人。真夜中の海に浮かぶ人影は17。ライトを動かして人間だけを救助する短編ホラー",
+      "detail_description": "もう少しだけ、照らしてください。は、行方不明は10人。真夜中の海に浮かぶ人影は17。ライトを動かして人間だけを救助する短編ホラー。\n\n## ゲームの内容\n行方不明は10人。真夜中の海に浮かぶ人影は17。ライトを動かして人間だけを救助する短編ホラー。\n\n## おすすめポイント\n- ブラウザでそのまま遊べます\n- マウス / タッチで操作します\n\n## 操作方法\nマウス / タッチで操作します。\n\n## 制作者情報\n制作者：@cewi29359",
+      "developer": "@cewi29359",
+      "developer_x": "@cewi29359",
+      "developer_website": "",
+      "official_url": "https://cewigames.com/searchlight/",
+      "x_url": "https://x.com/cewi29359",
+      "x_post_url": "https://x.com/cewi29359/status/2135695146184581518",
+      "thumbnail_url": "",
+      "platform": [
+        "PC",
+        "スマートフォン"
+      ],
+      "player_count": "1人",
+      "price_type": "無料",
+      "language": [
+        "日本語"
+      ],
+      "controls": "マウス / タッチ",
+      "genre": "ホラー",
+      "is_featured": false,
+      "is_new": true,
+      "published_at": "2026-12-25T00:00:00Z",
+      "related_games": []
+    },
+    {
+      "id": "291",
+      "title": "一人前。",
+      "slug": "ichininmae",
+      "description": "最後の一膳を誰に出す？小さな食堂を舞台にした7夜のサバイバルホラー",
+      "detail_description": "一人前。は、最後の一膳を誰に出す？小さな食堂を舞台にした7夜のサバイバルホラー。\n\n## ゲームの内容\n最後の一膳を誰に出す？小さな食堂を舞台にした7夜のサバイバルホラー。\n\n## おすすめポイント\n- ブラウザでそのまま遊べます\n- マウス / タッチで操作します\n\n## 操作方法\nマウス / タッチで操作します。\n\n## 制作者情報\n制作者：@SloppyGamez",
+      "developer": "@SloppyGamez",
+      "developer_x": "@SloppyGamez",
+      "developer_website": "",
+      "official_url": "https://oneserving.sloppygamez.com/",
+      "x_url": "https://x.com/SloppyGamez",
+      "x_post_url": "https://x.com/SloppyGamez/status/2135339333360185748",
+      "thumbnail_url": "",
+      "platform": [
+        "PC",
+        "スマートフォン"
+      ],
+      "player_count": "1人",
+      "price_type": "無料",
+      "language": [
+        "日本語"
+      ],
+      "controls": "マウス / タッチ",
+      "genre": "ホラー",
+      "is_featured": false,
+      "is_new": true,
+      "published_at": "2026-12-25T00:00:00Z",
+      "related_games": []
+    },
+    {
+      "id": "292",
+      "title": "金魚を一度に10匹救う",
+      "slug": "goldfish-sukui",
+      "description": "金魚を一度に10匹すくう、ホラー寄りの作業ゲーム",
+      "detail_description": "金魚を一度に10匹救うは、金魚を一度に10匹すくう、ホラー寄りの作業ゲーム\n\n## ゲームの内容\n金魚を一度に10匹すくう、ホラー寄りの作業ゲーム\n\n## おすすめポイント\n- ブラウザでそのまま遊べます\n- マウス / タッチで操作します\n\n## 操作方法\nマウス / タッチで操作します。\n\n## 制作者情報\n制作者：@dennou__",
+      "developer": "@dennou__",
+      "developer_x": "@dennou__",
+      "developer_website": "",
+      "official_url": "https://abyss-arcade-05.pages.dev/games/goldfish-sukui/",
+      "x_url": "https://x.com/dennou__",
+      "x_post_url": "https://x.com/dennou__/status/2135709176110461416",
+      "thumbnail_url": "",
+      "platform": [
+        "PC",
+        "スマートフォン"
+      ],
+      "player_count": "1人",
+      "price_type": "無料",
+      "language": [
+        "日本語"
+      ],
+      "controls": "マウス / タッチ",
+      "genre": "ホラー",
+      "is_featured": false,
+      "is_new": true,
+      "published_at": "2026-12-25T00:00:00Z",
+      "related_games": []
+    },
+    {
+      "id": "293",
+      "title": "共食いディナー",
+      "slug": "tomogui-dinner",
+      "description": "5皿の料理のうち猪料理はひと皿だけ。向かいに座る猪と交互にサイコロを振り、食べる量が決まる晩餐ゲーム",
+      "detail_description": "共食いディナーは、5皿の料理のうち猪料理はひと皿だけ。向かいに座る猪と交互にサイコロを振り、食べる量が決まる晩餐ゲーム\n\n## ゲームの内容\n5皿の料理のうち猪料理はひと皿だけ。向かいに座る猪と交互にサイコロを振り、食べる量が決まる晩餐ゲーム\n\n## おすすめポイント\n- ブラウザでそのまま遊べます\n- マウス / タッチで操作します\n\n## 操作方法\nマウス / タッチで操作します。\n\n## 制作者情報\n制作者：@ramie1e",
+      "developer": "@ramie1e",
+      "developer_x": "@ramie1e",
+      "developer_website": "",
+      "official_url": "https://tomogui-dinner.ramie.workers.dev/",
+      "x_url": "https://x.com/ramie1e",
+      "x_post_url": "https://x.com/ramie1e/status/2135365060973449582",
+      "thumbnail_url": "",
+      "platform": [
+        "PC",
+        "スマートフォン"
+      ],
+      "player_count": "1人",
+      "price_type": "無料",
+      "language": [
+        "日本語"
+      ],
+      "controls": "マウス / タッチ",
+      "genre": "その他",
+      "is_featured": false,
+      "is_new": true,
+      "published_at": "2026-12-25T00:00:00Z",
+      "related_games": []
+    },
+    {
+      "id": "294",
+      "title": "はい二人組つくって",
+      "slug": "futarigumi",
+      "description": "クラスは15人、毎回1人余る。笛が鳴ったら走って白い帽子の子と組むゲーム。余ったら先生と組む",
+      "detail_description": "はい二人組つくっては、クラスは15人、毎回1人余る。笛が鳴ったら走って白い帽子の子と組むゲーム。余ったら先生と組む。\n\n## ゲームの内容\nクラスは15人、毎回1人余る。笛が鳴ったら走って白い帽子の子と組むゲーム。余ったら先生と組む。\n\n## おすすめポイント\n- ブラウザでそのまま遊べます\n- マウス / タッチで操作します\n\n## 操作方法\nマウス / タッチで操作します。\n\n## 制作者情報\n制作者：@ordwxjhj_sub",
+      "developer": "@ordwxjhj_sub",
+      "developer_x": "@ordwxjhj_sub",
+      "developer_website": "",
+      "official_url": "https://tapitta.com/futarigumi/",
+      "x_url": "https://x.com/ordwxjhj_sub",
+      "x_post_url": "https://x.com/ordwxjhj_sub/status/2136028304411156767",
+      "thumbnail_url": "",
+      "platform": [
+        "PC",
+        "スマートフォン"
+      ],
+      "player_count": "1人",
+      "price_type": "無料",
+      "language": [
+        "日本語"
+      ],
+      "controls": "マウス / タッチ",
+      "genre": "パズル",
+      "is_featured": false,
+      "is_new": true,
+      "published_at": "2026-12-25T00:00:00Z",
+      "related_games": []
+    },
+    {
+      "id": "295",
+      "title": "流しそうめん",
+      "slug": "nagashi-somen",
+      "description": "流れてくるそうめんを箸でつかむゲーム",
+      "detail_description": "流しそうめんは、流れてくるそうめんを箸でつかむゲーム\n\n## ゲームの内容\n流れてくるそうめんを箸でつかむゲーム\n\n## おすすめポイント\n- ブラウザでそのまま遊べます\n- マウス / タッチで操作します\n\n## 操作方法\nマウス / タッチで操作します。\n\n## 制作者情報\n制作者：@kaihatta",
+      "developer": "@kaihatta",
+      "developer_x": "@kaihatta",
+      "developer_website": "",
+      "official_url": "https://nagashi-somen.exobrainlabs.com/",
+      "x_url": "https://x.com/kaihatta",
+      "x_post_url": "https://x.com/kaihatta/status/2134544132643463616",
+      "thumbnail_url": "",
+      "platform": [
+        "PC",
+        "スマートフォン"
+      ],
+      "player_count": "1人",
+      "price_type": "無料",
+      "language": [
+        "日本語"
+      ],
+      "controls": "マウス / タッチ",
+      "genre": "シミュレーション",
+      "is_featured": false,
+      "is_new": true,
+      "published_at": "2026-12-25T00:00:00Z",
+      "related_games": []
+    },
+    {
+      "id": "296",
+      "title": "新幹線のリクライニングを後ろに倒せ",
+      "slug": "reclining",
+      "description": "後ろの人の咳ばらいや舌打ちといった気配を読んで、怒られない限界まで背もたれを倒すゲーム",
+      "detail_description": "新幹線のリクライニングを後ろに倒せは、後ろの人の咳ばらいや舌打ちといった気配を読んで、怒られない限界まで背もたれを倒すゲーム\n\n## ゲームの内容\n後ろの人の咳ばらいや舌打ちといった気配を読んで、怒られない限界まで背もたれを倒すゲーム\n\n## おすすめポイント\n- ブラウザでそのまま遊べます\n- マウス / タッチで操作します\n\n## 操作方法\nマウス / タッチで操作します。\n\n## 制作者情報\n制作者：@yct3zx",
+      "developer": "@yct3zx",
+      "developer_x": "@yct3zx",
+      "developer_website": "",
+      "official_url": "https://tapitta.com/reclining/",
+      "x_url": "https://x.com/yct3zx",
+      "x_post_url": "https://x.com/yct3zx/status/2136028736860647889",
+      "thumbnail_url": "",
+      "platform": [
+        "PC",
+        "スマートフォン"
+      ],
+      "player_count": "1人",
+      "price_type": "無料",
+      "language": [
+        "日本語"
+      ],
+      "controls": "マウス / タッチ",
+      "genre": "シミュレーション",
+      "is_featured": false,
+      "is_new": true,
+      "published_at": "2026-12-25T00:00:00Z",
+      "related_games": []
+    },
+    {
+      "id": "297",
+      "title": "鉄道会社経営シミュレーション",
+      "slug": "tetsudo-keiei",
+      "description": "鉄道会社を経営するシミュレーションゲーム",
+      "detail_description": "鉄道会社経営シミュレーションは、鉄道会社を経営するシミュレーションゲーム\n\n## ゲームの内容\n鉄道会社を経営するシミュレーションゲーム\n\n## おすすめポイント\n- ブラウザでそのまま遊べます\n- マウス / タッチで操作します\n\n## 操作方法\nマウス / タッチで操作します。\n\n## 制作者情報\n制作者：@makamin_",
+      "developer": "@makamin_",
+      "developer_x": "@makamin_",
+      "developer_website": "",
+      "official_url": "https://tetsudo-keiei-simulation.pages.dev",
+      "x_url": "https://x.com/makamin_",
+      "x_post_url": "https://x.com/makamin_/status/2134203473876894146",
+      "thumbnail_url": "",
+      "platform": [
+        "PC",
+        "スマートフォン"
+      ],
+      "player_count": "1人",
+      "price_type": "無料",
+      "language": [
+        "日本語"
+      ],
+      "controls": "マウス / タッチ",
+      "genre": "シミュレーション",
+      "is_featured": false,
+      "is_new": true,
+      "published_at": "2026-12-25T00:00:00Z",
+      "related_games": []
+    },
+    {
+      "id": "298",
+      "title": "理　想　の　相　手　を　デ　ザ　イ　ン",
+      "slug": "ideal-lover",
+      "description": "理想の相手をデザインして、性癖を当てる診断ゲーム",
+      "detail_description": "理　想　の　相　手　を　デ　ザ　イ　ンは、理想の相手をデザインして、性癖を当てる診断ゲーム\n\n## ゲームの内容\n理想の相手をデザインして、性癖を当てる診断ゲーム\n\n## おすすめポイント\n- ブラウザでそのまま遊べます\n- マウス / タッチで操作します\n\n## 操作方法\nマウス / タッチで操作します。\n\n## 制作者情報\n制作者：@o_ooo763",
+      "developer": "@o_ooo763",
+      "developer_x": "@o_ooo763",
+      "developer_website": "",
+      "official_url": "https://game-center-o.pages.dev/games/ideal-lover/",
+      "x_url": "https://x.com/o_ooo763",
+      "x_post_url": "https://x.com/o_ooo763/status/2135719888874516686",
+      "thumbnail_url": "",
+      "platform": [
+        "PC",
+        "スマートフォン"
+      ],
+      "player_count": "1人",
+      "price_type": "無料",
+      "language": [
+        "日本語"
+      ],
+      "controls": "マウス / タッチ",
+      "genre": "謎解き",
+      "is_featured": false,
+      "is_new": true,
+      "published_at": "2026-12-25T00:00:00Z",
+      "related_games": []
+    },
+    {
+      "id": "299",
+      "title": "サンタの雪ぞり",
+      "slug": "santa-yukizori",
+      "description": "坂の手前で指を離すミニゲーム。タイミングよく離して、サンタの雪ぞりを進めます",
+      "detail_description": "サンタの雪ぞりは、坂の手前で指を離すミニゲーム。タイミングよく離して、サンタの雪ぞりを進めます。\n\n## ゲームの内容\n坂の手前で指を離すミニゲーム。タイミングよく離して、サンタの雪ぞりを進めます。\n\n## おすすめポイント\n- ブラウザでそのまま遊べます\n- マウス / タッチで操作します\n\n## 操作方法\nマウス / タッチで操作します。\n\n## 制作者情報\n制作者：@mottyan005",
+      "developer": "@mottyan005",
+      "developer_x": "@mottyan005",
+      "developer_website": "",
+      "official_url": "https://x.com/mottyan005/status/2134633438758183341",
+      "x_url": "https://x.com/mottyan005",
+      "x_post_url": null,
+      "thumbnail_url": "",
+      "platform": [
+        "PC",
+        "スマートフォン"
+      ],
+      "player_count": "1人",
+      "price_type": "無料",
+      "language": [
+        "日本語"
+      ],
+      "controls": "マウス / タッチ",
+      "genre": "アクション",
+      "is_featured": false,
+      "is_new": true,
+      "published_at": "2026-12-25T00:00:00Z",
       "related_games": []
     }
   ],
