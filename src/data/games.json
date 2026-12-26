@@ -1538,7 +1538,7 @@
       "title": "書道シミュレーター3D",
       "slug": "shodo-simulator-3d",
       "description": "書道をシミュレーションするゲーム",
-      "detail_description": "",
+      "detail_description": "筆で文字を書き、とめ・はね・はらいを採点する3D書道ゲームです。\n\n## 制作者情報\n制作者：トドネロ（@x282665）",
       "developer": "トドネロ（@x282665）",
       "developer_x": "@x282665",
       "developer_website": "https://x282665.com/",
@@ -2556,7 +2556,7 @@
       "official_url": "https://se-n.com/maemiro/",
       "x_url": "https://x.com/hitomise_com",
       "x_post_url": "https://x.com/hitomise_com/status/2119723465070756323",
-      "thumbnail_url": "https://se-n.com/maemiro/og.png",
+      "thumbnail_url": "/games/maemiro.jpg",
       "platform": [
         "PC",
         "スマートフォン"
@@ -7910,7 +7910,7 @@
       "official_url": "https://ticket-rush-game.mwzkhwp5z6.workers.dev/?v=3",
       "x_url": "https://x.com/chz1xc",
       "x_post_url": "https://x.com/chz1xc/status/2135635152890216832",
-      "thumbnail_url": "",
+      "thumbnail_url": "/games/ticket-rush.jpg",
       "platform": [
         "PC",
         "スマートフォン"
@@ -9644,6 +9644,70 @@
       "is_new": true,
       "published_at": "2026-12-25T00:00:00Z",
       "related_games": []
+    },
+    {
+      "id": "324",
+      "title": "T-DAY",
+      "slug": "t-day",
+      "description": "殻を破って浜を横切り、海を目指す一人称視点のゲーム。16メートルの砂の道を8匹の子ガメのうち何匹が海にたどり着けるか",
+      "detail_description": "T-DAYは、殻を破って浜を横切り、海を目指す一人称視点のゲーム。16メートルの砂の道を8匹の子ガメのうち何匹が海にたどり着けるか。\n\n## ゲームの内容\n殻を破って浜を横切り、海を目指す一人称視点のゲーム。16メートルの砂の道を8匹の子ガメのうち何匹が海にたどり着けるか。\n\n## おすすめポイント\n- ブラウザでそのまま遊べます\n- マウス / タッチで操作します\n\n## 操作方法\nマウス / タッチで操作します。\n\n## 制作者情報\n制作者：不明",
+      "developer": "不明",
+      "developer_x": "",
+      "developer_website": "",
+      "official_url": "https://play.blueprintbin.com/t-day/",
+      "x_url": "",
+      "x_post_url": null,
+      "thumbnail_url": "",
+      "platform": [
+        "PC",
+        "スマートフォン"
+      ],
+      "player_count": "1人",
+      "price_type": "無料",
+      "language": [
+        "英語"
+      ],
+      "controls": "マウス / タッチ",
+      "genre": "アクション",
+      "is_featured": false,
+      "is_new": true,
+      "published_at": "2026-12-26T00:00:00Z",
+      "related_games": [],
+      "youtube_shorts": [
+        "dtsQUpchvdA"
+      ]
+    },
+    {
+      "id": "325",
+      "title": "斬撃豆腐 1対1",
+      "slug": "zangeki-tofu-vs",
+      "description": "シェフと豆腐の60秒の1対1。シェフは払って斬り、豆腐は左右によけてシェフの額を目指す。友だちとも戦える",
+      "detail_description": "斬撃豆腐 1対1は、シェフと豆腐の60秒の1対1。シェフは払って斬り、豆腐は左右によけてシェフの額を目指す。友だちとも戦える。\n\n## ゲームの内容\nシェフと豆腐の60秒の1対1。シェフは払って斬り、豆腐は左右によけてシェフの額を目指す。友だちとも戦える。\n\n## おすすめポイント\n- ブラウザでそのまま遊べます\n- マウス / タッチで操作します\n\n## 操作方法\nマウス / タッチで操作します。\n\n## 制作者情報\n制作者：@Kumao_Kaihatsu",
+      "developer": "@Kumao_Kaihatsu",
+      "developer_x": "@Kumao_Kaihatsu",
+      "developer_website": "",
+      "official_url": "https://zangeki-versus.kumao.app/",
+      "x_url": "https://x.com/Kumao_Kaihatsu",
+      "x_post_url": null,
+      "thumbnail_url": "",
+      "platform": [
+        "PC",
+        "スマートフォン"
+      ],
+      "player_count": "1人",
+      "price_type": "無料",
+      "language": [
+        "日本語"
+      ],
+      "controls": "マウス / タッチ",
+      "genre": "アクション",
+      "is_featured": false,
+      "is_new": true,
+      "published_at": "2026-12-26T00:00:00Z",
+      "related_games": [],
+      "youtube_shorts": [
+        "hGCa7E03BZ8"
+      ]
     }
   ],
   "genres": [
