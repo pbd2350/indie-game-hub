@@ -22,14 +22,14 @@ const geistMono = Geist_Mono({
 const SITE_URL = 'https://indie-game-hubpbd2350.vercel.app';
 const SITE_NAME = '暇つぶしブラウザゲーム';
 const SITE_DESCRIPTION =
-  '日本の個人・小規模チームが制作した無料ブラウザゲームを集めた発見サイト。スマホでも遊べる暇つぶしゲームをジャンル別・新着・人気から探せます。';
+  'ゲーム 無料で遊べる個人制作ブラウザゲーム集。日本の個人・小規模チームが制作した無料ブラウザゲームを、スマホでも遊べる暇つぶしゲームとしてジャンル別・新着・人気から探せます。';
 
 const ADSENSE_ID = 'ca-pub-2755003001050079';
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
-    default: '暇つぶしブラウザゲーム｜無料で遊べる個人制作ゲーム集',
+    default: '暇つぶしブラウザゲーム｜ゲーム 無料で遊べる個人制作ゲーム集',
     template: '%s｜暇つぶしブラウザゲーム',
   },
   description: SITE_DESCRIPTION,
@@ -43,12 +43,12 @@ export const metadata: Metadata = {
     siteName: SITE_NAME,
     locale: 'ja_JP',
     url: '/',
-    title: '暇つぶしブラウザゲーム｜無料で遊べる個人制作ゲーム集',
+    title: '暇つぶしブラウザゲーム｜ゲーム 無料で遊べる個人制作ゲーム集',
     description: SITE_DESCRIPTION,
   },
   twitter: {
     card: 'summary',
-    title: '暇つぶしブラウザゲーム｜無料で遊べる個人制作ゲーム集',
+    title: '暇つぶしブラウザゲーム｜ゲーム 無料で遊べる個人制作ゲーム集',
     description: SITE_DESCRIPTION,
   },
 };

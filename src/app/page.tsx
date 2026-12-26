@@ -33,7 +33,7 @@ export default function Home() {
         <div className="absolute -bottom-16 -left-8 h-56 w-56 rounded-full bg-black/10" />
         <div className="relative z-10 max-w-4xl mx-auto">
           <h1 className="text-3xl md:text-4xl lg:text-5xl font-bold leading-tight mb-6 [text-wrap:balance]">
-            暇つぶしにぴったりな無料ブラウザゲーム集
+            ゲーム 無料で遊べる！暇つぶしブラウザゲーム集
           </h1>
           <p className="text-lg md:text-xl text-indigo-100 mb-8 max-w-xl">
             まだ知らない、おもしろいゲームに出会おう。
