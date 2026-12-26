@@ -23,8 +23,8 @@ export function GameCard({ game, variant = 'default' }: GameCardProps) {
       className={cn(
         'group block',
         isFeatured
-          ? 'bg-white rounded-xl border border-gray-200 overflow-hidden hover:border-indigo-300 hover:shadow-lg transition-all'
-          : 'bg-white rounded-lg border border-gray-200 overflow-hidden hover:shadow-md transition-all'
+          ? 'bg-white rounded-2xl border border-gray-200 overflow-hidden shadow-sm hover:border-indigo-300 hover:shadow-lg transition-all'
+          : 'bg-white rounded-2xl border border-gray-200 overflow-hidden shadow-sm hover:shadow-md transition-all'
       )}
     >
       <div className="relative aspect-video w-full bg-gray-100 overflow-hidden">

@@ -51,7 +51,7 @@ export function GameTile({
     if (variant === 'detail') {
       return (
         <div
-          className="relative aspect-video w-full overflow-hidden rounded-xl"
+          className="relative aspect-video w-full overflow-hidden rounded-2xl"
           style={{ background: gradientFor(game.genre) }}
         >
           {/* eslint-disable-next-line @next/next/no-img-element -- external official images */}
@@ -79,7 +79,7 @@ export function GameTile({
   if (variant === 'detail') {
     return (
       <div
-        className="relative flex aspect-video w-full items-center justify-center overflow-hidden rounded-xl text-white"
+        className="relative flex aspect-video w-full items-center justify-center overflow-hidden rounded-2xl text-white"
         style={{ background: gradientFor(game.genre) }}
         role="img"
         aria-label={game.title}

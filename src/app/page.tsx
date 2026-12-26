@@ -27,7 +27,7 @@ export default function Home() {
     <div className="space-y-12">
       <WelcomeGacha games={publicGames} />
       {/* メインビジュアル */}
-      <section className="relative overflow-hidden rounded-3xl bg-gradient-to-br from-indigo-600 via-violet-600 to-pink-500 text-white p-8 md:p-16">
+      <section className="relative overflow-hidden rounded-[20px] bg-gradient-to-br from-indigo-600 via-violet-600 to-pink-500 text-white p-8 md:p-16 shadow-sm">
         <div className="absolute inset-0 opacity-20 bg-[url('https://images.unsplash.com/photo-1542751371-adc38448a05e?w=1920&q=80')] bg-cover bg-center" />
         <div className="absolute -right-10 -top-10 h-48 w-48 rounded-full bg-white/10" />
         <div className="absolute -bottom-16 -left-8 h-56 w-56 rounded-full bg-black/10" />
@@ -127,7 +127,7 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="relative overflow-hidden rounded-3xl bg-gradient-to-r from-amber-400 via-orange-400 to-pink-500 p-6 text-white md:p-8">
+      <section className="relative overflow-hidden rounded-[20px] bg-gradient-to-r from-amber-400 via-orange-400 to-pink-500 p-6 text-white md:p-8 shadow-sm">
         <div className="absolute -right-8 -top-8 h-32 w-32 rounded-full bg-white/20" />
         <div className="absolute -bottom-10 -left-4 h-36 w-36 rounded-full bg-black/10" />
         <div className="absolute right-4 top-2 hidden w-24 opacity-90 lg:block" aria-hidden="true">
