@@ -3083,7 +3083,7 @@
       "title": "タピオカだけ残る",
       "slug": "tapioca-dake",
       "description": "タピオカを残さず飲み切る",
-      "detail_description": "",
+      "detail_description": "タピオカだけ残るゲームです。\n\n## 制作者情報\n制作者：fukurahagi（@fukurahagi_ai）",
       "developer": "fukurahagi（@fukurahagi_ai）",
       "developer_x": "@fukurahagi_ai",
       "developer_website": "",
@@ -9707,6 +9707,821 @@
       "related_games": [],
       "youtube_shorts": [
         "hGCa7E03BZ8"
+      ]
+    },
+    {
+      "id": "326",
+      "title": "斬れぬ赤こんにゃく",
+      "slug": "kirenu-aka-konnyaku",
+      "description": "ぷるんぷるんの赤こんにゃくがどうしても斬れない。斬れるまで何秒かかる？",
+      "detail_description": "斬れぬ赤こんにゃくは、ぷるんぷるんの赤こんにゃくがどうしても斬れない。斬れるまで何秒かかる？\n\n## ゲームの内容\nぷるんぷるんの赤こんにゃくがどうしても斬れない。斬れるまで何秒かかる？\n\n## おすすめポイント\n- ブラウザでそのまま遊べます\n- マウス / タッチで操作します\n\n## 操作方法\nマウス / タッチで操作します。\n\n## 制作者情報\n制作者：@ten_10_game",
+      "developer": "@ten_10_game",
+      "developer_x": "@ten_10_game",
+      "developer_website": "",
+      "official_url": "https://ten-webworkus.github.io/kirenu-aka-konnyaku/",
+      "x_url": "https://x.com/ten_10_game",
+      "x_post_url": "https://x.com/ten_10_game/status/2136691603469418853",
+      "thumbnail_url": "/games/kirenu-aka-konnyaku.jpg",
+      "platform": [
+        "PC",
+        "スマートフォン"
+      ],
+      "player_count": "1人",
+      "price_type": "無料",
+      "language": [
+        "日本語"
+      ],
+      "controls": "マウス / タッチ",
+      "genre": "アクション",
+      "is_featured": false,
+      "is_new": true,
+      "published_at": "2026-12-27T00:00:00Z",
+      "related_games": []
+    },
+    {
+      "id": "327",
+      "title": "130人目のけん玉",
+      "slug": "hyakusanjuninme-kendama",
+      "description": "129人が成功したあと、自分の番が来る一人称視点のけん玉ゲーム",
+      "detail_description": "130人目のけん玉は、129人が成功したあと、自分の番が来る一人称視点のけん玉ゲーム\n\n## ゲームの内容\n129人が成功したあと、自分の番が来る一人称視点のけん玉ゲーム\n\n## おすすめポイント\n- ブラウザでそのまま遊べます\n- マウス / タッチで操作します\n\n## 操作方法\nマウス / タッチで操作します。\n\n## 制作者情報\n制作者：@TenTenBoh",
+      "developer": "@TenTenBoh",
+      "developer_x": "@TenTenBoh",
+      "developer_website": "",
+      "official_url": "https://tentenboh.itch.io/hyakusanjuninme",
+      "x_url": "https://x.com/TenTenBoh",
+      "x_post_url": "https://x.com/TenTenBoh/status/2136739232857342328",
+      "thumbnail_url": "",
+      "platform": [
+        "PC",
+        "スマートフォン"
+      ],
+      "player_count": "1人",
+      "price_type": "無料",
+      "language": [
+        "日本語"
+      ],
+      "controls": "マウス / タッチ",
+      "genre": "アクション",
+      "is_featured": false,
+      "is_new": true,
+      "published_at": "2026-12-27T00:00:00Z",
+      "related_games": []
+    },
+    {
+      "id": "328",
+      "title": "絶叫授業 / SCREAM CLASS",
+      "slug": "zekkyo-jugyo",
+      "description": "しーんとした授業中に思いっきり叫ぶ3Dゲーム",
+      "detail_description": "絶叫授業 / SCREAM CLASSは、しーんとした授業中に思いっきり叫ぶ3Dゲーム\n\n## ゲームの内容\nしーんとした授業中に思いっきり叫ぶ3Dゲーム\n\n## おすすめポイント\n- ブラウザでそのまま遊べます\n- マウス / タッチで操作します\n\n## 操作方法\nマウス / タッチで操作します。\n\n## 制作者情報\n制作者：@nazotoki_cafe",
+      "developer": "@nazotoki_cafe",
+      "developer_x": "@nazotoki_cafe",
+      "developer_website": "",
+      "official_url": "https://games.escape-safari.com/classroom-shout/",
+      "x_url": "https://x.com/nazotoki_cafe",
+      "x_post_url": "https://x.com/nazotoki_cafe/status/2136311021216403563",
+      "thumbnail_url": "",
+      "platform": [
+        "PC",
+        "スマートフォン"
+      ],
+      "player_count": "1人",
+      "price_type": "無料",
+      "language": [
+        "日本語"
+      ],
+      "controls": "マウス / タッチ",
+      "genre": "ネタ・バカゲー",
+      "is_featured": false,
+      "is_new": true,
+      "published_at": "2026-12-27T00:00:00Z",
+      "related_games": []
+    },
+    {
+      "id": "329",
+      "title": "突貫レール工事",
+      "slug": "tokkan-rail",
+      "description": "電車が来る前にレールを敷くゲーム",
+      "detail_description": "突貫レール工事は、電車が来る前にレールを敷くゲーム\n\n## ゲームの内容\n電車が来る前にレールを敷くゲーム\n\n## おすすめポイント\n- ブラウザでそのまま遊べます\n- マウス / タッチで操作します\n\n## 操作方法\nマウス / タッチで操作します。\n\n## 制作者情報\n制作者：@Switch_Yuuta",
+      "developer": "@Switch_Yuuta",
+      "developer_x": "@Switch_Yuuta",
+      "developer_website": "",
+      "official_url": "https://switchyuuta.com/games/kata-rail/",
+      "x_url": "https://x.com/Switch_Yuuta",
+      "x_post_url": "https://x.com/Switch_Yuuta/status/2136385897369317697",
+      "thumbnail_url": "",
+      "platform": [
+        "PC",
+        "スマートフォン"
+      ],
+      "player_count": "1人",
+      "price_type": "無料",
+      "language": [
+        "日本語"
+      ],
+      "controls": "マウス / タッチ",
+      "genre": "アクション",
+      "is_featured": false,
+      "is_new": true,
+      "published_at": "2026-12-27T00:00:00Z",
+      "related_games": []
+    },
+    {
+      "id": "330",
+      "title": "100人麻雀",
+      "slug": "hyaku-nin-mahjong",
+      "description": "100人がひとつの山から同時に打つ麻雀。鳴きもロンも早い者勝ち、ダブルアップで10倍",
+      "detail_description": "100人麻雀は、100人がひとつの山から同時に打つ麻雀。鳴きもロンも早い者勝ち、ダブルアップで10倍。\n\n## ゲームの内容\n100人がひとつの山から同時に打つ麻雀。鳴きもロンも早い者勝ち、ダブルアップで10倍。\n\n## おすすめポイント\n- ブラウザでそのまま遊べます\n- マウス / タッチで操作します\n\n## 操作方法\nマウス / タッチで操作します。\n\n## 制作者情報\n制作者：@ushiro_noko",
+      "developer": "@ushiro_noko",
+      "developer_x": "@ushiro_noko",
+      "developer_website": "",
+      "official_url": "https://hyakujaku.ushironoko.work/",
+      "x_url": "https://x.com/ushiro_noko",
+      "x_post_url": "https://x.com/ushiro_noko/status/2136682995168034971",
+      "thumbnail_url": "",
+      "platform": [
+        "PC",
+        "スマートフォン"
+      ],
+      "player_count": "1人",
+      "price_type": "無料",
+      "language": [
+        "日本語"
+      ],
+      "controls": "マウス / タッチ",
+      "genre": "ボード・カード",
+      "is_featured": false,
+      "is_new": true,
+      "published_at": "2026-12-27T00:00:00Z",
+      "related_games": []
+    },
+    {
+      "id": "331",
+      "title": "パリパリスクイーズ",
+      "slug": "paripari-squeeze",
+      "description": "ロウの殻をパリパリ割って、中のやわらかい粘土をつぶすスクイーズゲーム。全14種類",
+      "detail_description": "パリパリスクイーズは、ロウの殻をパリパリ割って、中のやわらかい粘土をつぶすスクイーズゲーム。全14種類。\n\n## ゲームの内容\nロウの殻をパリパリ割って、中のやわらかい粘土をつぶすスクイーズゲーム。全14種類。\n\n## おすすめポイント\n- ブラウザでそのまま遊べます\n- マウス / タッチで操作します\n\n## 操作方法\nマウス / タッチで操作します。\n\n## 制作者情報\n制作者：@haku8023",
+      "developer": "@haku8023",
+      "developer_x": "@haku8023",
+      "developer_website": "",
+      "official_url": "https://madebyhaku.com/games/nienie/",
+      "x_url": "https://x.com/haku8023",
+      "x_post_url": "https://x.com/haku8023/status/2136790003644870877",
+      "thumbnail_url": "",
+      "platform": [
+        "PC",
+        "スマートフォン"
+      ],
+      "player_count": "1人",
+      "price_type": "無料",
+      "language": [
+        "日本語"
+      ],
+      "controls": "マウス / タッチ",
+      "genre": "シミュレーション",
+      "is_featured": false,
+      "is_new": true,
+      "published_at": "2026-12-27T00:00:00Z",
+      "related_games": []
+    },
+    {
+      "id": "332",
+      "title": "除夜の鐘、あと一回。",
+      "slug": "joya-no-kane",
+      "description": "除夜の鐘はもう107回。綱を左右に振って、ぴったり108回で止められるか挑む3D物理ゲーム",
+      "detail_description": "除夜の鐘、あと一回。は、除夜の鐘はもう107回。綱を左右に振って、ぴったり108回で止められるか挑む3D物理ゲーム\n\n## ゲームの内容\n除夜の鐘はもう107回。綱を左右に振って、ぴったり108回で止められるか挑む3D物理ゲーム\n\n## おすすめポイント\n- ブラウザでそのまま遊べます\n- マウス / タッチで操作します\n\n## 操作方法\nマウス / タッチで操作します。\n\n## 制作者情報\n制作者：@ideal_mono",
+      "developer": "@ideal_mono",
+      "developer_x": "@ideal_mono",
+      "developer_website": "",
+      "official_url": "https://joya-just-once.idealpc004.workers.dev/",
+      "x_url": "https://x.com/ideal_mono",
+      "x_post_url": "https://x.com/ideal_mono/status/2136701388365414790",
+      "thumbnail_url": "",
+      "platform": [
+        "PC",
+        "スマートフォン"
+      ],
+      "player_count": "1人",
+      "price_type": "無料",
+      "language": [
+        "日本語"
+      ],
+      "controls": "マウス / タッチ",
+      "genre": "アクション",
+      "is_featured": false,
+      "is_new": true,
+      "published_at": "2026-12-27T00:00:00Z",
+      "related_games": []
+    },
+    {
+      "id": "333",
+      "title": "身を削って子供にプレゼントを運ぶサンタさんのゲーム",
+      "slug": "santa-okapp",
+      "description": "身を削って子供にプレゼントを運ぶサンタさんのゲーム",
+      "detail_description": "身を削って子供にプレゼントを運ぶサンタさんのゲームは、身を削って子供にプレゼントを運ぶサンタさんのゲーム\n\n## ゲームの内容\n身を削って子供にプレゼントを運ぶサンタさんのゲーム\n\n## おすすめポイント\n- ブラウザでそのまま遊べます\n- マウス / タッチで操作します\n\n## 操作方法\nマウス / タッチで操作します。\n\n## 制作者情報\n制作者：@love_story_1187",
+      "developer": "@love_story_1187",
+      "developer_x": "@love_story_1187",
+      "developer_website": "",
+      "official_url": "https://santa.okappgames.com/",
+      "x_url": "https://x.com/love_story_1187",
+      "x_post_url": "https://x.com/love_story_1187/status/2136457920988717430",
+      "thumbnail_url": "",
+      "platform": [
+        "PC",
+        "スマートフォン"
+      ],
+      "player_count": "1人",
+      "price_type": "無料",
+      "language": [
+        "日本語"
+      ],
+      "controls": "マウス / タッチ",
+      "genre": "その他",
+      "is_featured": false,
+      "is_new": true,
+      "published_at": "2026-12-27T00:00:00Z",
+      "related_games": []
+    },
+    {
+      "id": "334",
+      "title": "開眼",
+      "slug": "kaigan",
+      "description": "まぶたの線2本だけ。描いた眼を十の項目で鑑定して特殊能力に目覚めさせる。能力は1200種以上",
+      "detail_description": "開眼は、まぶたの線2本だけ。描いた眼を十の項目で鑑定して特殊能力に目覚めさせる。能力は1200種以上。\n\n## ゲームの内容\nまぶたの線2本だけ。描いた眼を十の項目で鑑定して特殊能力に目覚めさせる。能力は1200種以上。\n\n## おすすめポイント\n- ブラウザでそのまま遊べます\n- マウス / タッチで操作します\n\n## 操作方法\nマウス / タッチで操作します。\n\n## 制作者情報\n制作者：@red_freegames",
+      "developer": "@red_freegames",
+      "developer_x": "@red_freegames",
+      "developer_website": "",
+      "official_url": "https://red-freegames.github.io/kaigan/",
+      "x_url": "https://x.com/red_freegames",
+      "x_post_url": "https://x.com/red_freegames/status/2136703560289001935",
+      "thumbnail_url": "",
+      "platform": [
+        "PC",
+        "スマートフォン"
+      ],
+      "player_count": "1人",
+      "price_type": "無料",
+      "language": [
+        "日本語"
+      ],
+      "controls": "マウス / タッチ",
+      "genre": "謎解き",
+      "is_featured": false,
+      "is_new": true,
+      "published_at": "2026-12-27T00:00:00Z",
+      "related_games": []
+    },
+    {
+      "id": "335",
+      "title": "串を発射して串焼きを作るゲーム",
+      "slug": "kushi-sniper",
+      "description": "串を発射して串焼きを作るミニゲーム",
+      "detail_description": "串を発射して串焼きを作るゲームは、串を発射して串焼きを作るミニゲーム\n\n## ゲームの内容\n串を発射して串焼きを作るミニゲーム\n\n## おすすめポイント\n- ブラウザでそのまま遊べます\n- マウス / タッチで操作します\n\n## 操作方法\nマウス / タッチで操作します。\n\n## 制作者情報\n制作者：@o_ooo763",
+      "developer": "@o_ooo763",
+      "developer_x": "@o_ooo763",
+      "developer_website": "",
+      "official_url": "https://game-center-o.pages.dev/games/kushi-sniper/",
+      "x_url": "https://x.com/o_ooo763",
+      "x_post_url": "https://x.com/o_ooo763/status/2136756644822524141",
+      "thumbnail_url": "",
+      "platform": [
+        "PC",
+        "スマートフォン"
+      ],
+      "player_count": "1人",
+      "price_type": "無料",
+      "language": [
+        "日本語"
+      ],
+      "controls": "マウス / タッチ",
+      "genre": "アクション",
+      "is_featured": false,
+      "is_new": true,
+      "published_at": "2026-12-27T00:00:00Z",
+      "related_games": []
+    },
+    {
+      "id": "336",
+      "title": "取り分け番長",
+      "slug": "toriwake-bancho",
+      "description": "居酒屋の4品を目分量で取り分けるゲーム。3〜7人の卓で、みんなを満足させられる？",
+      "detail_description": "取り分け番長は、居酒屋の4品を目分量で取り分けるゲーム。3〜7人の卓で、みんなを満足させられる？\n\n## ゲームの内容\n居酒屋の4品を目分量で取り分けるゲーム。3〜7人の卓で、みんなを満足させられる？\n\n## おすすめポイント\n- ブラウザでそのまま遊べます\n- マウス / タッチで操作します\n\n## 操作方法\nマウス / タッチで操作します。\n\n## 制作者情報\n制作者：@Bobo__Lab",
+      "developer": "@Bobo__Lab",
+      "developer_x": "@Bobo__Lab",
+      "developer_website": "",
+      "official_url": "https://games.bobo-lab.com/toriwake-bancho/",
+      "x_url": "https://x.com/Bobo__Lab",
+      "x_post_url": "https://x.com/Bobo__Lab/status/2136753239592710377",
+      "thumbnail_url": "",
+      "platform": [
+        "PC",
+        "スマートフォン"
+      ],
+      "player_count": "1人",
+      "price_type": "無料",
+      "language": [
+        "日本語"
+      ],
+      "controls": "マウス / タッチ",
+      "genre": "シミュレーション",
+      "is_featured": false,
+      "is_new": true,
+      "published_at": "2026-12-27T00:00:00Z",
+      "related_games": []
+    },
+    {
+      "id": "337",
+      "title": "マシンキャッチ",
+      "slug": "machine-catch",
+      "description": "走ってくるミニ四駆のレーンを読んで、手で受け止める練習ゲーム",
+      "detail_description": "マシンキャッチは、走ってくるミニ四駆のレーンを読んで、手で受け止める練習ゲーム\n\n## ゲームの内容\n走ってくるミニ四駆のレーンを読んで、手で受け止める練習ゲーム\n\n## おすすめポイント\n- ブラウザでそのまま遊べます\n- マウス / タッチで操作します\n\n## 操作方法\nマウス / タッチで操作します。\n\n## 制作者情報\n制作者：@NOIR_mini4wd",
+      "developer": "@NOIR_mini4wd",
+      "developer_x": "@NOIR_mini4wd",
+      "developer_website": "",
+      "official_url": "https://noir-racinglab.com/pitmetry/machine-catch.html",
+      "x_url": "https://x.com/NOIR_mini4wd",
+      "x_post_url": "https://x.com/NOIR_mini4wd/status/2136394018464616731",
+      "thumbnail_url": "",
+      "platform": [
+        "PC",
+        "スマートフォン"
+      ],
+      "player_count": "1人",
+      "price_type": "無料",
+      "language": [
+        "日本語"
+      ],
+      "controls": "マウス / タッチ",
+      "genre": "アクション",
+      "is_featured": false,
+      "is_new": true,
+      "published_at": "2026-12-27T00:00:00Z",
+      "related_games": []
+    },
+    {
+      "id": "338",
+      "title": "回転寿司で絶望",
+      "slug": "kaiten-sushi-zetsubo",
+      "description": "速すぎる回転寿司から皿をとる。ただし金色の皿だけは、とってはいけない",
+      "detail_description": "回転寿司で絶望は、速すぎる回転寿司から皿をとる。ただし金色の皿だけは、とってはいけない。\n\n## ゲームの内容\n速すぎる回転寿司から皿をとる。ただし金色の皿だけは、とってはいけない。\n\n## おすすめポイント\n- ブラウザでそのまま遊べます\n- マウス / タッチで操作します\n\n## 操作方法\nマウス / タッチで操作します。\n\n## 制作者情報\n制作者：@arawifumi",
+      "developer": "@arawifumi",
+      "developer_x": "@arawifumi",
+      "developer_website": "",
+      "official_url": "https://www.soccerpicks.jp/wp-content/sushi-hayasugiru/sushi-hayasugiru-v011.html",
+      "x_url": "https://x.com/arawifumi",
+      "x_post_url": "https://x.com/arawifumi/status/2136748873380978803",
+      "thumbnail_url": "",
+      "platform": [
+        "PC",
+        "スマートフォン"
+      ],
+      "player_count": "1人",
+      "price_type": "無料",
+      "language": [
+        "日本語"
+      ],
+      "controls": "マウス / タッチ",
+      "genre": "アクション",
+      "is_featured": false,
+      "is_new": true,
+      "published_at": "2026-12-27T00:00:00Z",
+      "related_games": []
+    },
+    {
+      "id": "339",
+      "title": "ひざコンコン",
+      "slug": "hiza-konkon",
+      "description": "画面に出るものに反応する反射神経測定ゲーム。膝をコンコンと叩く反応速度を数値化します",
+      "detail_description": "ひざコンコンは、画面に出るものに反応する反射神経測定ゲーム。膝をコンコンと叩く反応速度を数値化します。\n\n## ゲームの内容\n画面に出るものに反応する反射神経測定ゲーム。膝をコンコンと叩く反応速度を数値化します。\n\n## おすすめポイント\n- ブラウザでそのまま遊べます\n- マウス / タッチで操作します\n\n## 操作方法\nマウス / タッチで操作します。\n\n## 制作者情報\n制作者：@nrntshhh",
+      "developer": "@nrntshhh",
+      "developer_x": "@nrntshhh",
+      "developer_website": "",
+      "official_url": "https://aipicworld.com/games/hiza/",
+      "x_url": "https://x.com/nrntshhh",
+      "x_post_url": "https://x.com/nrntshhh/status/2136472435977507077",
+      "thumbnail_url": "",
+      "platform": [
+        "PC",
+        "スマートフォン"
+      ],
+      "player_count": "1人",
+      "price_type": "無料",
+      "language": [
+        "日本語"
+      ],
+      "controls": "マウス / タッチ",
+      "genre": "アクション",
+      "is_featured": false,
+      "is_new": true,
+      "published_at": "2026-12-27T00:00:00Z",
+      "related_games": []
+    },
+    {
+      "id": "340",
+      "title": "DARK SORT 3.0",
+      "slug": "dark-sort",
+      "description": "本物と偽物を一瞬で仕分ける反射・判断系ミニゲーム",
+      "detail_description": "DARK SORT 3.0は、本物と偽物を一瞬で仕分ける反射・判断系ミニゲーム\n\n## ゲームの内容\n本物と偽物を一瞬で仕分ける反射・判断系ミニゲーム\n\n## おすすめポイント\n- ブラウザでそのまま遊べます\n- マウス / タッチで操作します\n\n## 操作方法\nマウス / タッチで操作します。\n\n## 制作者情報\n制作者：@kintore114ooooo",
+      "developer": "@kintore114ooooo",
+      "developer_x": "@kintore114ooooo",
+      "developer_website": "",
+      "official_url": "https://dark-sort-violet-8274.flutteringoak256.chatgpt.site",
+      "x_url": "https://x.com/kintore114ooooo",
+      "x_post_url": "https://x.com/kintore114ooooo/status/2136406680577687858",
+      "thumbnail_url": "",
+      "platform": [
+        "PC",
+        "スマートフォン"
+      ],
+      "player_count": "1人",
+      "price_type": "無料",
+      "language": [
+        "日本語"
+      ],
+      "controls": "マウス / タッチ",
+      "genre": "アクション",
+      "is_featured": false,
+      "is_new": true,
+      "published_at": "2026-12-27T00:00:00Z",
+      "related_games": []
+    },
+    {
+      "id": "341",
+      "title": "APEXレジェンド適性診断",
+      "slug": "apex-shindan",
+      "description": "日常の質問38問からランダム10問に答えるだけで、あなたに合うAPEXレジェンドを診断します。全28レジェンド対応",
+      "detail_description": "APEXレジェンド適性診断は、日常の質問38問からランダム10問に答えるだけで、あなたに合うAPEXレジェンドを診断します。全28レジェンド対応。\n\n## ゲームの内容\n日常の質問38問からランダム10問に答えるだけで、あなたに合うAPEXレジェンドを診断します。全28レジェンド対応。\n\n## おすすめポイント\n- ブラウザでそのまま遊べます\n- マウス / タッチで操作します\n\n## 操作方法\nマウス / タッチで操作します。\n\n## 制作者情報\n制作者：@ManaLab_jp",
+      "developer": "@ManaLab_jp",
+      "developer_x": "@ManaLab_jp",
+      "developer_website": "",
+      "official_url": "https://manalab-jp.github.io/manalab-site/apex-shindan.html",
+      "x_url": "https://x.com/ManaLab_jp",
+      "x_post_url": "https://x.com/ManaLab_jp/status/2136495767036825920",
+      "thumbnail_url": "",
+      "platform": [
+        "PC",
+        "スマートフォン"
+      ],
+      "player_count": "1人",
+      "price_type": "無料",
+      "language": [
+        "日本語"
+      ],
+      "controls": "マウス / タッチ",
+      "genre": "謎解き",
+      "is_featured": false,
+      "is_new": true,
+      "published_at": "2026-12-27T00:00:00Z",
+      "related_games": []
+    },
+    {
+      "id": "342",
+      "title": "Overwatch ヒーロー適性診断",
+      "slug": "ow-shindan",
+      "description": "日常の質問から、あなたに合うOverwatchヒーローを診断します。全55ヒーロー対応",
+      "detail_description": "Overwatch ヒーロー適性診断は、日常の質問から、あなたに合うOverwatchヒーローを診断します。全55ヒーロー対応。\n\n## ゲームの内容\n日常の質問から、あなたに合うOverwatchヒーローを診断します。全55ヒーロー対応。\n\n## おすすめポイント\n- ブラウザでそのまま遊べます\n- マウス / タッチで操作します\n\n## 操作方法\nマウス / タッチで操作します。\n\n## 制作者情報\n制作者：@ManaLab_jp",
+      "developer": "@ManaLab_jp",
+      "developer_x": "@ManaLab_jp",
+      "developer_website": "",
+      "official_url": "https://manalab-jp.github.io/manalab-site/ow-shindan.html",
+      "x_url": "https://x.com/ManaLab_jp",
+      "x_post_url": "https://x.com/ManaLab_jp/status/2136295871209939426",
+      "thumbnail_url": "",
+      "platform": [
+        "PC",
+        "スマートフォン"
+      ],
+      "player_count": "1人",
+      "price_type": "無料",
+      "language": [
+        "日本語"
+      ],
+      "controls": "マウス / タッチ",
+      "genre": "謎解き",
+      "is_featured": false,
+      "is_new": true,
+      "published_at": "2026-12-27T00:00:00Z",
+      "related_games": []
+    },
+    {
+      "id": "343",
+      "title": "寝たふり",
+      "slug": "netafuri",
+      "description": "布団の中で寝たふりを続ける短編ゲーム",
+      "detail_description": "寝たふりは、布団の中で寝たふりを続ける短編ゲーム\n\n## ゲームの内容\n布団の中で寝たふりを続ける短編ゲーム\n\n## おすすめポイント\n- ブラウザでそのまま遊べます\n- マウス / タッチで操作します\n\n## 操作方法\nマウス / タッチで操作します。\n\n## 制作者情報\n制作者：@Pinopino503",
+      "developer": "@Pinopino503",
+      "developer_x": "@Pinopino503",
+      "developer_website": "",
+      "official_url": "https://ymapps.app/games/netafuri?lang=ja",
+      "x_url": "https://x.com/Pinopino503",
+      "x_post_url": "https://x.com/Pinopino503/status/2136492597824909347",
+      "thumbnail_url": "",
+      "platform": [
+        "PC",
+        "スマートフォン"
+      ],
+      "player_count": "1人",
+      "price_type": "無料",
+      "language": [
+        "日本語"
+      ],
+      "controls": "マウス / タッチ",
+      "genre": "その他",
+      "is_featured": false,
+      "is_new": true,
+      "published_at": "2026-12-27T00:00:00Z",
+      "related_games": []
+    },
+    {
+      "id": "344",
+      "title": "ラーメンキラー",
+      "slug": "ramen-killer",
+      "description": "ラーメン屋台で客をさばく作業シミュレーションゲーム",
+      "detail_description": "ラーメンキラーは、ラーメン屋台で客をさばく作業シミュレーションゲーム\n\n## ゲームの内容\nラーメン屋台で客をさばく作業シミュレーションゲーム\n\n## おすすめポイント\n- ブラウザでそのまま遊べます\n- マウス / タッチで操作します\n\n## 操作方法\nマウス / タッチで操作します。\n\n## 制作者情報\n制作者：@SloppyGamez",
+      "developer": "@SloppyGamez",
+      "developer_x": "@SloppyGamez",
+      "developer_website": "",
+      "official_url": "https://ramenkira.sloppygamez.com/",
+      "x_url": "https://x.com/SloppyGamez",
+      "x_post_url": "https://x.com/SloppyGamez/status/2136416247411773566",
+      "thumbnail_url": "",
+      "platform": [
+        "PC",
+        "スマートフォン"
+      ],
+      "player_count": "1人",
+      "price_type": "無料",
+      "language": [
+        "日本語"
+      ],
+      "controls": "マウス / タッチ",
+      "genre": "シミュレーション",
+      "is_featured": false,
+      "is_new": true,
+      "published_at": "2026-12-27T00:00:00Z",
+      "related_games": []
+    },
+    {
+      "id": "345",
+      "title": "深夜配達",
+      "slug": "shinya-haitatsu",
+      "description": "23時から朝6時まで、扉の向こうの配達員を見極める短編ホラー",
+      "detail_description": "深夜配達は、23時から朝6時まで、扉の向こうの配達員を見極める短編ホラー。\n\n## ゲームの内容\n23時から朝6時まで、扉の向こうの配達員を見極める短編ホラー。\n\n## おすすめポイント\n- ブラウザでそのまま遊べます\n- マウス / タッチで操作します\n\n## 操作方法\nマウス / タッチで操作します。\n\n## 制作者情報\n制作者：@examine_AI",
+      "developer": "@examine_AI",
+      "developer_x": "@examine_AI",
+      "developer_website": "",
+      "official_url": "https://ai-game60.com/games/game0005_delivery/",
+      "x_url": "https://x.com/examine_AI",
+      "x_post_url": "https://x.com/examine_AI/status/2136794160011325843",
+      "thumbnail_url": "",
+      "platform": [
+        "PC",
+        "スマートフォン"
+      ],
+      "player_count": "1人",
+      "price_type": "無料",
+      "language": [
+        "日本語"
+      ],
+      "controls": "マウス / タッチ",
+      "genre": "ホラー",
+      "is_featured": false,
+      "is_new": true,
+      "published_at": "2026-12-27T00:00:00Z",
+      "related_games": []
+    },
+    {
+      "id": "346",
+      "title": "半額チキンでチキンレース",
+      "slug": "chicken-race",
+      "description": "チキンを観察し、キレる寸前まで値下げせよ。全5ENDのホラー寄りミニゲーム",
+      "detail_description": "半額チキンでチキンレースは、チキンを観察し、キレる寸前まで値下げせよ。全5ENDのホラー寄りミニゲーム\n\n## ゲームの内容\nチキンを観察し、キレる寸前まで値下げせよ。全5ENDのホラー寄りミニゲーム\n\n## おすすめポイント\n- ブラウザでそのまま遊べます\n- マウス / タッチで操作します\n\n## 操作方法\nマウス / タッチで操作します。\n\n## 制作者情報\n制作者：@dennou__",
+      "developer": "@dennou__",
+      "developer_x": "@dennou__",
+      "developer_website": "",
+      "official_url": "https://abyss-arcade-05.pages.dev/games/chicken-race/",
+      "x_url": "https://x.com/dennou__",
+      "x_post_url": "https://x.com/dennou__/status/2136796155929636930",
+      "thumbnail_url": "",
+      "platform": [
+        "PC",
+        "スマートフォン"
+      ],
+      "player_count": "1人",
+      "price_type": "無料",
+      "language": [
+        "日本語"
+      ],
+      "controls": "マウス / タッチ",
+      "genre": "ホラー",
+      "is_featured": false,
+      "is_new": true,
+      "published_at": "2026-12-27T00:00:00Z",
+      "related_games": []
+    },
+    {
+      "id": "347",
+      "title": "よるのホロウ館 さいごの一周",
+      "slug": "yoru-no-horoukan",
+      "description": "捕まるたび、となりに乗ってくる。閉園した遊園地の館を一周する洋風ホラーのシューティング",
+      "detail_description": "よるのホロウ館 さいごの一周は、捕まるたび、となりに乗ってくる。閉園した遊園地の館を一周する洋風ホラーのシューティング。\n\n## ゲームの内容\n捕まるたび、となりに乗ってくる。閉園した遊園地の館を一周する洋風ホラーのシューティング。\n\n## おすすめポイント\n- ブラウザでそのまま遊べます\n- マウス / タッチで操作します\n\n## 操作方法\nマウス / タッチで操作します。\n\n## 制作者情報\n制作者：@madoakari_app",
+      "developer": "@madoakari_app",
+      "developer_x": "@madoakari_app",
+      "developer_website": "",
+      "official_url": "https://shootinggame-pi.vercel.app/",
+      "x_url": "https://x.com/madoakari_app",
+      "x_post_url": "https://x.com/madoakari_app/status/2136748038026940629",
+      "thumbnail_url": "",
+      "platform": [
+        "PC",
+        "スマートフォン"
+      ],
+      "player_count": "1人",
+      "price_type": "無料",
+      "language": [
+        "日本語"
+      ],
+      "controls": "マウス / タッチ",
+      "genre": "シューティング",
+      "is_featured": false,
+      "is_new": true,
+      "published_at": "2026-12-27T00:00:00Z",
+      "related_games": []
+    },
+    {
+      "id": "348",
+      "title": "ナット削り",
+      "slug": "nut-kezuri",
+      "description": "押している間だけ火花が散る。ただのナットを、どこまで丸くて細い指輪にできる？",
+      "detail_description": "ナット削りは、押している間だけ火花が散る。ただのナットを、どこまで丸くて細い指輪にできる？\n\n## ゲームの内容\n押している間だけ火花が散る。ただのナットを、どこまで丸くて細い指輪にできる？\n\n## おすすめポイント\n- ブラウザでそのまま遊べます\n- マウス / タッチで操作します\n\n## 操作方法\nマウス / タッチで操作します。\n\n## 制作者情報\n制作者：N.K. Works（たけちか.NK）",
+      "developer": "N.K. Works（たけちか.NK）",
+      "developer_x": "@vyaPudzd1E54661",
+      "developer_website": "",
+      "official_url": "https://nkworks-games.com/nut-kezuri/",
+      "x_url": "https://x.com/vyaPudzd1E54661",
+      "x_post_url": "https://x.com/vyaPudzd1E54661/status/2136807109492879401",
+      "thumbnail_url": "",
+      "platform": [
+        "PC",
+        "スマートフォン"
+      ],
+      "player_count": "1人",
+      "price_type": "無料",
+      "language": [
+        "日本語"
+      ],
+      "controls": "マウス / タッチ",
+      "genre": "シミュレーション",
+      "is_featured": false,
+      "is_new": true,
+      "published_at": "2026-12-27T00:00:00Z",
+      "related_games": []
+    },
+    {
+      "id": "349",
+      "title": "あなたの実家の太さ、はかります",
+      "slug": "jikken-futoshi",
+      "description": "育った家のことを10問聞いて、実家の太さを10〜100の数字で出します",
+      "detail_description": "あなたの実家の太さ、はかりますは、育った家のことを10問聞いて、実家の太さを10〜100の数字で出します。\n\n## ゲームの内容\n育った家のことを10問聞いて、実家の太さを10〜100の数字で出します。\n\n## おすすめポイント\n- ブラウザでそのまま遊べます\n- マウス / タッチで操作します\n\n## 操作方法\nマウス / タッチで操作します。\n\n## 制作者情報\n制作者：だいたい研究所（@daitai_lab）",
+      "developer": "だいたい研究所（@daitai_lab）",
+      "developer_x": "@daitai_lab",
+      "developer_website": "",
+      "official_url": "https://nasubi-no-oniwa.com/daitai/jikka/?1",
+      "x_url": "https://x.com/daitai_lab",
+      "x_post_url": "https://x.com/daitai_lab/status/2136802781503836415",
+      "thumbnail_url": "",
+      "platform": [
+        "PC",
+        "スマートフォン"
+      ],
+      "player_count": "1人",
+      "price_type": "無料",
+      "language": [
+        "日本語"
+      ],
+      "controls": "マウス / タッチ",
+      "genre": "謎解き",
+      "is_featured": false,
+      "is_new": true,
+      "published_at": "2026-12-27T00:00:00Z",
+      "related_games": []
+    },
+    {
+      "id": "350",
+      "title": "「結婚は？」を打ち返すだけ",
+      "slug": "kekkon-uchikaeshi",
+      "description": "親戚の「結婚は？」を羽子板で打ち返すと、言った本人の秘密がバレます",
+      "detail_description": "「結婚は？」を打ち返すだけは、親戚の「結婚は？」を羽子板で打ち返すと、言った本人の秘密がバレます。\n\n## ゲームの内容\n親戚の「結婚は？」を羽子板で打ち返すと、言った本人の秘密がバレます。\n\n## おすすめポイント\n- ブラウザでそのまま遊べます\n- マウス / タッチで操作します\n\n## 操作方法\nマウス / タッチで操作します。\n\n## 制作者情報\n制作者：@topo_sys",
+      "developer": "@topo_sys",
+      "developer_x": "@topo_sys",
+      "developer_website": "",
+      "official_url": "https://topo-tools.pages.dev/hagoita/",
+      "x_url": "https://x.com/topo_sys",
+      "x_post_url": "https://x.com/topo_sys/status/2136871409523830835",
+      "thumbnail_url": "",
+      "platform": [
+        "PC",
+        "スマートフォン"
+      ],
+      "player_count": "1人",
+      "price_type": "無料",
+      "language": [
+        "日本語"
+      ],
+      "controls": "マウス / タッチ",
+      "genre": "アクション",
+      "is_featured": false,
+      "is_new": true,
+      "published_at": "2026-12-27T00:00:00Z",
+      "related_games": []
+    },
+    {
+      "id": "351",
+      "title": "国会でこっそり居眠り",
+      "slug": "kokkai-nemuri",
+      "description": "国会でこっそり居眠りするミニゲーム",
+      "detail_description": "国会でこっそり居眠りは、国会でこっそり居眠りするミニゲーム\n\n## ゲームの内容\n国会でこっそり居眠りするミニゲーム\n\n## おすすめポイント\n- ブラウザでそのまま遊べます\n- マウス / タッチで操作します\n\n## 操作方法\nマウス / タッチで操作します。\n\n## 制作者情報\n制作者：@tennto_2525",
+      "developer": "@tennto_2525",
+      "developer_x": "@tennto_2525",
+      "developer_website": "",
+      "official_url": "https://parliament-nap.pages.dev/",
+      "x_url": "https://x.com/tennto_2525",
+      "x_post_url": "https://x.com/tennto_2525/status/2136786483268956456",
+      "thumbnail_url": "",
+      "platform": [
+        "PC",
+        "スマートフォン"
+      ],
+      "player_count": "1人",
+      "price_type": "無料",
+      "language": [
+        "日本語"
+      ],
+      "controls": "マウス / タッチ",
+      "genre": "その他",
+      "is_featured": false,
+      "is_new": true,
+      "published_at": "2026-12-27T00:00:00Z",
+      "related_games": []
+    },
+    {
+      "id": "352",
+      "title": "地区bの位置を当てるゲーム",
+      "slug": "chiku-b-ate",
+      "description": "地区bの位置を当てるミニゲーム",
+      "detail_description": "地区bの位置を当てるゲームは、地区bの位置を当てるミニゲーム\n\n## ゲームの内容\n地区bの位置を当てるミニゲーム\n\n## おすすめポイント\n- ブラウザでそのまま遊べます\n- マウス / タッチで操作します\n\n## 操作方法\nマウス / タッチで操作します。\n\n## 制作者情報\n制作者：@RafaLpz",
+      "developer": "@RafaLpz",
+      "developer_x": "@RafaLpz",
+      "developer_website": "",
+      "official_url": "https://aipicworld.com/games/pinpoint-anime/",
+      "x_url": "https://x.com/RafaLpz",
+      "x_post_url": "https://x.com/RafaLpz/status/2136886684847620157",
+      "thumbnail_url": "",
+      "platform": [
+        "PC",
+        "スマートフォン"
+      ],
+      "player_count": "1人",
+      "price_type": "無料",
+      "language": [
+        "日本語"
+      ],
+      "controls": "マウス / タッチ",
+      "genre": "パズル",
+      "is_featured": false,
+      "is_new": true,
+      "published_at": "2026-12-27T00:00:00Z",
+      "related_games": []
+    },
+    {
+      "id": "353",
+      "title": "誰かと書き初め",
+      "slug": "dareka-kakizome",
+      "description": "知らない人と漢字を書き初めするゲーム",
+      "detail_description": "誰かと書き初めは、知らない人と漢字を書き初めするゲーム\n\n## ゲームの内容\n知らない人と漢字を書き初めするゲーム\n\n## おすすめポイント\n- ブラウザでそのまま遊べます\n- マウス / タッチで操作します\n\n## 操作方法\nマウス / タッチで操作します。\n\n## 制作者情報\n制作者：不明",
+      "developer": "不明",
+      "developer_x": "",
+      "developer_website": "",
+      "official_url": "https://shinonome-inc.github.io/kakizome-game/",
+      "x_url": "",
+      "x_post_url": null,
+      "thumbnail_url": "",
+      "platform": [
+        "PC",
+        "スマートフォン"
+      ],
+      "player_count": "1人",
+      "price_type": "無料",
+      "language": [
+        "日本語"
+      ],
+      "controls": "マウス / タッチ",
+      "genre": "その他",
+      "is_featured": false,
+      "is_new": true,
+      "published_at": "2026-12-27T00:00:00Z",
+      "related_games": [],
+      "youtube_shorts": [
+        "m3YTSTmqLDQ"
       ]
     }
   ],
