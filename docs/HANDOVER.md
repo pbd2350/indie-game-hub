@@ -55,7 +55,7 @@
 - /mypage（私の棚）: お気に入り・履歴・自分の評価・よく見たゲームを集約した個人ページ（noindex）
 - /featured ほか6特集: 今週のおすすめ（掲載日新しい順10件）/ Xで話題になったゲーム（告知投稿URLあり31件）/ 本格インディー特集（29件）/ 診断ゲーム特集（8件）/ スマホで遊べる無料ゲーム（197件）/ 短時間で終わる暇つぶしゲーム（所要時間の記載がある5分以内の作品。play_time項目があるもの）
 - /ranking、/new、/ranking/trending: ランキング・新着系の表示ページ（下記「残課題」参照）
-- /about、/privacy、/terms、/contact、/submit: 静的ページ・フォーム。/contactはFormSubmit送信（送信先は環境変数NEXT_PUBLIC_CONTACT_EMAIL。初回は送信先アドレスへの有効化メールで有効化が必要）、/submitは未接続
+- /about、/privacy、/terms、/contact、/submit: 静的ページ・フォーム。/contactはFormSubmit送信（送信先はサーバー専用環境変数CONTACT_EMAIL（画面・JSには表示しない）。初回は送信先アドレスへの有効化メールで有効化が必要）、/submitは未接続
 - /admin/*: 管理画面の旧Supabase接続コード。現状は使えない（環境変数未設定）
 
 ■ 6. 端末内保存データ（localStorageキー）

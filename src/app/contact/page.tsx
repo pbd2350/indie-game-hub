@@ -3,8 +3,6 @@
 import { useState } from 'react';
 import { Mail, Phone, MessageCircle } from 'lucide-react';
 
-const CONTACT_EMAIL = process.env.NEXT_PUBLIC_CONTACT_EMAIL;
-
 export default function ContactPage() {
   const [submitted, setSubmitted] = useState(false);
   const [sending, setSending] = useState(false);
@@ -15,23 +13,13 @@ export default function ContactPage() {
 
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
-    if (!CONTACT_EMAIL) {
-      setError('送信先が設定されていません。しばらく待ってから再度お試しください。');
-      return;
-    }
     setSending(true);
     setError('');
     try {
-      const res = await fetch(`https://formsubmit.co/ajax/${CONTACT_EMAIL}`, {
+      const res = await fetch('/api/contact', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
-        body: JSON.stringify({
-          name,
-          email,
-          message,
-          _subject: '【暇つぶしブラウザゲーム】お問い合わせ',
-          _template: 'table',
-        }),
+        body: JSON.stringify({ name, email, message }),
       });
       if (!res.ok) throw new Error(`HTTP ${res.status}`);
       setSubmitted(true);
@@ -120,12 +108,7 @@ export default function ContactPage() {
         </form>
       </div>
 
-      <section className="grid grid-cols-1 md:grid-cols-3 gap-6">
-        <div className="p-4 bg-gray-50 rounded-xl">
-          <Mail className="w-5 h-5 text-indigo-600 mb-3" />
-          <h3 className="font-bold text-gray-900 mb-1">メール</h3>
-          <p className="text-sm text-gray-600">{CONTACT_EMAIL ?? 'フォームからお問い合わせください'}</p>
-        </div>
+      <section className="grid grid-cols-1 gap-6">
         <div className="p-4 bg-gray-50 rounded-xl">
           <Phone className="w-5 h-5 text-indigo-600 mb-3" />
           <h3 className="font-bold text-gray-900 mb-1">X（旧Twitter）</h3>
