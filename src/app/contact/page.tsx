@@ -3,12 +3,43 @@
 import { useState } from 'react';
 import { Mail, Phone, MessageCircle } from 'lucide-react';
 
+const CONTACT_EMAIL = process.env.NEXT_PUBLIC_CONTACT_EMAIL;
+
 export default function ContactPage() {
   const [submitted, setSubmitted] = useState(false);
+  const [sending, setSending] = useState(false);
+  const [error, setError] = useState('');
+  const [name, setName] = useState('');
+  const [email, setEmail] = useState('');
+  const [message, setMessage] = useState('');
 
-  const handleSubmit = (e: React.FormEvent) => {
+  const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
-    setSubmitted(true);
+    if (!CONTACT_EMAIL) {
+      setError('送信先が設定されていません。しばらく待ってから再度お試しください。');
+      return;
+    }
+    setSending(true);
+    setError('');
+    try {
+      const res = await fetch(`https://formsubmit.co/ajax/${CONTACT_EMAIL}`, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+        body: JSON.stringify({
+          name,
+          email,
+          message,
+          _subject: '【暇つぶしブラウザゲーム】お問い合わせ',
+          _template: 'table',
+        }),
+      });
+      if (!res.ok) throw new Error(`HTTP ${res.status}`);
+      setSubmitted(true);
+    } catch {
+      setError('送信に失敗しました。時間をおいて再度お試しください。');
+    } finally {
+      setSending(false);
+    }
   };
 
   if (submitted) {
@@ -44,6 +75,9 @@ export default function ContactPage() {
             </label>
             <input
               type="text"
+              required
+              value={name}
+              onChange={(e) => setName(e.target.value)}
               className="w-full px-4 py-2.5 border border-gray-300 rounded-lg focus:ring-2 focus:ring-indigo-500 focus:border-transparent outline-none"
             />
           </div>
@@ -54,6 +88,9 @@ export default function ContactPage() {
             </label>
             <input
               type="email"
+              required
+              value={email}
+              onChange={(e) => setEmail(e.target.value)}
               className="w-full px-4 py-2.5 border border-gray-300 rounded-lg focus:ring-2 focus:ring-indigo-500 focus:border-transparent outline-none"
             />
           </div>
@@ -64,15 +101,21 @@ export default function ContactPage() {
             </label>
             <textarea
               rows={5}
+              required
+              value={message}
+              onChange={(e) => setMessage(e.target.value)}
               className="w-full px-4 py-2.5 border border-gray-300 rounded-lg focus:ring-2 focus:ring-indigo-500 focus:border-transparent outline-none"
             />
           </div>
 
+          {error && <p className="text-sm text-red-600">{error}</p>}
+
           <button
             type="submit"
-            className="w-full py-3.5 bg-indigo-600 text-white font-bold rounded-lg hover:bg-indigo-700 transition-colors"
+            disabled={sending}
+            className="w-full py-3.5 bg-indigo-600 text-white font-bold rounded-lg hover:bg-indigo-700 transition-colors disabled:opacity-50"
           >
-            <MessageCircle className="w-4 h-4 mr-2" /> 送信する
+            <MessageCircle className="w-4 h-4 mr-2" /> {sending ? '送信中...' : '送信する'}
           </button>
         </form>
       </div>
@@ -81,7 +124,7 @@ export default function ContactPage() {
         <div className="p-4 bg-gray-50 rounded-xl">
           <Mail className="w-5 h-5 text-indigo-600 mb-3" />
           <h3 className="font-bold text-gray-900 mb-1">メール</h3>
-          <p className="text-sm text-gray-600">contact@indiegamehub.example</p>
+          <p className="text-sm text-gray-600">{CONTACT_EMAIL ?? 'フォームからお問い合わせください'}</p>
         </div>
         <div className="p-4 bg-gray-50 rounded-xl">
           <Phone className="w-5 h-5 text-indigo-600 mb-3" />
