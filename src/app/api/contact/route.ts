@@ -29,7 +29,13 @@ export async function POST(request: Request) {
   try {
     const upstream = await fetch(`https://formsubmit.co/ajax/${destination}`, {
       method: 'POST',
-      headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+      headers: {
+        'Content-Type': 'application/json',
+        Accept: 'application/json',
+        'User-Agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Safari/537.36',
+        Origin: 'https://indie-game-hubpbd2350.vercel.app',
+        Referer: 'https://indie-game-hubpbd2350.vercel.app/contact',
+      },
       body: JSON.stringify({
         name: name.trim(),
         email: email.trim(),
