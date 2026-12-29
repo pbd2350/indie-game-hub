@@ -2549,7 +2549,7 @@
       "title": "マエミロ",
       "slug": "maemiro",
       "description": "歩きスマホの人のスマホを叩き落とす",
-      "detail_description": "",
+      "detail_description": "歩きスマホをしている人のスマホだけを狙って、はたき落とすゲームです。スマホを持っていない人を落とさないように見きわめます。\n\n## ゲームの内容\n画面を歩く人の中から、歩きスマホをしている人だけをタップして端末をはたき落とします。\n\n## 制作者情報\n制作者：ダンボーイ（@hitomise_com）",
       "developer": "ダンボーイ（@hitomise_com）",
       "developer_x": "@hitomise_com",
       "developer_website": "",
@@ -7346,7 +7346,7 @@
       "official_url": "https://shuden-reiji.fast-calf-5963.chatgpt.site/",
       "x_url": "https://x.com/tsuyonew_nanako",
       "x_post_url": "https://x.com/tsuyonew_nanako/status/2134955665970045196",
-      "thumbnail_url": "",
+      "thumbnail_url": "/games/shuden-reiji.jpg",
       "platform": [
         "PC",
         "スマートフォン"
@@ -8998,7 +8998,10 @@
       "is_featured": false,
       "is_new": true,
       "published_at": "2026-12-25T00:00:00Z",
-      "related_games": []
+      "related_games": [],
+      "youtube_shorts": [
+        "BWnqIAkx5ek"
+      ]
     },
     {
       "id": "302",
@@ -11423,6 +11426,389 @@
       "is_featured": false,
       "is_new": true,
       "published_at": "2026-12-28T00:00:00Z",
+      "related_games": []
+    },
+    {
+      "id": "385",
+      "title": "スーパーの袋詰め限界チャレンジ",
+      "slug": "supermarket-bag",
+      "description": "重さや位置を考え、卵や柔らかい食品を潰さずにレジ袋へ詰めるゲーム",
+      "detail_description": "スーパーの袋詰め限界チャレンジは、重さや位置を考え、卵や柔らかい食品を潰さずにレジ袋へ詰めるゲーム\n\n## ゲームの内容\n重さや位置を考え、卵や柔らかい食品を潰さずにレジ袋へ詰めるゲーム\n\n## おすすめポイント\n- ブラウザでそのまま遊べます\n- マウス / タッチで操作します\n\n## 操作方法\nマウス / タッチで操作します。\n\n## 制作者情報\n制作者：@yuge_dev",
+      "developer": "@yuge_dev",
+      "developer_x": "@yuge_dev",
+      "developer_website": "",
+      "official_url": "https://yuge-game-shelf.pages.dev/bag/",
+      "x_url": "https://x.com/yuge_dev",
+      "x_post_url": "https://x.com/yuge_dev/status/2137526482800926994",
+      "thumbnail_url": "https://yuge-game-shelf.pages.dev/bag/card.jpg",
+      "platform": [
+        "PC",
+        "スマートフォン"
+      ],
+      "player_count": "1人",
+      "price_type": "無料",
+      "language": [
+        "日本語"
+      ],
+      "controls": "マウス / タッチ",
+      "genre": "シミュレーション",
+      "is_featured": false,
+      "is_new": true,
+      "published_at": "2026-12-29T00:00:00Z",
+      "related_games": []
+    },
+    {
+      "id": "386",
+      "title": "ホームラン看板ダービー",
+      "slug": "homerun-kanban",
+      "description": "3球勝負のホームラン競争。看板に当たれば、その会社の賞品がもらえるゲーム",
+      "detail_description": "ホームラン看板ダービーは、3球勝負のホームラン競争。看板に当たれば、その会社の賞品がもらえるゲーム\n\n## ゲームの内容\n3球勝負のホームラン競争。看板に当たれば、その会社の賞品がもらえるゲーム\n\n## おすすめポイント\n- ブラウザでそのまま遊べます\n- マウス / タッチで操作します\n\n## 操作方法\nマウス / タッチで操作します。\n\n## 制作者情報\n制作者：ちょいゲームズ（@choigames）",
+      "developer": "ちょいゲームズ（@choigames）",
+      "developer_x": "@choigames",
+      "developer_website": "",
+      "official_url": "https://choigames.win/games/hrkanban",
+      "x_url": "https://x.com/choigames",
+      "x_post_url": "https://x.com/choigames/status/2137680995780374792",
+      "thumbnail_url": "https://choigames.win/img/ogp/hrkanban.jpg?v=a19bfa92",
+      "platform": [
+        "PC",
+        "スマートフォン"
+      ],
+      "player_count": "1人",
+      "price_type": "無料",
+      "language": [
+        "日本語"
+      ],
+      "controls": "マウス / タッチ",
+      "genre": "スポーツ",
+      "is_featured": false,
+      "is_new": true,
+      "published_at": "2026-12-29T00:00:00Z",
+      "related_games": []
+    },
+    {
+      "id": "387",
+      "title": "焼肉 -YAKINIKU-",
+      "slug": "yakiniku",
+      "description": "炭火の網で肉を一枚だけ焼き上げるゲーム。色・肉汁・音・煙で焼き加減を見きわめて採点されます",
+      "detail_description": "焼肉 -YAKINIKU-は、炭火の網で肉を一枚だけ焼き上げるゲーム。色・肉汁・音・煙で焼き加減を見きわめて採点されます。\n\n## ゲームの内容\n炭火の網で肉を一枚だけ焼き上げるゲーム。色・肉汁・音・煙で焼き加減を見きわめて採点されます。\n\n## おすすめポイント\n- ブラウザでそのまま遊べます\n- マウス / タッチで操作します\n\n## 操作方法\nマウス / タッチで操作します。\n\n## 制作者情報\n制作者：fukurahagi（@fukurahagi_ai）",
+      "developer": "fukurahagi（@fukurahagi_ai）",
+      "developer_x": "@fukurahagi_ai",
+      "developer_website": "",
+      "official_url": "https://pocketful.games/g/yakiniku/",
+      "x_url": "https://x.com/fukurahagi_ai",
+      "x_post_url": "https://x.com/fukurahagi_ai/status/2137703151755301355",
+      "thumbnail_url": "https://pocketful.games/thumbs/og/yakiniku.jpg?v=85302905",
+      "platform": [
+        "PC",
+        "スマートフォン"
+      ],
+      "player_count": "1人",
+      "price_type": "無料",
+      "language": [
+        "日本語"
+      ],
+      "controls": "マウス / タッチ",
+      "genre": "シミュレーション",
+      "is_featured": false,
+      "is_new": true,
+      "published_at": "2026-12-29T00:00:00Z",
+      "related_games": [],
+      "youtube_shorts": [
+        "DtpymqYv9QI"
+      ]
+    },
+    {
+      "id": "388",
+      "title": "プリンを崩さず、皿に出してください。",
+      "slug": "pudding",
+      "description": "プリンを崩さず皿に出すゲーム。着地しても油断は禁物で、最後の揺れが止まってから形と位置で採点されます",
+      "detail_description": "プリンを崩さず、皿に出してください。は、プリンを崩さず皿に出すゲーム。着地しても油断は禁物で、最後の揺れが止まってから形と位置で採点されます。\n\n## ゲームの内容\nプリンを崩さず皿に出すゲーム。着地しても油断は禁物で、最後の揺れが止まってから形と位置で採点されます。\n\n## おすすめポイント\n- ブラウザでそのまま遊べます\n- マウス / タッチで操作します\n\n## 操作方法\nマウス / タッチで操作します。\n\n## 制作者情報\n制作者：@cewi29359",
+      "developer": "@cewi29359",
+      "developer_x": "@cewi29359",
+      "developer_website": "",
+      "official_url": "https://cewigames.com/pudding/",
+      "x_url": "https://x.com/cewi29359",
+      "x_post_url": "https://x.com/cewi29359/status/2137522104132309286",
+      "thumbnail_url": "https://cewigames.com/wp-content/uploads/2026/12/cewi-pudding.webp",
+      "platform": [
+        "PC",
+        "スマートフォン"
+      ],
+      "player_count": "1人",
+      "price_type": "無料",
+      "language": [
+        "日本語"
+      ],
+      "controls": "マウス / タッチ",
+      "genre": "アクション",
+      "is_featured": false,
+      "is_new": true,
+      "published_at": "2026-12-29T00:00:00Z",
+      "related_games": []
+    },
+    {
+      "id": "389",
+      "title": "ゲーミングデーモンコア",
+      "slug": "gaming-demon-core",
+      "description": "デーモンコアに近づくほど虹色に光って高得点。閉じたら、全員倒れます",
+      "detail_description": "ゲーミングデーモンコアは、デーモンコアに近づくほど虹色に光って高得点。閉じたら、全員倒れます。\n\n## ゲームの内容\nデーモンコアに近づくほど虹色に光って高得点。閉じたら、全員倒れます。\n\n## おすすめポイント\n- ブラウザでそのまま遊べます\n- マウス / タッチで操作します\n\n## 操作方法\nマウス / タッチで操作します。\n\n## 制作者情報\n制作者：@topo_sys",
+      "developer": "@topo_sys",
+      "developer_x": "@topo_sys",
+      "developer_website": "",
+      "official_url": "https://topo-tools.pages.dev/kachi/",
+      "x_url": "https://x.com/topo_sys",
+      "x_post_url": "https://x.com/topo_sys/status/2137545571938517010",
+      "thumbnail_url": "https://topo-tools.pages.dev/kachi/og.png",
+      "platform": [
+        "PC",
+        "スマートフォン"
+      ],
+      "player_count": "1人",
+      "price_type": "無料",
+      "language": [
+        "日本語"
+      ],
+      "controls": "マウス / タッチ",
+      "genre": "その他",
+      "is_featured": false,
+      "is_new": true,
+      "published_at": "2026-12-29T00:00:00Z",
+      "related_games": []
+    },
+    {
+      "id": "390",
+      "title": "毒々ルーレット",
+      "slug": "dokudoku-roulette",
+      "description": "毒を避けて最後の1人を目指す、100人規模のロシアンルーレットゲーム",
+      "detail_description": "毒々ルーレットは、毒を避けて最後の1人を目指す、100人規模のロシアンルーレットゲーム\n\n## ゲームの内容\n毒を避けて最後の1人を目指す、100人規模のロシアンルーレットゲーム\n\n## おすすめポイント\n- ブラウザでそのまま遊べます\n- マウス / タッチで操作します\n\n## 操作方法\nマウス / タッチで操作します。\n\n## 制作者情報\n制作者：@mada1byte",
+      "developer": "@mada1byte",
+      "developer_x": "@mada1byte",
+      "developer_website": "",
+      "official_url": "https://mada1byte-store.pages.dev/games/dokudoku-roulette/",
+      "x_url": "https://x.com/mada1byte",
+      "x_post_url": "https://x.com/mada1byte/status/2137526489231118661",
+      "thumbnail_url": "https://mada1byte-store.pages.dev/games/dokudoku-roulette/store.png",
+      "platform": [
+        "PC",
+        "スマートフォン"
+      ],
+      "player_count": "1人",
+      "price_type": "無料",
+      "language": [
+        "日本語"
+      ],
+      "controls": "マウス / タッチ",
+      "genre": "その他",
+      "is_featured": false,
+      "is_new": true,
+      "published_at": "2026-12-29T00:00:00Z",
+      "related_games": []
+    },
+    {
+      "id": "391",
+      "title": "靴飛ばし",
+      "slug": "kutsu-tobashi",
+      "description": "ブランコを一回転させて靴を飛ばす、スマホで遊べる3Dゲーム",
+      "detail_description": "靴飛ばしは、ブランコを一回転させて靴を飛ばす、スマホで遊べる3Dゲーム\n\n## ゲームの内容\nブランコを一回転させて靴を飛ばす、スマホで遊べる3Dゲーム\n\n## おすすめポイント\n- ブラウザでそのまま遊べます\n- マウス / タッチで操作します\n\n## 操作方法\nマウス / タッチで操作します。\n\n## 制作者情報\n制作者：@korodesign",
+      "developer": "@korodesign",
+      "developer_x": "@korodesign",
+      "developer_website": "",
+      "official_url": "https://flyingshoes2027.vercel.app/",
+      "x_url": "https://x.com/korodesign",
+      "x_post_url": "https://x.com/korodesign/status/2137513991383707855",
+      "thumbnail_url": "https://flyingshoes2027.vercel.app/assets/ogp.jpg?v=2384248c",
+      "platform": [
+        "PC",
+        "スマートフォン"
+      ],
+      "player_count": "1人",
+      "price_type": "無料",
+      "language": [
+        "日本語"
+      ],
+      "controls": "マウス / タッチ",
+      "genre": "アクション",
+      "is_featured": false,
+      "is_new": true,
+      "published_at": "2026-12-29T00:00:00Z",
+      "related_games": []
+    },
+    {
+      "id": "392",
+      "title": "そのタイヤ、ドリフトで戻れる？",
+      "slug": "tire-drift",
+      "description": "あなたは外れたタイヤ。ドリフトで横すべりして愛車にスポッとはまるゲームで、ぴったり度を競います",
+      "detail_description": "そのタイヤ、ドリフトで戻れる？は、あなたは外れたタイヤ。ドリフトで横すべりして愛車にスポッとはまるゲームで、ぴったり度を競います。\n\n## ゲームの内容\nあなたは外れたタイヤ。ドリフトで横すべりして愛車にスポッとはまるゲームで、ぴったり度を競います。\n\n## おすすめポイント\n- ブラウザでそのまま遊べます\n- マウス / タッチで操作します\n\n## 操作方法\nマウス / タッチで操作します。\n\n## 制作者情報\n制作者：@RickTheR1ck",
+      "developer": "@RickTheR1ck",
+      "developer_x": "@RickTheR1ck",
+      "developer_website": "",
+      "official_url": "https://rickther1ck.com/tire-drift/",
+      "x_url": "https://x.com/RickTheR1ck",
+      "x_post_url": "https://x.com/RickTheR1ck/status/2137555244292997446",
+      "thumbnail_url": "https://rickther1ck.com/tire-drift/og.png",
+      "platform": [
+        "PC",
+        "スマートフォン"
+      ],
+      "player_count": "1人",
+      "price_type": "無料",
+      "language": [
+        "日本語"
+      ],
+      "controls": "マウス / タッチ",
+      "genre": "アクション",
+      "is_featured": false,
+      "is_new": true,
+      "published_at": "2026-12-29T00:00:00Z",
+      "related_games": []
+    },
+    {
+      "id": "393",
+      "title": "幽tuber -撮レ高ヲ狙エ-",
+      "slug": "yutuber",
+      "description": "心霊系動画投稿者として撮れ高を狙い、コメントといいねと金を稼ぐホラーゲーム",
+      "detail_description": "幽tuber -撮レ高ヲ狙エ-は、心霊系動画投稿者として撮れ高を狙い、コメントといいねと金を稼ぐホラーゲーム\n\n## ゲームの内容\n心霊系動画投稿者として撮れ高を狙い、コメントといいねと金を稼ぐホラーゲーム\n\n## おすすめポイント\n- ブラウザでそのまま遊べます\n- マウス / タッチで操作します\n\n## 操作方法\nマウス / タッチで操作します。\n\n## 制作者情報\n制作者：平成末期GAMES（@makki_games）",
+      "developer": "平成末期GAMES（@makki_games）",
+      "developer_x": "@makki_games",
+      "developer_website": "",
+      "official_url": "https://games.heiseimakki.com/yutuber/",
+      "x_url": "https://x.com/makki_games",
+      "x_post_url": "https://x.com/makki_games/status/2137477394026074607",
+      "thumbnail_url": "https://games.heiseimakki.com/yutuber/og.jpg?v=7",
+      "platform": [
+        "PC",
+        "スマートフォン"
+      ],
+      "player_count": "1人",
+      "price_type": "無料",
+      "language": [
+        "日本語"
+      ],
+      "controls": "マウス / タッチ",
+      "genre": "ホラー",
+      "is_featured": false,
+      "is_new": true,
+      "published_at": "2026-12-29T00:00:00Z",
+      "related_games": []
+    },
+    {
+      "id": "394",
+      "title": "下り専用",
+      "slug": "kudarisenyo",
+      "description": "扉の向こうは人ですか。乗せるか閉めるか、ボタンひとつで全99階を下るエレベーターのホラーゲーム",
+      "detail_description": "下り専用は、扉の向こうは人ですか。乗せるか閉めるか、ボタンひとつで全99階を下るエレベーターのホラーゲーム\n\n## ゲームの内容\n扉の向こうは人ですか。乗せるか閉めるか、ボタンひとつで全99階を下るエレベーターのホラーゲーム\n\n## おすすめポイント\n- ブラウザでそのまま遊べます\n- マウス / タッチで操作します\n\n## 操作方法\nマウス / タッチで操作します。\n\n## 制作者情報\n制作者：@daiman3sei",
+      "developer": "@daiman3sei",
+      "developer_x": "@daiman3sei",
+      "developer_website": "",
+      "official_url": "https://kudarisenyo.3ji.games/",
+      "x_url": "https://x.com/daiman3sei",
+      "x_post_url": "https://x.com/daiman3sei/status/2137637896358408374",
+      "thumbnail_url": "https://kudarisenyo.3ji.games/share.jpg",
+      "platform": [
+        "PC",
+        "スマートフォン"
+      ],
+      "player_count": "1人",
+      "price_type": "無料",
+      "language": [
+        "日本語"
+      ],
+      "controls": "マウス / タッチ",
+      "genre": "ホラー",
+      "is_featured": false,
+      "is_new": true,
+      "published_at": "2026-12-29T00:00:00Z",
+      "related_games": []
+    },
+    {
+      "id": "395",
+      "title": "色彩感覚テスト",
+      "slug": "shikisai-test",
+      "description": "カラーパレットの中に1つだけ紛れている違う色を探すテストゲーム",
+      "detail_description": "色彩感覚テストは、カラーパレットの中に1つだけ紛れている違う色を探すテストゲーム\n\n## ゲームの内容\nカラーパレットの中に1つだけ紛れている違う色を探すテストゲーム\n\n## おすすめポイント\n- ブラウザでそのまま遊べます\n- マウス / タッチで操作します\n\n## 操作方法\nマウス / タッチで操作します。\n\n## 制作者情報\n制作者：@Yl5Acr",
+      "developer": "@Yl5Acr",
+      "developer_x": "@Yl5Acr",
+      "developer_website": "",
+      "official_url": "https://shikisai-test.pages.dev/",
+      "x_url": "https://x.com/Yl5Acr",
+      "x_post_url": "https://x.com/Yl5Acr/status/2137519535267938574",
+      "thumbnail_url": "https://shikisai-test.pages.dev/og.jpg",
+      "platform": [
+        "PC",
+        "スマートフォン"
+      ],
+      "player_count": "1人",
+      "price_type": "無料",
+      "language": [
+        "日本語"
+      ],
+      "controls": "マウス / タッチ",
+      "genre": "パズル",
+      "is_featured": false,
+      "is_new": true,
+      "published_at": "2026-12-29T00:00:00Z",
+      "related_games": []
+    },
+    {
+      "id": "396",
+      "title": "障子ぶち抜き",
+      "slug": "shoji-buchinuki",
+      "description": "影をよけながら障子を体でぶち抜いて走るゲーム。最後はお母さんから請求書が来ます",
+      "detail_description": "障子ぶち抜きは、影をよけながら障子を体でぶち抜いて走るゲーム。最後はお母さんから請求書が来ます。\n\n## ゲームの内容\n影をよけながら障子を体でぶち抜いて走るゲーム。最後はお母さんから請求書が来ます。\n\n## おすすめポイント\n- ブラウザでそのまま遊べます\n- マウス / タッチで操作します\n\n## 操作方法\nマウス / タッチで操作します。\n\n## 制作者情報\n制作者：@vyaPudzd1E54661",
+      "developer": "@vyaPudzd1E54661",
+      "developer_x": "@vyaPudzd1E54661",
+      "developer_website": "",
+      "official_url": "https://nkworks-games.com/shoji-buchinuki/",
+      "x_url": "https://x.com/vyaPudzd1E54661",
+      "x_post_url": "https://x.com/vyaPudzd1E54661/status/2137148784287375829",
+      "thumbnail_url": "https://nkworks-games.com/shoji-buchinuki/card.png",
+      "platform": [
+        "PC",
+        "スマートフォン"
+      ],
+      "player_count": "1人",
+      "price_type": "無料",
+      "language": [
+        "日本語"
+      ],
+      "controls": "マウス / タッチ",
+      "genre": "アクション",
+      "is_featured": false,
+      "is_new": true,
+      "published_at": "2026-12-29T00:00:00Z",
+      "related_games": [],
+      "youtube_shorts": [
+        "stOIDkSzFLg"
+      ]
+    },
+    {
+      "id": "397",
+      "title": "LETHAL REFLEX",
+      "slug": "lethal-reflex",
+      "description": "うまい方が勝つ、それだけの対戦ゲーム。全員同じスキルで、当てれば一撃。1対1から5対5まで遊べます",
+      "detail_description": "LETHAL REFLEXは、うまい方が勝つ、それだけの対戦ゲーム。全員同じスキルで、当てれば一撃。1対1から5対5まで遊べます。\n\n## ゲームの内容\nうまい方が勝つ、それだけの対戦ゲーム。全員同じスキルで、当てれば一撃。1対1から5対5まで遊べます。\n\n## おすすめポイント\n- ブラウザでそのまま遊べます\n- マウス / タッチで操作します\n\n## 操作方法\nマウス / タッチで操作します。\n\n## 制作者情報\n制作者：@ganma_cat",
+      "developer": "@ganma_cat",
+      "developer_x": "@ganma_cat",
+      "developer_website": "",
+      "official_url": "https://lethalreflex.com",
+      "x_url": "https://x.com/ganma_cat",
+      "x_post_url": "https://x.com/ganma_cat/status/2137504162640499110",
+      "thumbnail_url": "https://lethalreflex.com/card.jpg?v=1efcde1b",
+      "platform": [
+        "PC",
+        "スマートフォン"
+      ],
+      "player_count": "1人",
+      "price_type": "無料",
+      "language": [
+        "日本語"
+      ],
+      "controls": "マウス / タッチ",
+      "genre": "アクション",
+      "is_featured": false,
+      "is_new": true,
+      "published_at": "2026-12-29T00:00:00Z",
       "related_games": []
     }
   ],
