@@ -9189,7 +9189,7 @@
       "official_url": "https://tapitta.com/sumimasen/",
       "x_url": "https://x.com/ordwxjhj_some",
       "x_post_url": "https://x.com/ordwxjhj_some/status/2135924240717357482",
-      "thumbnail_url": "",
+      "thumbnail_url": "/games/izakaya-sumimasen.jpg",
       "platform": [
         "PC",
         "スマートフォン"
@@ -11810,6 +11810,589 @@
       "is_new": true,
       "published_at": "2026-12-29T00:00:00Z",
       "related_games": []
+    },
+    {
+      "id": "398",
+      "title": "つまめぬ赤こんにゃく",
+      "slug": "tsumamenu-aka-konnyaku",
+      "description": "滋賀県近江八幡市の名物「赤こんにゃく煮」を箸で1枚つまみ上げる一人称の箸つまみゲーム。ぷるぷる震えてすべって落ちます",
+      "detail_description": "つまめぬ赤こんにゃくは、滋賀県近江八幡市の名物「赤こんにゃく煮」を箸で1枚つまみ上げる一人称の箸つまみゲーム。ぷるぷる震えてすべって落ちます。\n\n## ゲームの内容\n滋賀県近江八幡市の名物「赤こんにゃく煮」を箸で1枚つまみ上げる一人称の箸つまみゲーム。ぷるぷる震えてすべって落ちます。\n\n## おすすめポイント\n- ブラウザでそのまま遊べます\n- マウス / タッチで操作します\n\n## 操作方法\nマウス / タッチで操作します。\n\n## 制作者情報\n制作者：@ten_10_game",
+      "developer": "@ten_10_game",
+      "developer_x": "@ten_10_game",
+      "developer_website": "",
+      "official_url": "https://ten-webworkus.github.io/tsumamenu-aka-konnyaku/",
+      "x_url": "https://x.com/ten_10_game",
+      "x_post_url": "https://x.com/ten_10_game/status/2137821798326735155",
+      "thumbnail_url": "https://ten-webworkus.github.io/tsumamenu-aka-konnyaku/og.jpg",
+      "platform": [
+        "PC",
+        "スマートフォン"
+      ],
+      "player_count": "1人",
+      "price_type": "無料",
+      "language": [
+        "日本語"
+      ],
+      "controls": "マウス / タッチ",
+      "genre": "アクション",
+      "is_featured": false,
+      "is_new": true,
+      "published_at": "2026-12-30T00:00:00Z",
+      "related_games": []
+    },
+    {
+      "id": "399",
+      "title": "FalcoFight",
+      "slug": "falcofight",
+      "description": "ブラウザで遊べる無料の個人制作ゲーム",
+      "detail_description": "FalcoFightは、ブラウザで遊べる無料の個人制作ゲーム\n\n## ゲームの内容\nブラウザで遊べる無料の個人制作ゲーム\n\n## おすすめポイント\n- ブラウザでそのまま遊べます\n- マウス / タッチで操作します\n\n## 操作方法\nマウス / タッチで操作します。\n\n## 制作者情報\n制作者：@wisemanjr10",
+      "developer": "@wisemanjr10",
+      "developer_x": "@wisemanjr10",
+      "developer_website": "",
+      "official_url": "https://wisemanjr4.github.io/falcofight/",
+      "x_url": "https://x.com/wisemanjr10",
+      "x_post_url": "https://x.com/wisemanjr10/status/2137930720509354414",
+      "thumbnail_url": "",
+      "platform": [
+        "PC",
+        "スマートフォン"
+      ],
+      "player_count": "1人",
+      "price_type": "無料",
+      "language": [
+        "日本語"
+      ],
+      "controls": "マウス / タッチ",
+      "genre": "その他",
+      "is_featured": false,
+      "is_new": true,
+      "published_at": "2026-12-30T00:00:00Z",
+      "related_games": []
+    },
+    {
+      "id": "400",
+      "title": "俺だけのニシキゴイ",
+      "slug": "ore-dake-nishikigoi",
+      "description": "偶然の斑を何世代も追いかける、完全ランダムな模様のニシキゴイを釣って交配する育成ゲーム",
+      "detail_description": "俺だけのニシキゴイは、偶然の斑を何世代も追いかける、完全ランダムな模様のニシキゴイを釣って交配する育成ゲーム\n\n## ゲームの内容\n偶然の斑を何世代も追いかける、完全ランダムな模様のニシキゴイを釣って交配する育成ゲーム\n\n## おすすめポイント\n- ブラウザでそのまま遊べます\n- マウス / タッチで操作します\n\n## 操作方法\nマウス / タッチで操作します。\n\n## 制作者情報\n制作者：@easygames_co",
+      "developer": "@easygames_co",
+      "developer_x": "@easygames_co",
+      "developer_website": "",
+      "official_url": "https://ore-dake-nishikigoi.pages.dev/?v=2",
+      "x_url": "https://x.com/easygames_co",
+      "x_post_url": "https://x.com/easygames_co/status/2137822367758070089",
+      "thumbnail_url": "https://ore-dake-nishikigoi.pages.dev/link-card2.jpg",
+      "platform": [
+        "PC",
+        "スマートフォン"
+      ],
+      "player_count": "1人",
+      "price_type": "無料",
+      "language": [
+        "日本語"
+      ],
+      "controls": "マウス / タッチ",
+      "genre": "シミュレーション",
+      "is_featured": false,
+      "is_new": true,
+      "published_at": "2026-12-30T00:00:00Z",
+      "related_games": []
+    },
+    {
+      "id": "401",
+      "title": "主人公が強すぎる。",
+      "slug": "shujinko-ga-tsuyosugiru",
+      "description": "あなたはゾンビ。待ち伏せと巨大化したボスで、強すぎる主人公を止めるゲーム",
+      "detail_description": "主人公が強すぎる。は、あなたはゾンビ。待ち伏せと巨大化したボスで、強すぎる主人公を止めるゲーム\n\n## ゲームの内容\nあなたはゾンビ。待ち伏せと巨大化したボスで、強すぎる主人公を止めるゲーム\n\n## おすすめポイント\n- ブラウザでそのまま遊べます\n- マウス / タッチで操作します\n\n## 操作方法\nマウス / タッチで操作します。\n\n## 制作者情報\n制作者：@martanssbr",
+      "developer": "@martanssbr",
+      "developer_x": "@martanssbr",
+      "developer_website": "",
+      "official_url": "https://martan-design.github.io/zombie-cannon/hero/",
+      "x_url": "https://x.com/martanssbr",
+      "x_post_url": "https://x.com/martanssbr/status/2137767514100900339",
+      "thumbnail_url": "https://martan-design.github.io/zombie-cannon/hero/og.jpg",
+      "platform": [
+        "PC",
+        "スマートフォン"
+      ],
+      "player_count": "1人",
+      "price_type": "無料",
+      "language": [
+        "日本語"
+      ],
+      "controls": "マウス / タッチ",
+      "genre": "アクション",
+      "is_featured": false,
+      "is_new": true,
+      "published_at": "2026-12-30T00:00:00Z",
+      "related_games": []
+    },
+    {
+      "id": "402",
+      "title": "ネットスラングを広めるゲーム",
+      "slug": "netmin-tsuri",
+      "description": "ネットスラング97語を釣ると、日本列島がその話題で持ちきりになるゲーム",
+      "detail_description": "ネットスラングを広めるゲームは、ネットスラング97語を釣ると、日本列島がその話題で持ちきりになるゲーム\n\n## ゲームの内容\nネットスラング97語を釣ると、日本列島がその話題で持ちきりになるゲーム\n\n## おすすめポイント\n- ブラウザでそのまま遊べます\n- マウス / タッチで操作します\n\n## 操作方法\nマウス / タッチで操作します。\n\n## 制作者情報\n制作者：@arawifumi",
+      "developer": "@arawifumi",
+      "developer_x": "@arawifumi",
+      "developer_website": "",
+      "official_url": "https://www.soccerpicks.jp/wp-content/netmin-tsuri/netmin-tsuri-v041.html",
+      "x_url": "https://x.com/arawifumi",
+      "x_post_url": "https://x.com/arawifumi/status/2138043085292790246",
+      "thumbnail_url": "",
+      "platform": [
+        "PC",
+        "スマートフォン"
+      ],
+      "player_count": "1人",
+      "price_type": "無料",
+      "language": [
+        "日本語"
+      ],
+      "controls": "マウス / タッチ",
+      "genre": "その他",
+      "is_featured": false,
+      "is_new": true,
+      "published_at": "2026-12-30T00:00:00Z",
+      "related_games": []
+    },
+    {
+      "id": "403",
+      "title": "お風呂掃除シミュレーター",
+      "slug": "ofuro-souji-simulator",
+      "description": "お風呂掃除をシミュレーションするゲーム",
+      "detail_description": "お風呂掃除シミュレーターは、お風呂掃除をシミュレーションするゲーム\n\n## ゲームの内容\nお風呂掃除をシミュレーションするゲーム\n\n## おすすめポイント\n- ブラウザでそのまま遊べます\n- マウス / タッチで操作します\n\n## 操作方法\nマウス / タッチで操作します。\n\n## 制作者情報\n制作者：@if__it",
+      "developer": "@if__it",
+      "developer_x": "@if__it",
+      "developer_website": "",
+      "official_url": "https://ofuro-souji-simulator.cometonestudio.com/",
+      "x_url": "https://x.com/if__it",
+      "x_post_url": "https://x.com/if__it/status/2137647275669438524",
+      "thumbnail_url": "",
+      "platform": [
+        "PC",
+        "スマートフォン"
+      ],
+      "player_count": "1人",
+      "price_type": "無料",
+      "language": [
+        "日本語"
+      ],
+      "controls": "マウス / タッチ",
+      "genre": "シミュレーション",
+      "is_featured": false,
+      "is_new": true,
+      "published_at": "2026-12-30T00:00:00Z",
+      "related_games": []
+    },
+    {
+      "id": "404",
+      "title": "みんなの金庫",
+      "slug": "minna-no-kinko",
+      "description": "世界に1つの金庫をみんなで開けるゲーム。12けたの番号が当たる確率は1兆分の1で、あなたが入れた番号が何回目かを競います",
+      "detail_description": "みんなの金庫は、世界に1つの金庫をみんなで開けるゲーム。12けたの番号が当たる確率は1兆分の1で、あなたが入れた番号が何回目かを競います。\n\n## ゲームの内容\n世界に1つの金庫をみんなで開けるゲーム。12けたの番号が当たる確率は1兆分の1で、あなたが入れた番号が何回目かを競います。\n\n## おすすめポイント\n- ブラウザでそのまま遊べます\n- マウス / タッチで操作します\n\n## 操作方法\nマウス / タッチで操作します。\n\n## 制作者情報\n制作者：@kepikepi_X",
+      "developer": "@kepikepi_X",
+      "developer_x": "@kepikepi_X",
+      "developer_website": "",
+      "official_url": "https://kepigame.com/games/kinko.html",
+      "x_url": "https://x.com/kepikepi_X",
+      "x_post_url": "https://x.com/kepikepi_X/status/2137894767153566129",
+      "thumbnail_url": "https://kepigame.com/images/og-kinko.jpg",
+      "platform": [
+        "PC",
+        "スマートフォン"
+      ],
+      "player_count": "1人",
+      "price_type": "無料",
+      "language": [
+        "日本語"
+      ],
+      "controls": "マウス / タッチ",
+      "genre": "パズル",
+      "is_featured": false,
+      "is_new": true,
+      "published_at": "2026-12-30T00:00:00Z",
+      "related_games": []
+    },
+    {
+      "id": "405",
+      "title": "一駒当千",
+      "slug": "ikkoma",
+      "description": "千の敵駒を斬り、将棋倒しにして王を詰ます3Dアクション。歩一枚で王を獲ります",
+      "detail_description": "一駒当千は、千の敵駒を斬り、将棋倒しにして王を詰ます3Dアクション。歩一枚で王を獲ります。\n\n## ゲームの内容\n千の敵駒を斬り、将棋倒しにして王を詰ます3Dアクション。歩一枚で王を獲ります。\n\n## おすすめポイント\n- ブラウザでそのまま遊べます\n- マウス / タッチで操作します\n\n## 操作方法\nマウス / タッチで操作します。\n\n## 制作者情報\n制作者：@k2wanko",
+      "developer": "@k2wanko",
+      "developer_x": "@k2wanko",
+      "developer_website": "",
+      "official_url": "https://ikkoma.k2wanko.dev/",
+      "x_url": "https://x.com/k2wanko",
+      "x_post_url": "https://x.com/k2wanko/status/2138032321898983682",
+      "thumbnail_url": "https://ikkoma.k2wanko.dev/og/top.jpg",
+      "platform": [
+        "PC",
+        "スマートフォン"
+      ],
+      "player_count": "1人",
+      "price_type": "無料",
+      "language": [
+        "日本語"
+      ],
+      "controls": "マウス / タッチ",
+      "genre": "アクション",
+      "is_featured": false,
+      "is_new": true,
+      "published_at": "2026-12-30T00:00:00Z",
+      "related_games": []
+    },
+    {
+      "id": "406",
+      "title": "アイロン日和",
+      "slug": "ironing-day",
+      "description": "60秒で黒いシーツに残ったしわの面積を減らすゲーム。布を引き、アイロンを滑らせます",
+      "detail_description": "アイロン日和は、60秒で黒いシーツに残ったしわの面積を減らすゲーム。布を引き、アイロンを滑らせます。\n\n## ゲームの内容\n60秒で黒いシーツに残ったしわの面積を減らすゲーム。布を引き、アイロンを滑らせます。\n\n## おすすめポイント\n- ブラウザでそのまま遊べます\n- マウス / タッチで操作します\n\n## 操作方法\nマウス / タッチで操作します。\n\n## 制作者情報\n制作者：@o_ooo763",
+      "developer": "@o_ooo763",
+      "developer_x": "@o_ooo763",
+      "developer_website": "",
+      "official_url": "https://game-center-o.pages.dev/games/ironing-day/",
+      "x_url": "https://x.com/o_ooo763",
+      "x_post_url": "https://x.com/o_ooo763/status/2137896751684317261",
+      "thumbnail_url": "https://game-center-o.pages.dev/games/ironing-day/cover.jpg",
+      "platform": [
+        "PC",
+        "スマートフォン"
+      ],
+      "player_count": "1人",
+      "price_type": "無料",
+      "language": [
+        "日本語"
+      ],
+      "controls": "マウス / タッチ",
+      "genre": "シミュレーション",
+      "is_featured": false,
+      "is_new": true,
+      "published_at": "2026-12-30T00:00:00Z",
+      "related_games": []
+    },
+    {
+      "id": "407",
+      "title": "おとし玉",
+      "slug": "otoshidama",
+      "description": "おとし玉をテーマにしたブラウザゲーム",
+      "detail_description": "おとし玉は、おとし玉をテーマにしたブラウザゲーム\n\n## ゲームの内容\nおとし玉をテーマにしたブラウザゲーム\n\n## おすすめポイント\n- ブラウザでそのまま遊べます\n- マウス / タッチで操作します\n\n## 操作方法\nマウス / タッチで操作します。\n\n## 制作者情報\n制作者：@ziver0",
+      "developer": "@ziver0",
+      "developer_x": "@ziver0",
+      "developer_website": "",
+      "official_url": "https://studioziver.com/embed/day-062/",
+      "x_url": "https://x.com/ziver0",
+      "x_post_url": "https://x.com/ziver0/status/2137891910874521958",
+      "thumbnail_url": "",
+      "platform": [
+        "PC",
+        "スマートフォン"
+      ],
+      "player_count": "1人",
+      "price_type": "無料",
+      "language": [
+        "日本語"
+      ],
+      "controls": "マウス / タッチ",
+      "genre": "その他",
+      "is_featured": false,
+      "is_new": true,
+      "published_at": "2026-12-30T00:00:00Z",
+      "related_games": []
+    },
+    {
+      "id": "408",
+      "title": "車窓の忍者",
+      "slug": "window-ninja",
+      "description": "車の窓の外を、想像の忍者が駆けぬけるゲーム",
+      "detail_description": "車窓の忍者は、車の窓の外を、想像の忍者が駆けぬけるゲーム\n\n## ゲームの内容\n車の窓の外を、想像の忍者が駆けぬけるゲーム\n\n## おすすめポイント\n- ブラウザでそのまま遊べます\n- マウス / タッチで操作します\n\n## 操作方法\nマウス / タッチで操作します。\n\n## 制作者情報\n制作者：@AsobiLabWorks",
+      "developer": "@AsobiLabWorks",
+      "developer_x": "@AsobiLabWorks",
+      "developer_website": "",
+      "official_url": "https://ykobashi.github.io/asobilab-mocks/window-ninja/",
+      "x_url": "https://x.com/AsobiLabWorks",
+      "x_post_url": "https://x.com/AsobiLabWorks/status/2137866217960706531",
+      "thumbnail_url": "https://ykobashi.github.io/asobilab-mocks/art/window-ninja-card.jpg",
+      "platform": [
+        "PC",
+        "スマートフォン"
+      ],
+      "player_count": "1人",
+      "price_type": "無料",
+      "language": [
+        "日本語"
+      ],
+      "controls": "マウス / タッチ",
+      "genre": "その他",
+      "is_featured": false,
+      "is_new": true,
+      "published_at": "2026-12-30T00:00:00Z",
+      "related_games": []
+    },
+    {
+      "id": "409",
+      "title": "ちょい待ち！秋葉原電器店",
+      "slug": "akiba-repairs",
+      "description": "秋葉原の電器店で店番をするゲーム。割れた画面を交換したら保護フィルムも貼る頼みまで来て、行列が店の外まで伸びます",
+      "detail_description": "ちょい待ち！秋葉原電器店は、秋葉原の電器店で店番をするゲーム。割れた画面を交換したら保護フィルムも貼る頼みまで来て、行列が店の外まで伸びます。\n\n## ゲームの内容\n秋葉原の電器店で店番をするゲーム。割れた画面を交換したら保護フィルムも貼る頼みまで来て、行列が店の外まで伸びます。\n\n## おすすめポイント\n- ブラウザでそのまま遊べます\n- マウス / タッチで操作します\n\n## 操作方法\nマウス / タッチで操作します。\n\n## 制作者情報\n制作者：@samaote",
+      "developer": "@samaote",
+      "developer_x": "@samaote",
+      "developer_website": "",
+      "official_url": "https://www.samaote.com/ja/game/akiba-repairs/",
+      "x_url": "https://x.com/samaote",
+      "x_post_url": "https://x.com/samaote/status/2137908361396158873",
+      "thumbnail_url": "https://www.samaote.com/media/share/akiba-repairs-ja.jpg?v=2",
+      "platform": [
+        "PC",
+        "スマートフォン"
+      ],
+      "player_count": "1人",
+      "price_type": "無料",
+      "language": [
+        "日本語"
+      ],
+      "controls": "マウス / タッチ",
+      "genre": "シミュレーション",
+      "is_featured": false,
+      "is_new": true,
+      "published_at": "2026-12-30T00:00:00Z",
+      "related_games": []
+    },
+    {
+      "id": "410",
+      "title": "七秒前",
+      "slug": "seven-seconds-before",
+      "description": "母がいちばんいい顔をしたところで止める、五本のホームビデオを巻き戻して調べるホラーゲーム",
+      "detail_description": "七秒前は、母がいちばんいい顔をしたところで止める、五本のホームビデオを巻き戻して調べるホラーゲーム\n\n## ゲームの内容\n母がいちばんいい顔をしたところで止める、五本のホームビデオを巻き戻して調べるホラーゲーム\n\n## おすすめポイント\n- ブラウザでそのまま遊べます\n- マウス / タッチで操作します\n\n## 操作方法\nマウス / タッチで操作します。\n\n## 制作者情報\n制作者：@maybee_navyy",
+      "developer": "@maybee_navyy",
+      "developer_x": "@maybee_navyy",
+      "developer_website": "",
+      "official_url": "https://seven-seconds-before.bronzyghat4096.chatgpt.site",
+      "x_url": "https://x.com/maybee_navyy",
+      "x_post_url": "https://x.com/maybee_navyy/status/2137971914794750067",
+      "thumbnail_url": "https://seven-seconds-before.bronzyghat4096.chatgpt.site/media/cover.jpg",
+      "platform": [
+        "PC",
+        "スマートフォン"
+      ],
+      "player_count": "1人",
+      "price_type": "無料",
+      "language": [
+        "日本語"
+      ],
+      "controls": "マウス / タッチ",
+      "genre": "ホラー",
+      "is_featured": false,
+      "is_new": true,
+      "published_at": "2026-12-30T00:00:00Z",
+      "related_games": []
+    },
+    {
+      "id": "411",
+      "title": "天ぷら職人",
+      "slug": "tempura-craft",
+      "description": "衣つけ・油の音・引き上げタイミングを五感で見極める天ぷら揚げゲーム。全18種の図鑑つきです",
+      "detail_description": "天ぷら職人は、衣つけ・油の音・引き上げタイミングを五感で見極める天ぷら揚げゲーム。全18種の図鑑つきです。\n\n## ゲームの内容\n衣つけ・油の音・引き上げタイミングを五感で見極める天ぷら揚げゲーム。全18種の図鑑つきです。\n\n## おすすめポイント\n- ブラウザでそのまま遊べます\n- マウス / タッチで操作します\n\n## 操作方法\nマウス / タッチで操作します。\n\n## 制作者情報\n制作者：@minigemu",
+      "developer": "@minigemu",
+      "developer_x": "@minigemu",
+      "developer_website": "",
+      "official_url": "https://minigemu.com/play/tempura-craft",
+      "x_url": "https://x.com/minigemu",
+      "x_post_url": "https://x.com/minigemu/status/2137836042397143245",
+      "thumbnail_url": "https://minigemu.com/media/tempura-craft/og-1798473046055.webp",
+      "platform": [
+        "PC",
+        "スマートフォン"
+      ],
+      "player_count": "1人",
+      "price_type": "無料",
+      "language": [
+        "日本語"
+      ],
+      "controls": "マウス / タッチ",
+      "genre": "シミュレーション",
+      "is_featured": false,
+      "is_new": true,
+      "published_at": "2026-12-30T00:00:00Z",
+      "related_games": []
+    },
+    {
+      "id": "412",
+      "title": "レンジを0秒になる前に消す",
+      "slug": "range-stop",
+      "description": "深夜、ピー音で家族を起こすな。残り何msでレンジを止められるかを競うゲーム",
+      "detail_description": "レンジを0秒になる前に消すは、深夜、ピー音で家族を起こすな。残り何msでレンジを止められるかを競うゲーム\n\n## ゲームの内容\n深夜、ピー音で家族を起こすな。残り何msでレンジを止められるかを競うゲーム\n\n## おすすめポイント\n- ブラウザでそのまま遊べます\n- マウス / タッチで操作します\n\n## 操作方法\nマウス / タッチで操作します。\n\n## 制作者情報\n制作者：@JM1ntL",
+      "developer": "@JM1ntL",
+      "developer_x": "@JM1ntL",
+      "developer_website": "",
+      "official_url": "https://renji.jm1ntl.com",
+      "x_url": "https://x.com/JM1ntL",
+      "x_post_url": "https://x.com/JM1ntL/status/2137368128858538370",
+      "thumbnail_url": "https://renji.jm1ntl.com/ogp.jpg",
+      "platform": [
+        "PC",
+        "スマートフォン"
+      ],
+      "player_count": "1人",
+      "price_type": "無料",
+      "language": [
+        "日本語"
+      ],
+      "controls": "マウス / タッチ",
+      "genre": "アクション",
+      "is_featured": false,
+      "is_new": true,
+      "published_at": "2026-12-30T00:00:00Z",
+      "related_games": []
+    },
+    {
+      "id": "413",
+      "title": "ここ！地球ストップ",
+      "slug": "koko-globe-stop",
+      "description": "回る地球を指で止めて、お題の国を当てるゲーム",
+      "detail_description": "ここ！地球ストップは、回る地球を指で止めて、お題の国を当てるゲーム\n\n## ゲームの内容\n回る地球を指で止めて、お題の国を当てるゲーム\n\n## おすすめポイント\n- ブラウザでそのまま遊べます\n- マウス / タッチで操作します\n\n## 操作方法\nマウス / タッチで操作します。\n\n## 制作者情報\n制作者：@koarakoara1214",
+      "developer": "@koarakoara1214",
+      "developer_x": "@koarakoara1214",
+      "developer_website": "",
+      "official_url": "https://koko-globe.koara-tools.workers.dev",
+      "x_url": "https://x.com/koarakoara1214",
+      "x_post_url": "https://x.com/koarakoara1214/status/2137868733205172551",
+      "thumbnail_url": "",
+      "platform": [
+        "PC",
+        "スマートフォン"
+      ],
+      "player_count": "1人",
+      "price_type": "無料",
+      "language": [
+        "日本語"
+      ],
+      "controls": "マウス / タッチ",
+      "genre": "パズル",
+      "is_featured": false,
+      "is_new": true,
+      "published_at": "2026-12-30T00:00:00Z",
+      "related_games": []
+    },
+    {
+      "id": "414",
+      "title": "一本締めを、全員とぴったり合わせるゲーム",
+      "slug": "ipponjime",
+      "description": "1人だけ早く「パン」と鳴らすと宴会場の全員がこっちを見る。一本締めを何人とそろえられるかを競うゲーム",
+      "detail_description": "一本締めを、全員とぴったり合わせるゲームは、1人だけ早く「パン」と鳴らすと宴会場の全員がこっちを見る。一本締めを何人とそろえられるかを競うゲーム\n\n## ゲームの内容\n1人だけ早く「パン」と鳴らすと宴会場の全員がこっちを見る。一本締めを何人とそろえられるかを競うゲーム\n\n## おすすめポイント\n- ブラウザでそのまま遊べます\n- マウス / タッチで操作します\n\n## 操作方法\nマウス / タッチで操作します。\n\n## 制作者情報\n制作者：@cdazb6",
+      "developer": "@cdazb6",
+      "developer_x": "@cdazb6",
+      "developer_website": "",
+      "official_url": "https://tapitta.com/ipponjime/",
+      "x_url": "https://x.com/cdazb6",
+      "x_post_url": "https://x.com/cdazb6/status/2137895166619140379",
+      "thumbnail_url": "https://tapitta.com/ipponjime/play.png",
+      "platform": [
+        "PC",
+        "スマートフォン"
+      ],
+      "player_count": "1人",
+      "price_type": "無料",
+      "language": [
+        "日本語"
+      ],
+      "controls": "マウス / タッチ",
+      "genre": "その他",
+      "is_featured": false,
+      "is_new": true,
+      "published_at": "2026-12-30T00:00:00Z",
+      "related_games": []
+    },
+    {
+      "id": "415",
+      "title": "手つき診断",
+      "slug": "tetsuki-shindan",
+      "description": "質問は0問。ロウを割ってクリームをしぼってケーキを切る、3回さわるだけで手つきから性格が出る40秒の診断ゲーム",
+      "detail_description": "手つき診断は、質問は0問。ロウを割ってクリームをしぼってケーキを切る、3回さわるだけで手つきから性格が出る40秒の診断ゲーム\n\n## ゲームの内容\n質問は0問。ロウを割ってクリームをしぼってケーキを切る、3回さわるだけで手つきから性格が出る40秒の診断ゲーム\n\n## おすすめポイント\n- ブラウザでそのまま遊べます\n- マウス / タッチで操作します\n\n## 操作方法\nマウス / タッチで操作します。\n\n## 制作者情報\n制作者：@ugstudiogame",
+      "developer": "@ugstudiogame",
+      "developer_x": "@ugstudiogame",
+      "developer_website": "",
+      "official_url": "https://ugstudio.ooo/games/tetsuki/",
+      "x_url": "https://x.com/ugstudiogame",
+      "x_post_url": "https://x.com/ugstudiogame/status/2137117591231696923",
+      "thumbnail_url": "https://ugstudio.ooo/games/tetsuki/og.png",
+      "platform": [
+        "PC",
+        "スマートフォン"
+      ],
+      "player_count": "1人",
+      "price_type": "無料",
+      "language": [
+        "日本語"
+      ],
+      "controls": "マウス / タッチ",
+      "genre": "謎解き",
+      "is_featured": false,
+      "is_new": true,
+      "published_at": "2026-12-30T00:00:00Z",
+      "related_games": []
+    },
+    {
+      "id": "416",
+      "title": "タコ一閃",
+      "slug": "tako-issen",
+      "description": "まな板の上のタコを30秒以内に斬れるかを競う3Dミニゲーム。タップで振り下ろし、スワイプで斬ります",
+      "detail_description": "タコ一閃は、まな板の上のタコを30秒以内に斬れるかを競う3Dミニゲーム。タップで振り下ろし、スワイプで斬ります。\n\n## ゲームの内容\nまな板の上のタコを30秒以内に斬れるかを競う3Dミニゲーム。タップで振り下ろし、スワイプで斬ります。\n\n## おすすめポイント\n- ブラウザでそのまま遊べます\n- マウス / タッチで操作します\n\n## 操作方法\nマウス / タッチで操作します。\n\n## 制作者情報\n制作者：@amatsusae54",
+      "developer": "@amatsusae54",
+      "developer_x": "@amatsusae54",
+      "developer_website": "",
+      "official_url": "https://tako-issen.pages.dev/",
+      "x_url": "https://x.com/amatsusae54",
+      "x_post_url": "https://x.com/amatsusae54/status/2137928128203001981",
+      "thumbnail_url": "https://tako-issen.pages.dev/og.jpg",
+      "platform": [
+        "PC",
+        "スマートフォン"
+      ],
+      "player_count": "1人",
+      "price_type": "無料",
+      "language": [
+        "日本語"
+      ],
+      "controls": "マウス / タッチ",
+      "genre": "アクション",
+      "is_featured": false,
+      "is_new": true,
+      "published_at": "2026-12-30T00:00:00Z",
+      "related_games": []
+    },
+    {
+      "id": "417",
+      "title": "Slice That Fish!",
+      "slug": "slice-that-fish",
+      "description": "包丁とまな板の上で逃げ回る魚を斬るゲーム",
+      "detail_description": "Slice That Fish!は、包丁とまな板の上で逃げ回る魚を斬るゲーム\n\n## ゲームの内容\n包丁とまな板の上で逃げ回る魚を斬るゲーム\n\n## おすすめポイント\n- ブラウザでそのまま遊べます\n- マウス / タッチで操作します\n\n## 操作方法\nマウス / タッチで操作します。\n\n## 制作者情報\n制作者：humpy2887",
+      "developer": "humpy2887",
+      "developer_x": "",
+      "developer_website": "",
+      "official_url": "https://humpy2887.itch.io/slice-that-fish",
+      "x_url": "",
+      "x_post_url": null,
+      "thumbnail_url": "",
+      "platform": [
+        "PC",
+        "スマートフォン"
+      ],
+      "player_count": "1人",
+      "price_type": "無料",
+      "language": [
+        "英語"
+      ],
+      "controls": "マウス / タッチ",
+      "genre": "アクション",
+      "is_featured": false,
+      "is_new": true,
+      "published_at": "2026-12-30T00:00:00Z",
+      "related_games": [],
+      "youtube_shorts": [
+        "EV_xnBPn-ms"
+      ]
     }
   ],
   "genres": [
