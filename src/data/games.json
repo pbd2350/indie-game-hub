@@ -2906,14 +2906,14 @@
       "title": "タレナゾリ",
       "slug": "tarenazori",
       "description": "マヨネーズでお好み焼きに絵を描く",
-      "detail_description": "",
+      "detail_description": "カウンター越しに、マヨネーズでお好み焼きに一筆描くゲームです。点線のガイドに沿ってマヨネーズを絞り、注文の絵柄を再現します。\n\n## ゲームの内容\nお客さんの注文に合わせて、お好み焼きの上にマヨネーズで絵柄を描きます。\n\n## 制作者情報\n制作者：ダンボーイ（@hitomise_com）",
       "developer": "ダンボーイ（@hitomise_com）",
       "developer_x": "@hitomise_com",
       "developer_website": "",
       "official_url": "https://se-n.com/tarenazori/",
       "x_url": "https://x.com/hitomise_com",
       "x_post_url": null,
-      "thumbnail_url": "https://se-n.com/tarenazori/og.png",
+      "thumbnail_url": "/games/tarenazori.jpg",
       "platform": [
         "PC",
         "スマートフォン"
@@ -9769,7 +9769,10 @@
       "is_featured": false,
       "is_new": true,
       "published_at": "2026-12-27T00:00:00Z",
-      "related_games": []
+      "related_games": [],
+      "youtube_shorts": [
+        "U0LmliD0DJs"
+      ]
     },
     {
       "id": "328",
@@ -12392,6 +12395,1111 @@
       "related_games": [],
       "youtube_shorts": [
         "EV_xnBPn-ms"
+      ]
+    },
+    {
+      "id": "418",
+      "title": "この餅、ナメてる",
+      "slug": "namemochi",
+      "description": "あなたのクセを読んで、よけて煽ってくる餅。10回突いて、4口食べろ。",
+      "detail_description": "この餅、ナメてるは、あなたのクセを読んで、よけて煽ってくる餅。10回突いて、4口食べろ。\n\n## ゲームの内容\nあなたのクセを読んで、よけて煽ってくる餅。10回突いて、4口食べろ。\n\n## おすすめポイント\n- ブラウザでそのまま遊べます\n- マウス / タッチで操作します\n\n## 操作方法\nマウス / タッチで操作します。\n\n## 制作者情報\n制作者：@topo_sys",
+      "developer": "@topo_sys",
+      "developer_x": "@topo_sys",
+      "developer_website": "",
+      "official_url": "https://topo-tools.pages.dev/namemochi/",
+      "x_url": "https://x.com/topo_sys",
+      "x_post_url": "https://x.com/topo_sys/status/2138262342525948404",
+      "thumbnail_url": "https://topo-tools.pages.dev/namemochi/og.png",
+      "platform": [
+        "PC",
+        "スマートフォン"
+      ],
+      "player_count": "1人",
+      "price_type": "無料",
+      "language": [
+        "日本語"
+      ],
+      "controls": "マウス / タッチ",
+      "genre": "アクション",
+      "is_featured": false,
+      "is_new": true,
+      "published_at": "2026-12-31T00:00:00Z",
+      "related_games": []
+    },
+    {
+      "id": "419",
+      "title": "出身地、あててみせます",
+      "slug": "furusato-ate",
+      "description": "小学生のころの言い方で、出身の都道府県を当てます",
+      "detail_description": "出身地、あててみせますは、小学生のころの言い方で、出身の都道府県を当てます。\n\n## ゲームの内容\n小学生のころの言い方で、出身の都道府県を当てます。\n\n## おすすめポイント\n- ブラウザでそのまま遊べます\n- マウス / タッチで操作します\n\n## 操作方法\nマウス / タッチで操作します。\n\n## 制作者情報\n制作者：@chobigame_jp",
+      "developer": "@chobigame_jp",
+      "developer_x": "@chobigame_jp",
+      "developer_website": "",
+      "official_url": "https://chobigame.com/furusato/",
+      "x_url": "https://x.com/chobigame_jp",
+      "x_post_url": "https://x.com/chobigame_jp/status/2138183172605288468",
+      "thumbnail_url": "https://chobigame.com/furusato/cover.png",
+      "platform": [
+        "PC",
+        "スマートフォン"
+      ],
+      "player_count": "1人",
+      "price_type": "無料",
+      "language": [
+        "日本語"
+      ],
+      "controls": "マウス / タッチ",
+      "genre": "謎解き",
+      "is_featured": false,
+      "is_new": true,
+      "published_at": "2026-12-31T00:00:00Z",
+      "related_games": []
+    },
+    {
+      "id": "420",
+      "title": "あなたの心の広さ、はかります",
+      "slug": "kokoro-hirosa",
+      "description": "10の出来事に答えると、部屋が広がったり、押し入れがふえたりします。最後に、あなたの心の「物件のチラシ」が出ます。",
+      "detail_description": "あなたの心の広さ、はかりますは、10の出来事に答えると、部屋が広がったり、押し入れがふえたりします。最後に、あなたの心の「物件のチラシ」が出ます。\n\n## ゲームの内容\n10の出来事に答えると、部屋が広がったり、押し入れがふえたりします。最後に、あなたの心の「物件のチラシ」が出ます。\n\n## おすすめポイント\n- ブラウザでそのまま遊べます\n- マウス / タッチで操作します\n\n## 操作方法\nマウス / タッチで操作します。\n\n## 制作者情報\n制作者：@daitai_lab",
+      "developer": "@daitai_lab",
+      "developer_x": "@daitai_lab",
+      "developer_website": "",
+      "official_url": "https://nasubi-no-oniwa.com/daitai/hirosa/?1",
+      "x_url": "https://x.com/daitai_lab",
+      "x_post_url": "https://x.com/daitai_lab/status/2138197799829467192",
+      "thumbnail_url": "https://nasubi-no-oniwa.com/daitai/hirosa/card.jpg",
+      "platform": [
+        "PC",
+        "スマートフォン"
+      ],
+      "player_count": "1人",
+      "price_type": "無料",
+      "language": [
+        "日本語"
+      ],
+      "controls": "マウス / タッチ",
+      "genre": "謎解き",
+      "is_featured": false,
+      "is_new": true,
+      "published_at": "2026-12-31T00:00:00Z",
+      "related_games": []
+    },
+    {
+      "id": "421",
+      "title": "イレブンゲーム",
+      "slug": "eleven-game",
+      "description": "指先で勝負する、シンプルな頭脳戦。1対1の指遊びゲーム。",
+      "detail_description": "イレブンゲームは、指先で勝負する、シンプルな頭脳戦。1対1の指遊びゲーム。\n\n## ゲームの内容\n指先で勝負する、シンプルな頭脳戦。1対1の指遊びゲーム。\n\n## おすすめポイント\n- ブラウザでそのまま遊べます\n- マウス / タッチで操作します\n\n## 操作方法\nマウス / タッチで操作します。\n\n## 制作者情報\n制作者：@In_apuri",
+      "developer": "@In_apuri",
+      "developer_x": "@In_apuri",
+      "developer_website": "",
+      "official_url": "https://in-on.github.io/eleven/",
+      "x_url": "https://x.com/In_apuri",
+      "x_post_url": "https://x.com/In_apuri/status/2138218219936862313",
+      "thumbnail_url": "",
+      "platform": [
+        "PC",
+        "スマートフォン"
+      ],
+      "player_count": "1人",
+      "price_type": "無料",
+      "language": [
+        "日本語"
+      ],
+      "controls": "マウス / タッチ",
+      "genre": "ボード・カード",
+      "is_featured": false,
+      "is_new": true,
+      "published_at": "2026-12-31T00:00:00Z",
+      "related_games": []
+    },
+    {
+      "id": "422",
+      "title": "無限のサル",
+      "slug": "mugen-no-saru",
+      "description": "サルがデタラメにキーを叩くゲーム",
+      "detail_description": "無限のサルは、サルがデタラメにキーを叩くゲーム。\n\n## ゲームの内容\nサルがデタラメにキーを叩くゲーム。\n\n## おすすめポイント\n- ブラウザでそのまま遊べます\n- マウス / タッチで操作します\n\n## 操作方法\nマウス / タッチで操作します。\n\n## 制作者情報\n制作者：@ziver0",
+      "developer": "@ziver0",
+      "developer_x": "@ziver0",
+      "developer_website": "",
+      "official_url": "https://studioziver.com/embed/day-065/",
+      "x_url": "https://x.com/ziver0",
+      "x_post_url": "https://x.com/ziver0/status/2138224147541246315",
+      "thumbnail_url": "",
+      "platform": [
+        "PC",
+        "スマートフォン"
+      ],
+      "player_count": "1人",
+      "price_type": "無料",
+      "language": [
+        "日本語"
+      ],
+      "controls": "マウス / タッチ",
+      "genre": "その他",
+      "is_featured": false,
+      "is_new": true,
+      "published_at": "2026-12-31T00:00:00Z",
+      "related_games": []
+    },
+    {
+      "id": "423",
+      "title": "ICEBURN DRIFT",
+      "slug": "iceburn-drift",
+      "description": "ノーマルタイヤで雪の湖畔、急勾配の峠、夜の港を走ろう。7車種、4曲、コース別ランキングで遊ぶ3Dドライブゲーム。",
+      "detail_description": "ICEBURN DRIFTは、ノーマルタイヤで雪の湖畔、急勾配の峠、夜の港を走ろう。7車種、4曲、コース別ランキングで遊ぶ3Dドライブゲーム。\n\n## ゲームの内容\nノーマルタイヤで雪の湖畔、急勾配の峠、夜の港を走ろう。7車種、4曲、コース別ランキングで遊ぶ3Dドライブゲーム。\n\n## おすすめポイント\n- ブラウザでそのまま遊べます\n- マウス / タッチで操作します\n\n## 操作方法\nマウス / タッチで操作します。\n\n## 制作者情報\n制作者：@cattlesoftdev",
+      "developer": "@cattlesoftdev",
+      "developer_x": "@cattlesoftdev",
+      "developer_website": "",
+      "official_url": "https://iceburn-drift.pages.dev/",
+      "x_url": "https://x.com/cattlesoftdev",
+      "x_post_url": "https://x.com/cattlesoftdev/status/2138201843721539673",
+      "thumbnail_url": "https://iceburn-drift.pages.dev/winter-tour.jpg",
+      "platform": [
+        "PC",
+        "スマートフォン"
+      ],
+      "player_count": "1人",
+      "price_type": "無料",
+      "language": [
+        "日本語"
+      ],
+      "controls": "マウス / タッチ",
+      "genre": "アクション",
+      "is_featured": false,
+      "is_new": true,
+      "published_at": "2026-12-31T00:00:00Z",
+      "related_games": []
+    },
+    {
+      "id": "424",
+      "title": "印 -IN-",
+      "slug": "in-ninjutsu",
+      "description": "印を結んで術を放つ、忍術の一騎打ち",
+      "detail_description": "印 -IN-は、印を結んで術を放つ、忍術の一騎打ち。\n\n## ゲームの内容\n印を結んで術を放つ、忍術の一騎打ち。\n\n## おすすめポイント\n- ブラウザでそのまま遊べます\n- マウス / タッチで操作します\n\n## 操作方法\nマウス / タッチで操作します。\n\n## 制作者情報\n制作者：@AsobiLabWorks",
+      "developer": "@AsobiLabWorks",
+      "developer_x": "@AsobiLabWorks",
+      "developer_website": "",
+      "official_url": "https://ykobashi.github.io/asobilab-mocks/hand-signs/",
+      "x_url": "https://x.com/AsobiLabWorks",
+      "x_post_url": "https://x.com/AsobiLabWorks/status/2138228609215299810",
+      "thumbnail_url": "https://ykobashi.github.io/asobilab-mocks/art/hand-signs-card.jpg",
+      "platform": [
+        "PC",
+        "スマートフォン"
+      ],
+      "player_count": "1人",
+      "price_type": "無料",
+      "language": [
+        "日本語"
+      ],
+      "controls": "マウス / タッチ",
+      "genre": "アクション",
+      "is_featured": false,
+      "is_new": true,
+      "published_at": "2026-12-31T00:00:00Z",
+      "related_games": []
+    },
+    {
+      "id": "425",
+      "title": "折って戦う",
+      "slug": "fold-fight",
+      "description": "ブラウザですぐ遊べます。無料、ダウンロードなし。",
+      "detail_description": "折って戦うは、ブラウザですぐ遊べます。無料、ダウンロードなし。\n\n## ゲームの内容\nブラウザですぐ遊べます。無料、ダウンロードなし。\n\n## おすすめポイント\n- ブラウザでそのまま遊べます\n- マウス / タッチで操作します\n\n## 操作方法\nマウス / タッチで操作します。\n\n## 制作者情報\n制作者：@kikunikki123",
+      "developer": "@kikunikki123",
+      "developer_x": "@kikunikki123",
+      "developer_website": "",
+      "official_url": "https://dino-studio.pages.dev/fold/",
+      "x_url": "https://x.com/kikunikki123",
+      "x_post_url": "https://x.com/kikunikki123/status/2138228624176144857",
+      "thumbnail_url": "https://dino-studio.pages.dev/img/fold.webp",
+      "platform": [
+        "PC",
+        "スマートフォン"
+      ],
+      "player_count": "1人",
+      "price_type": "無料",
+      "language": [
+        "日本語"
+      ],
+      "controls": "マウス / タッチ",
+      "genre": "アクション",
+      "is_featured": false,
+      "is_new": true,
+      "published_at": "2026-12-31T00:00:00Z",
+      "related_games": []
+    },
+    {
+      "id": "426",
+      "title": "スマホのフィルム、気泡ゼロ。",
+      "slug": "screen-protector",
+      "description": "ホコリを取り、位置と角度を合わせ、気泡を押し出す。3台のスマホにフィルムをきれいに貼ろう。",
+      "detail_description": "スマホのフィルム、気泡ゼロ。は、ホコリを取り、位置と角度を合わせ、気泡を押し出す。3台のスマホにフィルムをきれいに貼ろう。\n\n## ゲームの内容\nホコリを取り、位置と角度を合わせ、気泡を押し出す。3台のスマホにフィルムをきれいに貼ろう。\n\n## おすすめポイント\n- ブラウザでそのまま遊べます\n- マウス / タッチで操作します\n\n## 操作方法\nマウス / タッチで操作します。\n\n## 制作者情報\n制作者：@yuge_dev",
+      "developer": "@yuge_dev",
+      "developer_x": "@yuge_dev",
+      "developer_website": "",
+      "official_url": "https://yuge-game-shelf.pages.dev/screen-protector/",
+      "x_url": "https://x.com/yuge_dev",
+      "x_post_url": "https://x.com/yuge_dev/status/2138424904857141725",
+      "thumbnail_url": "https://yuge-game-shelf.pages.dev/screen-protector/card.jpg",
+      "platform": [
+        "PC",
+        "スマートフォン"
+      ],
+      "player_count": "1人",
+      "price_type": "無料",
+      "language": [
+        "日本語"
+      ],
+      "controls": "マウス / タッチ",
+      "genre": "シミュレーション",
+      "is_featured": false,
+      "is_new": true,
+      "published_at": "2026-12-31T00:00:00Z",
+      "related_games": []
+    },
+    {
+      "id": "427",
+      "title": "めをぬにする仕事",
+      "slug": "menukojo",
+      "description": "工場のベルトを、立体の字がリズムに合わせて流れてくる。",
+      "detail_description": "めをぬにする仕事は、工場のベルトを、立体の字がリズムに合わせて流れてくる。\n\n## ゲームの内容\n工場のベルトを、立体の字がリズムに合わせて流れてくる。\n\n## おすすめポイント\n- ブラウザでそのまま遊べます\n- マウス / タッチで操作します\n\n## 操作方法\nマウス / タッチで操作します。\n\n## 制作者情報\n制作者：ちょいゲームズ（@choigames）",
+      "developer": "ちょいゲームズ（@choigames）",
+      "developer_x": "@choigames",
+      "developer_website": "",
+      "official_url": "https://choigames.win/games/menukojo",
+      "x_url": "https://x.com/choigames",
+      "x_post_url": "https://x.com/choigames/status/2138423135753970017",
+      "thumbnail_url": "https://choigames.win/img/ogp/menukojo.jpg?v=62c4b214",
+      "platform": [
+        "PC",
+        "スマートフォン"
+      ],
+      "player_count": "1人",
+      "price_type": "無料",
+      "language": [
+        "日本語"
+      ],
+      "controls": "マウス / タッチ",
+      "genre": "アクション",
+      "is_featured": false,
+      "is_new": true,
+      "published_at": "2026-12-31T00:00:00Z",
+      "related_games": []
+    },
+    {
+      "id": "428",
+      "title": "言葉の強み",
+      "slug": "kotoba-no-tsuyomi",
+      "description": "打ち込んだ言葉が壁になり、巨大隕石から街を守る。あなたの言葉の“強み”はどれだけ?",
+      "detail_description": "言葉の強みは、打ち込んだ言葉が壁になり、巨大隕石から街を守る。あなたの言葉の“強み”はどれだけ?。\n\n## ゲームの内容\n打ち込んだ言葉が壁になり、巨大隕石から街を守る。あなたの言葉の“強み”はどれだけ?。\n\n## おすすめポイント\n- ブラウザでそのまま遊べます\n- マウス / タッチで操作します\n\n## 操作方法\nマウス / タッチで操作します。\n\n## 制作者情報\n制作者：@ten_10_game",
+      "developer": "@ten_10_game",
+      "developer_x": "@ten_10_game",
+      "developer_website": "",
+      "official_url": "https://ten-webworkus.github.io/kotoba-no-tsuyomi/",
+      "x_url": "https://x.com/ten_10_game",
+      "x_post_url": "https://x.com/ten_10_game/status/2138290770675437746",
+      "thumbnail_url": "https://ten-webworkus.github.io/kotoba-no-tsuyomi/og.jpg",
+      "platform": [
+        "PC",
+        "スマートフォン"
+      ],
+      "player_count": "1人",
+      "price_type": "無料",
+      "language": [
+        "日本語"
+      ],
+      "controls": "マウス / タッチ",
+      "genre": "その他",
+      "is_featured": false,
+      "is_new": true,
+      "published_at": "2026-12-31T00:00:00Z",
+      "related_games": []
+    },
+    {
+      "id": "429",
+      "title": "大阪 夜の散歩",
+      "slug": "osaka-yoru-sanpo",
+      "description": "実際の地図と建物のデータから作った夜の大阪を、小さなロボットで走り、飛び回るブラウザゲーム。",
+      "detail_description": "大阪 夜の散歩は、実際の地図と建物のデータから作った夜の大阪を、小さなロボットで走り、飛び回るブラウザゲーム。\n\n## ゲームの内容\n実際の地図と建物のデータから作った夜の大阪を、小さなロボットで走り、飛び回るブラウザゲーム。\n\n## おすすめポイント\n- ブラウザでそのまま遊べます\n- マウス / タッチで操作します\n\n## 操作方法\nマウス / タッチで操作します。\n\n## 制作者情報\n制作者：@jouji_ai",
+      "developer": "@jouji_ai",
+      "developer_x": "@jouji_ai",
+      "developer_website": "",
+      "official_url": "https://osaka-yoru-sanpo.pages.dev",
+      "x_url": "https://x.com/jouji_ai",
+      "x_post_url": "https://x.com/jouji_ai/status/2138285745089683529",
+      "thumbnail_url": "",
+      "platform": [
+        "PC",
+        "スマートフォン"
+      ],
+      "player_count": "1人",
+      "price_type": "無料",
+      "language": [
+        "日本語"
+      ],
+      "controls": "マウス / タッチ",
+      "genre": "その他",
+      "is_featured": false,
+      "is_new": true,
+      "published_at": "2026-12-31T00:00:00Z",
+      "related_games": []
+    },
+    {
+      "id": "430",
+      "title": "「今から行っていい？」押し入れパンパン 3D",
+      "slug": "oshiiire-panpan",
+      "description": "友だちが来るまでに、散らかった部屋を片づけるゲームです。しまう先がないものは、全部押し入れへ。詰めすぎると、ふすまが飛びます。登録不要の無料3Dゲーム。",
+      "detail_description": "「今から行っていい？」押し入れパンパン 3Dは、友だちが来るまでに、散らかった部屋を片づけるゲームです。しまう先がないものは、全部押し入れへ。詰めすぎると、ふすまが飛びます。登録不要の無料3Dゲーム。\n\n## ゲームの内容\n友だちが来るまでに、散らかった部屋を片づけるゲームです。しまう先がないものは、全部押し入れへ。詰めすぎると、ふすまが飛びます。登録不要の無料3Dゲーム。\n\n## おすすめポイント\n- ブラウザでそのまま遊べます\n- マウス / タッチで操作します\n\n## 操作方法\nマウス / タッチで操作します。\n\n## 制作者情報\n制作者：@nyanparlor_dev",
+      "developer": "@nyanparlor_dev",
+      "developer_x": "@nyanparlor_dev",
+      "developer_website": "",
+      "official_url": "https://funigames.com/coming-over",
+      "x_url": "https://x.com/nyanparlor_dev",
+      "x_post_url": "https://x.com/nyanparlor_dev/status/2138269980122812827",
+      "thumbnail_url": "https://funigames.com/assets/og-coming-over-0a465238fd.jpg",
+      "platform": [
+        "PC",
+        "スマートフォン"
+      ],
+      "player_count": "1人",
+      "price_type": "無料",
+      "language": [
+        "日本語"
+      ],
+      "controls": "マウス / タッチ",
+      "genre": "シミュレーション",
+      "is_featured": false,
+      "is_new": true,
+      "published_at": "2026-12-31T00:00:00Z",
+      "related_games": []
+    },
+    {
+      "id": "431",
+      "title": "避けても避けても",
+      "slug": "yoketemo-yoketemo",
+      "description": "狭い廊下で正面から歩いてくる人と、ぶつからずにすれ違う無料3Dブラウザゲーム。同じ側によけ合う「お見合い」をかいくぐり、相手の体の傾きを読んで反対側へかわします。ぶつかった瞬間は防犯カメラ映像で再生。",
+      "detail_description": "避けても避けてもは、狭い廊下で正面から歩いてくる人と、ぶつからずにすれ違う無料3Dブラウザゲーム。同じ側によけ合う「お見合い」をかいくぐり、相手の体の傾きを読んで反対側へかわします。ぶつかった瞬間は防犯カメラ映像で再生。\n\n## ゲームの内容\n狭い廊下で正面から歩いてくる人と、ぶつからずにすれ違う無料3Dブラウザゲーム。同じ側によけ合う「お見合い」をかいくぐり、相手の体の傾きを読んで反対側へかわします。ぶつかった瞬間は防犯カメラ映像で再生。\n\n## おすすめポイント\n- ブラウザでそのまま遊べます\n- マウス / タッチで操作します\n\n## 操作方法\nマウス / タッチで操作します。\n\n## 制作者情報\n制作者：@shogo_oomori",
+      "developer": "@shogo_oomori",
+      "developer_x": "@shogo_oomori",
+      "developer_website": "",
+      "official_url": "https://caen.games/yoketemo-yoketemo",
+      "x_url": "https://x.com/shogo_oomori",
+      "x_post_url": "https://x.com/shogo_oomori/status/2138261427270066493",
+      "thumbnail_url": "https://caen.games/images/games/yoketemo-yoketemo-ogp.webp",
+      "platform": [
+        "PC",
+        "スマートフォン"
+      ],
+      "player_count": "1人",
+      "price_type": "無料",
+      "language": [
+        "日本語"
+      ],
+      "controls": "マウス / タッチ",
+      "genre": "アクション",
+      "is_featured": false,
+      "is_new": true,
+      "published_at": "2026-12-31T00:00:00Z",
+      "related_games": []
+    },
+    {
+      "id": "432",
+      "title": "卓球カットマン体験",
+      "slug": "table-tennis-chopper",
+      "description": "スワイプで回転を操る、一人称の3D卓球ゲーム。強打を拾い、カットとナックルで相手を翻弄しよう。",
+      "detail_description": "卓球カットマン体験は、スワイプで回転を操る、一人称の3D卓球ゲーム。強打を拾い、カットとナックルで相手を翻弄しよう。\n\n## ゲームの内容\nスワイプで回転を操る、一人称の3D卓球ゲーム。強打を拾い、カットとナックルで相手を翻弄しよう。\n\n## おすすめポイント\n- ブラウザでそのまま遊べます\n- マウス / タッチで操作します\n\n## 操作方法\nマウス / タッチで操作します。\n\n## 制作者情報\n制作者：@game_gquality",
+      "developer": "@game_gquality",
+      "developer_x": "@game_gquality",
+      "developer_website": "",
+      "official_url": "https://table-tennis-chopper.pages.dev",
+      "x_url": "https://x.com/game_gquality",
+      "x_post_url": "https://x.com/game_gquality/status/2138204329429655996",
+      "thumbnail_url": "",
+      "platform": [
+        "PC",
+        "スマートフォン"
+      ],
+      "player_count": "1人",
+      "price_type": "無料",
+      "language": [
+        "日本語"
+      ],
+      "controls": "マウス / タッチ",
+      "genre": "スポーツ",
+      "is_featured": false,
+      "is_new": true,
+      "published_at": "2026-12-31T00:00:00Z",
+      "related_games": []
+    },
+    {
+      "id": "433",
+      "title": "もうちょい、いける。",
+      "slug": "mouchoi-ikeru",
+      "description": "授業中の、あの遊び。",
+      "detail_description": "もうちょい、いける。は、授業中の、あの遊び。\n\n## ゲームの内容\n授業中の、あの遊び。\n\n## おすすめポイント\n- ブラウザでそのまま遊べます\n- マウス / タッチで操作します\n\n## 操作方法\nマウス / タッチで操作します。\n\n## 制作者情報\n制作者：@baga_king0",
+      "developer": "@baga_king0",
+      "developer_x": "@baga_king0",
+      "developer_website": "",
+      "official_url": "https://mouchoi.hitorikoubou.com/",
+      "x_url": "https://x.com/baga_king0",
+      "x_post_url": "https://x.com/baga_king0/status/2138228213222699243",
+      "thumbnail_url": "https://mouchoi.hitorikoubou.com/og.jpg?v=5",
+      "platform": [
+        "PC",
+        "スマートフォン"
+      ],
+      "player_count": "1人",
+      "price_type": "無料",
+      "language": [
+        "日本語"
+      ],
+      "controls": "マウス / タッチ",
+      "genre": "その他",
+      "is_featured": false,
+      "is_new": true,
+      "published_at": "2026-12-31T00:00:00Z",
+      "related_games": []
+    },
+    {
+      "id": "434",
+      "title": "カッティーソーセージ",
+      "slug": "cutty-sausage",
+      "description": "指1本でソーセージを切るだけ。9 mmぴったりは、とても難しい。One finger, one knife, one sausage. Cut an even 9 mm slice.",
+      "detail_description": "カッティーソーセージは、指1本でソーセージを切るだけ。9 mmぴったりは、とても難しい。One finger, one knife, one sausage. Cut an even 9 mm slice.。\n\n## ゲームの内容\n指1本でソーセージを切るだけ。9 mmぴったりは、とても難しい。One finger, one knife, one sausage. Cut an even 9 mm slice.。\n\n## おすすめポイント\n- ブラウザでそのまま遊べます\n- マウス / タッチで操作します\n\n## 操作方法\nマウス / タッチで操作します。\n\n## 制作者情報\n制作者：@SloppyGamez",
+      "developer": "@SloppyGamez",
+      "developer_x": "@SloppyGamez",
+      "developer_website": "",
+      "official_url": "https://cuttysausage.sloppygamez.com/",
+      "x_url": "https://x.com/SloppyGamez",
+      "x_post_url": "https://x.com/SloppyGamez/status/2138377138898387448",
+      "thumbnail_url": "https://cuttysausage.sloppygamez.com/share.jpg",
+      "platform": [
+        "PC",
+        "スマートフォン"
+      ],
+      "player_count": "1人",
+      "price_type": "無料",
+      "language": [
+        "日本語"
+      ],
+      "controls": "マウス / タッチ",
+      "genre": "アクション",
+      "is_featured": false,
+      "is_new": true,
+      "published_at": "2026-12-31T00:00:00Z",
+      "related_games": []
+    },
+    {
+      "id": "435",
+      "title": "中和滴定ゲーム",
+      "slug": "titration",
+      "description": "コックを回して1滴の精度で終点を狙え。捨て滴定→本滴定、全5ラウンド。",
+      "detail_description": "中和滴定ゲームは、コックを回して1滴の精度で終点を狙え。捨て滴定→本滴定、全5ラウンド。\n\n## ゲームの内容\nコックを回して1滴の精度で終点を狙え。捨て滴定→本滴定、全5ラウンド。\n\n## おすすめポイント\n- ブラウザでそのまま遊べます\n- マウス / タッチで操作します\n\n## 操作方法\nマウス / タッチで操作します。\n\n## 制作者情報\n制作者：@JNS_Network",
+      "developer": "@JNS_Network",
+      "developer_x": "@JNS_Network",
+      "developer_website": "",
+      "official_url": "https://jns-network.github.io/games/titration/play.html",
+      "x_url": "https://x.com/JNS_Network",
+      "x_post_url": "https://x.com/JNS_Network/status/2138220908779331949",
+      "thumbnail_url": "https://jns-network.github.io/games/titration/share-card.png",
+      "platform": [
+        "PC",
+        "スマートフォン"
+      ],
+      "player_count": "1人",
+      "price_type": "無料",
+      "language": [
+        "日本語"
+      ],
+      "controls": "マウス / タッチ",
+      "genre": "パズル",
+      "is_featured": false,
+      "is_new": true,
+      "published_at": "2026-12-31T00:00:00Z",
+      "related_games": []
+    },
+    {
+      "id": "436",
+      "title": "渋谷グラフィティ",
+      "slug": "shibuya-graffiti",
+      "description": "3Dの渋谷を歩いて、スプレーでひと描き。誰かの一筆で変わった街を撮ろう。",
+      "detail_description": "渋谷グラフィティは、3Dの渋谷を歩いて、スプレーでひと描き。誰かの一筆で変わった街を撮ろう。\n\n## ゲームの内容\n3Dの渋谷を歩いて、スプレーでひと描き。誰かの一筆で変わった街を撮ろう。\n\n## おすすめポイント\n- ブラウザでそのまま遊べます\n- マウス / タッチで操作します\n\n## 操作方法\nマウス / タッチで操作します。\n\n## 制作者情報\n制作者：@haru_yanagi",
+      "developer": "@haru_yanagi",
+      "developer_x": "@haru_yanagi",
+      "developer_website": "",
+      "official_url": "https://picogame.app/games/shibuya-graffiti/",
+      "x_url": "https://x.com/haru_yanagi",
+      "x_post_url": "https://x.com/haru_yanagi/status/2138184954828009657",
+      "thumbnail_url": "https://picogame.app/social/game-shibuya-graffiti-1b9cb09a77.jpg",
+      "platform": [
+        "PC",
+        "スマートフォン"
+      ],
+      "player_count": "1人",
+      "price_type": "無料",
+      "language": [
+        "日本語"
+      ],
+      "controls": "マウス / タッチ",
+      "genre": "その他",
+      "is_featured": false,
+      "is_new": true,
+      "published_at": "2026-12-31T00:00:00Z",
+      "related_games": []
+    },
+    {
+      "id": "437",
+      "title": "TUKKOMI",
+      "slug": "tukkomi",
+      "description": "友達に正しくツッコむゲーム",
+      "detail_description": "TUKKOMIは、友達に正しくツッコむゲーム。\n\n## ゲームの内容\n友達に正しくツッコむゲーム。\n\n## おすすめポイント\n- ブラウザでそのまま遊べます\n- マウス / タッチで操作します\n\n## 操作方法\nマウス / タッチで操作します。\n\n## 制作者情報\n制作者：@anagura_gram",
+      "developer": "@anagura_gram",
+      "developer_x": "@anagura_gram",
+      "developer_website": "",
+      "official_url": "https://gstrikest.github.io/tukkomi/",
+      "x_url": "https://x.com/anagura_gram",
+      "x_post_url": "https://x.com/anagura_gram/status/2138213201393377539",
+      "thumbnail_url": "",
+      "platform": [
+        "PC",
+        "スマートフォン"
+      ],
+      "player_count": "1人",
+      "price_type": "無料",
+      "language": [
+        "日本語"
+      ],
+      "controls": "マウス / タッチ",
+      "genre": "その他",
+      "is_featured": false,
+      "is_new": true,
+      "published_at": "2026-12-31T00:00:00Z",
+      "related_games": []
+    },
+    {
+      "id": "438",
+      "title": "夕焼けのスケボー -Afterglow-",
+      "slug": "afterglow-skate",
+      "description": "指一本で夕焼けの橋を滑ろう。タップで跳び、空中でフリックして回転技。ブラウザで遊べる無料体験版。",
+      "detail_description": "夕焼けのスケボー -Afterglow-は、指一本で夕焼けの橋を滑ろう。タップで跳び、空中でフリックして回転技。ブラウザで遊べる無料体験版。\n\n## ゲームの内容\n指一本で夕焼けの橋を滑ろう。タップで跳び、空中でフリックして回転技。ブラウザで遊べる無料体験版。\n\n## おすすめポイント\n- ブラウザでそのまま遊べます\n- マウス / タッチで操作します\n\n## 操作方法\nマウス / タッチで操作します。\n\n## 制作者情報\n制作者：@oreno_dinner",
+      "developer": "@oreno_dinner",
+      "developer_x": "@oreno_dinner",
+      "developer_website": "",
+      "official_url": "https://afterglow-skate.swoony-eft-0678.chatgpt.site",
+      "x_url": "https://x.com/oreno_dinner",
+      "x_post_url": "https://x.com/oreno_dinner/status/2138070047612674251",
+      "thumbnail_url": "https://afterglow-skate.swoony-eft-0678.chatgpt.site/card.jpg",
+      "platform": [
+        "PC",
+        "スマートフォン"
+      ],
+      "player_count": "1人",
+      "price_type": "無料",
+      "language": [
+        "日本語"
+      ],
+      "controls": "マウス / タッチ",
+      "genre": "アクション",
+      "is_featured": false,
+      "is_new": true,
+      "published_at": "2026-12-31T00:00:00Z",
+      "related_games": []
+    },
+    {
+      "id": "439",
+      "title": "爆走薬局グランプリ",
+      "slug": "bakusou-yakkyoku",
+      "description": "閉局後の調剤室を事務椅子で競う、4人対戦のレースゲーム。無料で、スマホでもパソコンでもすぐ遊べます。",
+      "detail_description": "爆走薬局グランプリは、閉局後の調剤室を事務椅子で競う、4人対戦のレースゲーム。無料で、スマホでもパソコンでもすぐ遊べます。\n\n## ゲームの内容\n閉局後の調剤室を事務椅子で競う、4人対戦のレースゲーム。無料で、スマホでもパソコンでもすぐ遊べます。\n\n## おすすめポイント\n- ブラウザでそのまま遊べます\n- マウス / タッチで操作します\n\n## 操作方法\nマウス / タッチで操作します。\n\n## 制作者情報\n制作者：@ph_autumm",
+      "developer": "@ph_autumm",
+      "developer_x": "@ph_autumm",
+      "developer_website": "",
+      "official_url": "https://kusuribunko.com/bakusou-yakkyoku/?from=xpv",
+      "x_url": "https://x.com/ph_autumm",
+      "x_post_url": "https://x.com/ph_autumm/status/2138107820138745876",
+      "thumbnail_url": "https://kusuribunko.com/bakusou-yakkyoku/ogp-race.jpg",
+      "platform": [
+        "PC",
+        "スマートフォン"
+      ],
+      "player_count": "1人",
+      "price_type": "無料",
+      "language": [
+        "日本語"
+      ],
+      "controls": "マウス / タッチ",
+      "genre": "アクション",
+      "is_featured": false,
+      "is_new": true,
+      "published_at": "2026-12-31T00:00:00Z",
+      "related_games": []
+    },
+    {
+      "id": "440",
+      "title": "放課後プルバック",
+      "slug": "pullback-days",
+      "description": "夕暮れの教室でミニカーを引いて、隣の机へジャンプ。文房具をかわして、何回目で白線の中に止められる？",
+      "detail_description": "放課後プルバックは、夕暮れの教室でミニカーを引いて、隣の机へジャンプ。文房具をかわして、何回目で白線の中に止められる？\n\n## ゲームの内容\n夕暮れの教室でミニカーを引いて、隣の机へジャンプ。文房具をかわして、何回目で白線の中に止められる？\n\n## おすすめポイント\n- ブラウザでそのまま遊べます\n- マウス / タッチで操作します\n\n## 操作方法\nマウス / タッチで操作します。\n\n## 制作者情報\n制作者：@ryma_jp",
+      "developer": "@ryma_jp",
+      "developer_x": "@ryma_jp",
+      "developer_website": "",
+      "official_url": "https://pullbackdays.rymajp.com/",
+      "x_url": "https://x.com/ryma_jp",
+      "x_post_url": "https://x.com/ryma_jp/status/2138262192495706335",
+      "thumbnail_url": "https://pullbackdays.rymajp.com/preview-ja.png",
+      "platform": [
+        "PC",
+        "スマートフォン"
+      ],
+      "player_count": "1人",
+      "price_type": "無料",
+      "language": [
+        "日本語"
+      ],
+      "controls": "マウス / タッチ",
+      "genre": "アクション",
+      "is_featured": false,
+      "is_new": true,
+      "published_at": "2026-12-31T00:00:00Z",
+      "related_games": []
+    },
+    {
+      "id": "441",
+      "title": "星に名前をつける",
+      "slug": "star-name",
+      "description": "10万個の星に、みんなで名前をつけよう。",
+      "detail_description": "星に名前をつけるは、10万個の星に、みんなで名前をつけよう。\n\n## ゲームの内容\n10万個の星に、みんなで名前をつけよう。\n\n## おすすめポイント\n- ブラウザでそのまま遊べます\n- マウス / タッチで操作します\n\n## 操作方法\nマウス / タッチで操作します。\n\n## 制作者情報\n制作者：@tennto_2525",
+      "developer": "@tennto_2525",
+      "developer_x": "@tennto_2525",
+      "developer_website": "",
+      "official_url": "https://star-name.pages.dev",
+      "x_url": "https://x.com/tennto_2525",
+      "x_post_url": "https://x.com/tennto_2525/status/2138234098019873109",
+      "thumbnail_url": "",
+      "platform": [
+        "PC",
+        "スマートフォン"
+      ],
+      "player_count": "1人",
+      "price_type": "無料",
+      "language": [
+        "日本語"
+      ],
+      "controls": "マウス / タッチ",
+      "genre": "その他",
+      "is_featured": false,
+      "is_new": true,
+      "published_at": "2026-12-31T00:00:00Z",
+      "related_games": []
+    },
+    {
+      "id": "442",
+      "title": "ツボ丸",
+      "slug": "tsubomaru",
+      "description": "桃太郎に村を滅ぼされた鬼の子を育てて、復讐するゲーム。スマホのブラウザで、無料、登録なし。",
+      "detail_description": "ツボ丸は、桃太郎に村を滅ぼされた鬼の子を育てて、復讐するゲーム。スマホのブラウザで、無料、登録なし。\n\n## ゲームの内容\n桃太郎に村を滅ぼされた鬼の子を育てて、復讐するゲーム。スマホのブラウザで、無料、登録なし。\n\n## おすすめポイント\n- ブラウザでそのまま遊べます\n- マウス / タッチで操作します\n\n## 操作方法\nマウス / タッチで操作します。\n\n## 制作者情報\n制作者：@BIEBIEGAMES",
+      "developer": "@BIEBIEGAMES",
+      "developer_x": "@BIEBIEGAMES",
+      "developer_website": "",
+      "official_url": "https://tsubomaru.bbgames.workers.dev/",
+      "x_url": "https://x.com/BIEBIEGAMES",
+      "x_post_url": "https://x.com/BIEBIEGAMES/status/2138438087374209183",
+      "thumbnail_url": "https://tsubomaru.bbgames.workers.dev/og.png",
+      "platform": [
+        "PC",
+        "スマートフォン"
+      ],
+      "player_count": "1人",
+      "price_type": "無料",
+      "language": [
+        "日本語"
+      ],
+      "controls": "マウス / タッチ",
+      "genre": "その他",
+      "is_featured": false,
+      "is_new": true,
+      "published_at": "2026-12-31T00:00:00Z",
+      "related_games": []
+    },
+    {
+      "id": "443",
+      "title": "バキベコ",
+      "slug": "bakibeko",
+      "description": "ラベルを剥がして、キャップを外して、潰して、捨てる。時間内に山をぜんぶ潰す3Dブラウザゲーム",
+      "detail_description": "バキベコは、ラベルを剥がして、キャップを外して、潰して、捨てる。時間内に山をぜんぶ潰す3Dブラウザゲーム。\n\n## ゲームの内容\nラベルを剥がして、キャップを外して、潰して、捨てる。時間内に山をぜんぶ潰す3Dブラウザゲーム。\n\n## おすすめポイント\n- ブラウザでそのまま遊べます\n- マウス / タッチで操作します\n\n## 操作方法\nマウス / タッチで操作します。\n\n## 制作者情報\n制作者：@syarihu",
+      "developer": "@syarihu",
+      "developer_x": "@syarihu",
+      "developer_website": "",
+      "official_url": "https://bakibeko.game.syarihu.dev/",
+      "x_url": "https://x.com/syarihu",
+      "x_post_url": "https://x.com/syarihu/status/2138446993827795397",
+      "thumbnail_url": "https://bakibeko.game.syarihu.dev/ogp.png",
+      "platform": [
+        "PC",
+        "スマートフォン"
+      ],
+      "player_count": "1人",
+      "price_type": "無料",
+      "language": [
+        "日本語"
+      ],
+      "controls": "マウス / タッチ",
+      "genre": "アクション",
+      "is_featured": false,
+      "is_new": true,
+      "published_at": "2026-12-31T00:00:00Z",
+      "related_games": []
+    },
+    {
+      "id": "444",
+      "title": "ラジエーター修理シミュ",
+      "slug": "radiator-shuri",
+      "description": "水漏れしたラジエーターを指で直す。水を抜き、水槽で泡を探し、はんだで穴をふさぎ、つぶれたフィンを起こす。空気を抜いたら峠で試運転。水温が低いほど腕がいい。車は全部で12台。",
+      "detail_description": "ラジエーター修理シミュは、水漏れしたラジエーターを指で直す。水を抜き、水槽で泡を探し、はんだで穴をふさぎ、つぶれたフィンを起こす。空気を抜いたら峠で試運転。水温が低いほど腕がいい。車は全部で12台。\n\n## ゲームの内容\n水漏れしたラジエーターを指で直す。水を抜き、水槽で泡を探し、はんだで穴をふさぎ、つぶれたフィンを起こす。空気を抜いたら峠で試運転。水温が低いほど腕がいい。車は全部で12台。\n\n## おすすめポイント\n- ブラウザでそのまま遊べます\n- マウス / タッチで操作します\n\n## 操作方法\nマウス / タッチで操作します。\n\n## 制作者情報\n制作者：@5gofun5",
+      "developer": "@5gofun5",
+      "developer_x": "@5gofun5",
+      "developer_website": "",
+      "official_url": "https://5fun.jp/g/radiator-shuri?src=x_body",
+      "x_url": "https://x.com/5gofun5",
+      "x_post_url": "https://x.com/5gofun5/status/2138447552408076740",
+      "thumbnail_url": "https://5fun.jp/games/radiator-shuri/v3/card.jpg",
+      "platform": [
+        "PC",
+        "スマートフォン"
+      ],
+      "player_count": "1人",
+      "price_type": "無料",
+      "language": [
+        "日本語"
+      ],
+      "controls": "マウス / タッチ",
+      "genre": "シミュレーション",
+      "is_featured": false,
+      "is_new": true,
+      "published_at": "2026-12-31T00:00:00Z",
+      "related_games": []
+    },
+    {
+      "id": "445",
+      "title": "年越しジャンプ",
+      "slug": "toshikoshi-jump",
+      "description": "0時ぴったりに一番高くジャンプするゲーム",
+      "detail_description": "年越しジャンプは、0時ぴったりに一番高くジャンプするゲーム。\n\n## ゲームの内容\n0時ぴったりに一番高くジャンプするゲーム。\n\n## おすすめポイント\n- ブラウザでそのまま遊べます\n- マウス / タッチで操作します\n\n## 操作方法\nマウス / タッチで操作します。\n\n## 制作者情報\n制作者：@ziver0",
+      "developer": "@ziver0",
+      "developer_x": "@ziver0",
+      "developer_website": "",
+      "official_url": "https://studioziver.com/embed/day-067/",
+      "x_url": "https://x.com/ziver0",
+      "x_post_url": "https://x.com/ziver0/status/2138424905574302070",
+      "thumbnail_url": "",
+      "platform": [
+        "PC",
+        "スマートフォン"
+      ],
+      "player_count": "1人",
+      "price_type": "無料",
+      "language": [
+        "日本語"
+      ],
+      "controls": "マウス / タッチ",
+      "genre": "アクション",
+      "is_featured": false,
+      "is_new": true,
+      "published_at": "2026-12-31T00:00:00Z",
+      "related_games": []
+    },
+    {
+      "id": "446",
+      "title": "ぴったり駐車チャレンジ",
+      "slug": "parking-challenge",
+      "description": "狭い枠へ精密に停める物理パーキング。全6ステージ、ぴったり度で採点。",
+      "detail_description": "ぴったり駐車チャレンジは、狭い枠へ精密に停める物理パーキング。全6ステージ、ぴったり度で採点。\n\n## ゲームの内容\n狭い枠へ精密に停める物理パーキング。全6ステージ、ぴったり度で採点。\n\n## おすすめポイント\n- ブラウザでそのまま遊べます\n- マウス / タッチで操作します\n\n## 操作方法\nマウス / タッチで操作します。\n\n## 制作者情報\n制作者：@ztk_t9n",
+      "developer": "@ztk_t9n",
+      "developer_x": "@ztk_t9n",
+      "developer_website": "",
+      "official_url": "https://games.ztk-t9n.com/games/0078-parking-challenge/",
+      "x_url": "https://x.com/ztk_t9n",
+      "x_post_url": "https://x.com/ztk_t9n/status/2138263904039915939",
+      "thumbnail_url": "https://games.ztk-t9n.com/games/0078-parking-challenge/thumb.png",
+      "platform": [
+        "PC",
+        "スマートフォン"
+      ],
+      "player_count": "1人",
+      "price_type": "無料",
+      "language": [
+        "日本語"
+      ],
+      "controls": "マウス / タッチ",
+      "genre": "アクション",
+      "is_featured": false,
+      "is_new": true,
+      "published_at": "2026-12-31T00:00:00Z",
+      "related_games": []
+    },
+    {
+      "id": "447",
+      "title": "よけろ！ぶつかりおじさん",
+      "slug": "butukari-ojisann",
+      "description": "駅、満員電車、お化け屋敷、宇宙ステーション…突っ込んでくるおじさんをかわして進め！ 全120ステージ、無料でそのまま遊べる。",
+      "detail_description": "よけろ！ぶつかりおじさんは、駅、満員電車、お化け屋敷、宇宙ステーション…突っ込んでくるおじさんをかわして進め！ 全120ステージ、無料でそのまま遊べる。\n\n## ゲームの内容\n駅、満員電車、お化け屋敷、宇宙ステーション…突っ込んでくるおじさんをかわして進め！ 全120ステージ、無料でそのまま遊べる。\n\n## おすすめポイント\n- ブラウザでそのまま遊べます\n- マウス / タッチで操作します\n\n## 操作方法\nマウス / タッチで操作します。\n\n## 制作者情報\n制作者：@yokoyok12313097",
+      "developer": "@yokoyok12313097",
+      "developer_x": "@yokoyok12313097",
+      "developer_website": "",
+      "official_url": "https://butukarioji.turupurun.com/?s=x",
+      "x_url": "https://x.com/yokoyok12313097",
+      "x_post_url": "https://x.com/yokoyok12313097/status/2138440500797677608",
+      "thumbnail_url": "https://butukarioji.turupurun.com/img/ogp-v2.png",
+      "platform": [
+        "PC",
+        "スマートフォン"
+      ],
+      "player_count": "1人",
+      "price_type": "無料",
+      "language": [
+        "日本語"
+      ],
+      "controls": "マウス / タッチ",
+      "genre": "アクション",
+      "is_featured": false,
+      "is_new": true,
+      "published_at": "2026-12-31T00:00:00Z",
+      "related_games": []
+    },
+    {
+      "id": "448",
+      "title": "ハネ・ウチカエシーノ",
+      "slug": "hane-uchikaeno",
+      "description": "輪が重なった瞬間にタップで打ち返す45秒の羽根つきゲーム。ぴったりならスマッシュ！相手の顔に墨の落書きがどんどん増えていく。12回決めると金の羽根ラッシュで打ち返し放題。のがしても続けられる。何回打ち返せる？",
+      "detail_description": "ハネ・ウチカエシーノは、輪が重なった瞬間にタップで打ち返す45秒の羽根つきゲーム。ぴったりならスマッシュ！相手の顔に墨の落書きがどんどん増えていく。12回決めると金の羽根ラッシュで打ち返し放題。のがしても続けられる。何回打ち返せる？\n\n## ゲームの内容\n輪が重なった瞬間にタップで打ち返す45秒の羽根つきゲーム。ぴったりならスマッシュ！相手の顔に墨の落書きがどんどん増えていく。12回決めると金の羽根ラッシュで打ち返し放題。のがしても続けられる。何回打ち返せる？\n\n## おすすめポイント\n- ブラウザでそのまま遊べます\n- マウス / タッチで操作します\n\n## 操作方法\nマウス / タッチで操作します。\n\n## 制作者情報\n制作者：@MaedaAnohito",
+      "developer": "@MaedaAnohito",
+      "developer_x": "@MaedaAnohito",
+      "developer_website": "",
+      "official_url": "https://anohitogames.pages.dev/hane-uchikaeno/",
+      "x_url": "https://x.com/MaedaAnohito",
+      "x_post_url": "https://x.com/MaedaAnohito/status/2138138510628725025",
+      "thumbnail_url": "https://anohitogames.pages.dev/hane-uchikaeshino/ogp.png?v=3",
+      "platform": [
+        "PC",
+        "スマートフォン"
+      ],
+      "player_count": "1人",
+      "price_type": "無料",
+      "language": [
+        "日本語"
+      ],
+      "controls": "マウス / タッチ",
+      "genre": "アクション",
+      "is_featured": false,
+      "is_new": true,
+      "published_at": "2026-12-31T00:00:00Z",
+      "related_games": []
+    },
+    {
+      "id": "449",
+      "title": "本棚お片付け",
+      "slug": "manga-shelf-sort",
+      "description": "六畳の部屋に散らばった漫画50冊。表紙と巻数を頼りに、本棚の空きを探して片付けよう。",
+      "detail_description": "本棚お片付けは、六畳の部屋に散らばった漫画50冊。表紙と巻数を頼りに、本棚の空きを探して片付けよう。\n\n## ゲームの内容\n六畳の部屋に散らばった漫画50冊。表紙と巻数を頼りに、本棚の空きを探して片付けよう。\n\n## おすすめポイント\n- ブラウザでそのまま遊べます\n- マウス / タッチで操作します\n\n## 操作方法\nマウス / タッチで操作します。\n\n## 制作者情報\n制作者：@mayonaka_damari",
+      "developer": "@mayonaka_damari",
+      "developer_x": "@mayonaka_damari",
+      "developer_website": "",
+      "official_url": "https://mayonakadamari.com/games/manga-shelf-sort/",
+      "x_url": "https://x.com/mayonaka_damari",
+      "x_post_url": "https://x.com/mayonaka_damari/status/2138160659951145389",
+      "thumbnail_url": "",
+      "platform": [
+        "PC",
+        "スマートフォン"
+      ],
+      "player_count": "1人",
+      "price_type": "無料",
+      "language": [
+        "日本語"
+      ],
+      "controls": "マウス / タッチ",
+      "genre": "パズル",
+      "is_featured": false,
+      "is_new": true,
+      "published_at": "2026-12-31T00:00:00Z",
+      "related_games": []
+    },
+    {
+      "id": "450",
+      "title": "どの列が早い？",
+      "slug": "dono-retsu",
+      "description": "レジは3つ。並んでいる人の数、かごの量、手もとのしぐさ、レジの人の手の速さを8秒見て、いちばん早く進みそうな列に並びます。4回並ぶと、損した時間がレシートになって出ます。約1分・無料・スマホのブラウザで遊べます。",
+      "detail_description": "どの列が早い？は、レジは3つ。並んでいる人の数、かごの量、手もとのしぐさ、レジの人の手の速さを8秒見て、いちばん早く進みそうな列に並びます。4回並ぶと、損した時間がレシートになって出ます。約1分・無料・スマホのブラウザで遊べます。\n\n## ゲームの内容\nレジは3つ。並んでいる人の数、かごの量、手もとのしぐさ、レジの人の手の速さを8秒見て、いちばん早く進みそうな列に並びます。4回並ぶと、損した時間がレシートになって出ます。約1分・無料・スマホのブラウザで遊べます。\n\n## おすすめポイント\n- ブラウザでそのまま遊べます\n- マウス / タッチで操作します\n\n## 操作方法\nマウス / タッチで操作します。\n\n## 制作者情報\n制作者：@kukuru_fire",
+      "developer": "@kukuru_fire",
+      "developer_x": "@kukuru_fire",
+      "developer_website": "",
+      "official_url": "https://kukuru.tokyo/games/dono-retsu/?from=x",
+      "x_url": "https://x.com/kukuru_fire",
+      "x_post_url": "https://x.com/kukuru_fire/status/2138058212129787983",
+      "thumbnail_url": "https://kukuru.tokyo/games/dono-retsu/ogp.png",
+      "platform": [
+        "PC",
+        "スマートフォン"
+      ],
+      "player_count": "1人",
+      "price_type": "無料",
+      "language": [
+        "日本語"
+      ],
+      "controls": "マウス / タッチ",
+      "genre": "その他",
+      "is_featured": false,
+      "is_new": true,
+      "published_at": "2026-12-31T00:00:00Z",
+      "related_games": []
+    },
+    {
+      "id": "451",
+      "title": "料理人スロット",
+      "slug": "chef-slot",
+      "description": "修業から名店まで20年を回す料理人スロット。最終年収はどこまで伸びる？",
+      "detail_description": "料理人スロットは、修業から名店まで20年を回す料理人スロット。最終年収はどこまで伸びる？\n\n## ゲームの内容\n修業から名店まで20年を回す料理人スロット。最終年収はどこまで伸びる？\n\n## おすすめポイント\n- ブラウザでそのまま遊べます\n- マウス / タッチで操作します\n\n## 操作方法\nマウス / タッチで操作します。\n\n## 制作者情報\n制作者：@ztk_t9n",
+      "developer": "@ztk_t9n",
+      "developer_x": "@ztk_t9n",
+      "developer_website": "",
+      "official_url": "https://games.ztk-t9n.com/games/0069-chef-slot/",
+      "x_url": "https://x.com/ztk_t9n",
+      "x_post_url": "https://x.com/ztk_t9n/status/2138047560476413976",
+      "thumbnail_url": "https://games.ztk-t9n.com/games/0069-chef-slot/thumb.png",
+      "platform": [
+        "PC",
+        "スマートフォン"
+      ],
+      "player_count": "1人",
+      "price_type": "無料",
+      "language": [
+        "日本語"
+      ],
+      "controls": "マウス / タッチ",
+      "genre": "シミュレーション",
+      "is_featured": false,
+      "is_new": true,
+      "published_at": "2026-12-31T00:00:00Z",
+      "related_games": []
+    },
+    {
+      "id": "452",
+      "title": "人類 vs スゴイカタイアイス",
+      "slug": "sugoikataiice",
+      "description": "スプーンが刺さらないほどカタイアイスに、人類が挑む。こすってしならせ、指を離せば、ごっそり取れる。しならせすぎると、くにゃっ。ノミ、工事用ドリル、巨大スプーンと、道具はどんどん大げさに。食べごろまで40秒。",
+      "detail_description": "人類 vs スゴイカタイアイスは、スプーンが刺さらないほどカタイアイスに、人類が挑む。こすってしならせ、指を離せば、ごっそり取れる。しならせすぎると、くにゃっ。ノミ、工事用ドリル、巨大スプーンと、道具はどんどん大げさに。食べごろまで40秒。\n\n## ゲームの内容\nスプーンが刺さらないほどカタイアイスに、人類が挑む。こすってしならせ、指を離せば、ごっそり取れる。しならせすぎると、くにゃっ。ノミ、工事用ドリル、巨大スプーンと、道具はどんどん大げさに。食べごろまで40秒。\n\n## おすすめポイント\n- ブラウザでそのまま遊べます\n- マウス / タッチで操作します\n\n## 操作方法\nマウス / タッチで操作します。\n\n## 制作者情報\n制作者：@TarrCake",
+      "developer": "@TarrCake",
+      "developer_x": "@TarrCake",
+      "developer_website": "",
+      "official_url": "https://games.chemicalpudding.com/games/sugoikataiice/",
+      "x_url": "https://x.com/TarrCake",
+      "x_post_url": "https://x.com/TarrCake/status/2138229016536686775",
+      "thumbnail_url": "https://games.chemicalpudding.com/games/sugoikataiice/cover.png",
+      "platform": [
+        "PC",
+        "スマートフォン"
+      ],
+      "player_count": "1人",
+      "price_type": "無料",
+      "language": [
+        "日本語"
+      ],
+      "controls": "マウス / タッチ",
+      "genre": "アクション",
+      "is_featured": false,
+      "is_new": true,
+      "published_at": "2026-12-31T00:00:00Z",
+      "related_games": []
+    },
+    {
+      "id": "453",
+      "title": "遅刻しそうで走っていたら、町中の柴犬がついてくるゲーム",
+      "slug": "chikoku-shiba",
+      "description": "こっちは必死なのに、犬は全員、遊びだと思っている。",
+      "detail_description": "遅刻しそうで走っていたら、町中の柴犬がついてくるゲームは、こっちは必死なのに、犬は全員、遊びだと思っている。\n\n## ゲームの内容\nこっちは必死なのに、犬は全員、遊びだと思っている。\n\n## おすすめポイント\n- ブラウザでそのまま遊べます\n- マウス / タッチで操作します\n\n## 操作方法\nマウス / タッチで操作します。\n\n## 制作者情報\n制作者：@yct3zx",
+      "developer": "@yct3zx",
+      "developer_x": "@yct3zx",
+      "developer_website": "",
+      "official_url": "https://tapitta.com/chikoku-shiba/",
+      "x_url": "https://x.com/yct3zx",
+      "x_post_url": "https://x.com/yct3zx/status/2138211925255422012",
+      "thumbnail_url": "https://tapitta.com/chikoku-shiba/play.png",
+      "platform": [
+        "PC",
+        "スマートフォン"
+      ],
+      "player_count": "1人",
+      "price_type": "無料",
+      "language": [
+        "日本語"
+      ],
+      "controls": "マウス / タッチ",
+      "genre": "アクション",
+      "is_featured": false,
+      "is_new": true,
+      "published_at": "2026-12-31T00:00:00Z",
+      "related_games": []
+    },
+    {
+      "id": "454",
+      "title": "4D Minesweeper",
+      "slug": "minesweeper-4d",
+      "description": "Play Minesweeper in four dimensions. Choose 81 or 256 cells, rotate the board and highlight neighboring cells. Solve every puzzle without guessing.。",
+      "detail_description": "4D Minesweeperは、Play Minesweeper in four dimensions. Choose 81 or 256 cells, rotate the board and highlight neighboring cells. Solve every puzzle without guessing.。\n\n## ゲームの内容\nPlay Minesweeper in four dimensions. Choose 81 or 256 cells, rotate the board and highlight neighboring cells. Solve every puzzle without guessing.。\n\n## おすすめポイント\n- ブラウザでそのまま遊べます\n- マウス / タッチで操作します\n\n## 操作方法\nマウス / タッチで操作します。\n\n## 制作者情報\n制作者：@zubububu",
+      "developer": "@zubububu",
+      "developer_x": "@zubububu",
+      "developer_website": "",
+      "official_url": "https://minesweeper-4d.pages.dev/",
+      "x_url": "https://x.com/zubububu",
+      "x_post_url": "https://x.com/zubububu/status/2138253940085174303",
+      "thumbnail_url": "https://minesweeper-4d.pages.dev/4d-minesweeper.png",
+      "platform": [
+        "PC",
+        "スマートフォン"
+      ],
+      "player_count": "1人",
+      "price_type": "無料",
+      "language": [
+        "英語"
+      ],
+      "controls": "マウス / タッチ",
+      "genre": "パズル",
+      "is_featured": false,
+      "is_new": true,
+      "published_at": "2026-12-31T00:00:00Z",
+      "related_games": []
+    },
+    {
+      "id": "455",
+      "title": "ビリビリ。",
+      "slug": "biribiri",
+      "description": "しびれた足で、焼香へ向かうゲーム",
+      "detail_description": "ビリビリ。は、しびれた足で、焼香へ向かうゲーム。\n\n## ゲームの内容\nしびれた足で、焼香へ向かうゲーム。\n\n## おすすめポイント\n- ブラウザでそのまま遊べます\n- マウス / タッチで操作します\n\n## 操作方法\nマウス / タッチで操作します。\n\n## 制作者情報\n制作者：hitorikoubou",
+      "developer": "hitorikoubou",
+      "developer_x": "",
+      "developer_website": "",
+      "official_url": "https://biri.hitorikoubou.com/",
+      "x_url": "",
+      "x_post_url": "",
+      "thumbnail_url": "https://biri.hitorikoubou.com/og.jpg",
+      "platform": [
+        "PC",
+        "スマートフォン"
+      ],
+      "player_count": "1人",
+      "price_type": "無料",
+      "language": [
+        "日本語"
+      ],
+      "controls": "マウス / タッチ",
+      "genre": "その他",
+      "is_featured": false,
+      "is_new": true,
+      "published_at": "2026-12-31T00:00:00Z",
+      "related_games": [],
+      "youtube_shorts": [
+        "Ey5PDvqxsZc"
       ]
     }
   ],
