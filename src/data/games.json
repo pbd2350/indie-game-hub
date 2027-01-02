@@ -6173,14 +6173,14 @@
       "title": "いまいる場所、当てます",
       "slug": "ima-iru-basho-atemasu",
       "description": "「はい」「いいえ」の質問に答えて、今いる場所を当ててもらうゲーム。位置情報は使わない",
-      "detail_description": "",
+      "detail_description": "質問に「はい」「いいえ」で答えるだけで、いまいる場所を当てるゲームです。位置情報は使いません。\n\n## ゲームの内容\n「靴をはいていますか」などの質問に答えていくたびに候補の場所が絞り込まれ、現在地が当てられます。\n\n## 操作方法\n「はい」「いいえ」「わからない」ボタンで質問に答えます。\n\n## 制作者情報\n制作者：FRONTIER GAMES（@frontiergamesjp）",
       "developer": "FRONTIER GAMES（@frontiergamesjp）",
       "developer_x": "@frontiergamesjp",
       "developer_website": "",
       "official_url": "https://frontiergames.jp/games/imadoko/",
       "x_url": "https://x.com/frontiergamesjp",
       "x_post_url": null,
-      "thumbnail_url": "https://frontiergames.jp/games/imadoko/images/ogp.jpg?v=2",
+      "thumbnail_url": "/games/ima-iru-basho-atemasu.jpg",
       "platform": [
         "PC",
         "スマートフォン"
@@ -6190,13 +6190,16 @@
       "language": [
         "日本語"
       ],
-      "controls": "マウス / タッチ",
+      "controls": "はい / いいえボタン",
       "genre": "謎解き",
       "is_featured": false,
       "is_new": true,
       "published_at": "2026-12-19T00:00:00Z",
       "related_games": [],
-      "play_time": "約2分"
+      "play_time": "約2分",
+      "youtube_shorts": [
+        "KAW31vXu8u8"
+      ]
     },
     {
       "id": "208",
@@ -11704,7 +11707,7 @@
       "title": "下り専用",
       "slug": "kudarisenyo",
       "description": "扉の向こうは人ですか。乗せるか閉めるか、ボタンひとつで全99階を下るエレベーターのホラーゲーム",
-      "detail_description": "下り専用は、扉の向こうは人ですか。乗せるか閉めるか、ボタンひとつで全99階を下るエレベーターのホラーゲーム\n\n## ゲームの内容\n扉の向こうは人ですか。乗せるか閉めるか、ボタンひとつで全99階を下るエレベーターのホラーゲーム\n\n## おすすめポイント\n- ブラウザでそのまま遊べます\n- マウス / タッチで操作します\n\n## 操作方法\nマウス / タッチで操作します。\n\n## 制作者情報\n制作者：@daiman3sei",
+      "detail_description": "下り専用は、扉の向こうは人ですか。乗せるか閉めるか、ボタンひとつで全99階を下るエレベーターのホラーゲーム\n\n## ゲームの内容\n扉の向こうは人ですか。乗せるか閉めるか、ボタンひとつで全99階を下るエレベーターのホラーゲーム\n\n## おすすめポイント\n- ブラウザでそのまま遊べます\n- マウス / タッチで操作します\n\n## 操作方法\nボタンひとつで、エレベーターに乗せるか閉めるかを選びます。\n\n## 制作者情報\n制作者：@daiman3sei",
       "developer": "@daiman3sei",
       "developer_x": "@daiman3sei",
       "developer_website": "",
@@ -11721,7 +11724,7 @@
       "language": [
         "日本語"
       ],
-      "controls": "マウス / タッチ",
+      "controls": "1ボタン（マウス / タッチ）",
       "genre": "ホラー",
       "is_featured": false,
       "is_new": true,
@@ -14333,6 +14336,354 @@
       "youtube_shorts": [
         "6gi3c92hHX0"
       ]
+    },
+    {
+      "id": "484",
+      "title": "空き缶クラッシュ！",
+      "slug": "can-crush",
+      "description": "2タップで空き缶をつぶせ！ 狙いと力を合わせて、ぺしゃんこ率100％に挑戦。",
+      "detail_description": "空き缶クラッシュ！は、2タップで空き缶をつぶせ！ 狙いと力を合わせて、ぺしゃんこ率100％に挑戦。\n\n## ゲームの内容\n2タップで空き缶をつぶせ！ 狙いと力を合わせて、ぺしゃんこ率100％に挑戦。\n\n## おすすめポイント\n- ブラウザでそのまま遊べます\n- マウス / タッチで操作します\n\n## 操作方法\nマウス / タッチで操作します。\n\n## 制作者情報\n制作者：@dadadadangames",
+      "developer": "@dadadadangames",
+      "developer_x": "@dadadadangames",
+      "developer_website": "",
+      "official_url": "https://cancrush.dadadadangames.com/",
+      "x_url": "https://x.com/dadadadangames",
+      "x_post_url": "https://x.com/dadadadangames/status/2138816428484767872",
+      "thumbnail_url": "https://cancrush.dadadadangames.com/ogp.jpg",
+      "platform": [
+        "PC",
+        "スマートフォン"
+      ],
+      "player_count": "1人",
+      "price_type": "無料",
+      "language": [
+        "日本語"
+      ],
+      "controls": "マウス / タッチ",
+      "genre": "アクション",
+      "is_featured": false,
+      "is_new": true,
+      "published_at": "2027-01-02T00:00:00Z",
+      "related_games": []
+    },
+    {
+      "id": "485",
+      "title": "お賽銭。",
+      "slug": "osaisen-yohaku",
+      "description": "人が多すぎて、賽銭箱に近づけません。ここから投げてください。",
+      "detail_description": "お賽銭。は、人が多すぎて、賽銭箱に近づけません。ここから投げてください。\n\n## ゲームの内容\n人が多すぎて、賽銭箱に近づけません。ここから投げてください。\n\n## おすすめポイント\n- ブラウザでそのまま遊べます\n- マウス / タッチで操作します\n\n## 操作方法\nマウス / タッチで操作します。\n\n## 制作者情報\n制作者：@yohaku_muda",
+      "developer": "@yohaku_muda",
+      "developer_x": "@yohaku_muda",
+      "developer_website": "",
+      "official_url": "https://mudafun.com/osaisen/",
+      "x_url": "https://x.com/yohaku_muda",
+      "x_post_url": "https://x.com/yohaku_muda/status/2138846354944454796",
+      "thumbnail_url": "https://mudafun.com/osaisen/ogp.jpg",
+      "platform": [
+        "PC",
+        "スマートフォン"
+      ],
+      "player_count": "1人",
+      "price_type": "無料",
+      "language": [
+        "日本語"
+      ],
+      "controls": "マウス / タッチ",
+      "genre": "アクション",
+      "is_featured": false,
+      "is_new": true,
+      "published_at": "2027-01-02T00:00:00Z",
+      "related_games": []
+    },
+    {
+      "id": "486",
+      "title": "ラテアート日和",
+      "slug": "latte-pour",
+      "description": "ひとすじのミルクで、どんな絵を描こう？",
+      "detail_description": "ラテアート日和は、ひとすじのミルクで、どんな絵を描こう？\n\n## ゲームの内容\nひとすじのミルクで、どんな絵を描こう？\n\n## おすすめポイント\n- ブラウザでそのまま遊べます\n- マウス / タッチで操作します\n\n## 操作方法\nマウス / タッチで操作します。\n\n## 制作者情報\n制作者：@minigemu",
+      "developer": "@minigemu",
+      "developer_x": "@minigemu",
+      "developer_website": "",
+      "official_url": "https://minigemu.com/play/latte-pour",
+      "x_url": "https://x.com/minigemu",
+      "x_post_url": "https://x.com/minigemu/status/2138824303940702546",
+      "thumbnail_url": "https://minigemu.com/media/latte-pour/og-1798772259067.webp",
+      "platform": [
+        "PC",
+        "スマートフォン"
+      ],
+      "player_count": "1人",
+      "price_type": "無料",
+      "language": [
+        "日本語"
+      ],
+      "controls": "マウス / タッチ",
+      "genre": "シミュレーション",
+      "is_featured": false,
+      "is_new": true,
+      "published_at": "2027-01-02T00:00:00Z",
+      "related_games": []
+    },
+    {
+      "id": "487",
+      "title": "フルーツケーキ",
+      "slug": "fruit-cake",
+      "description": "ケーキはずっと回っていて、見えるのは手前だけです。タップでいちごを置き、20個を均等に一周させてください。",
+      "detail_description": "フルーツケーキは、ケーキはずっと回っていて、見えるのは手前だけです。タップでいちごを置き、20個を均等に一周させてください。\n\n## ゲームの内容\nケーキはずっと回っていて、見えるのは手前だけです。タップでいちごを置き、20個を均等に一周させてください。\n\n## おすすめポイント\n- ブラウザでそのまま遊べます\n- マウス / タッチで操作します\n\n## 操作方法\nマウス / タッチで操作します。\n\n## 制作者情報\n制作者：@akebbeab",
+      "developer": "@akebbeab",
+      "developer_x": "@akebbeab",
+      "developer_website": "",
+      "official_url": "https://kinopistudio.com/play/fruit-cake/?lang=ja",
+      "x_url": "https://x.com/akebbeab",
+      "x_post_url": "https://x.com/akebbeab/status/2138994763856859294",
+      "thumbnail_url": "https://kinopistudio.com/fruit-cake-cover.webp",
+      "platform": [
+        "PC",
+        "スマートフォン"
+      ],
+      "player_count": "1人",
+      "price_type": "無料",
+      "language": [
+        "日本語"
+      ],
+      "controls": "マウス / タッチ",
+      "genre": "パズル",
+      "is_featured": false,
+      "is_new": true,
+      "published_at": "2027-01-02T00:00:00Z",
+      "related_games": []
+    },
+    {
+      "id": "488",
+      "title": "やらかしラテ",
+      "slug": "oops-latte",
+      "description": "やらかしラテ（Oops Latte）は登録不要の無料3Dラテアートゲーム。4つの道具で全16種に挑戦、崩れてもお客さんが42種の形に見立ててくれます。",
+      "detail_description": "やらかしラテは、やらかしラテ（Oops Latte）は登録不要の無料3Dラテアートゲーム。4つの道具で全16種に挑戦、崩れてもお客さんが42種の形に見立ててくれます。\n\n## ゲームの内容\nやらかしラテ（Oops Latte）は登録不要の無料3Dラテアートゲーム。4つの道具で全16種に挑戦、崩れてもお客さんが42種の形に見立ててくれます。\n\n## おすすめポイント\n- ブラウザでそのまま遊べます\n- マウス / タッチで操作します\n\n## 操作方法\nマウス / タッチで操作します。\n\n## 制作者情報\n制作者：@nyanparlor_dev",
+      "developer": "@nyanparlor_dev",
+      "developer_x": "@nyanparlor_dev",
+      "developer_website": "",
+      "official_url": "https://funigames.com/oops-latte",
+      "x_url": "https://x.com/nyanparlor_dev",
+      "x_post_url": "https://x.com/nyanparlor_dev/status/2138887979414560987",
+      "thumbnail_url": "https://funigames.com/assets/og-oops-latte-655e21c090.jpg",
+      "platform": [
+        "PC",
+        "スマートフォン"
+      ],
+      "player_count": "1人",
+      "price_type": "無料",
+      "language": [
+        "日本語"
+      ],
+      "controls": "マウス / タッチ",
+      "genre": "シミュレーション",
+      "is_featured": false,
+      "is_new": true,
+      "published_at": "2027-01-02T00:00:00Z",
+      "related_games": []
+    },
+    {
+      "id": "489",
+      "title": "ゴーストボクサーズ",
+      "slug": "ghost-boxers",
+      "description": "幽霊が怖すぎるので、ジムで鍛えて、心霊スポットへ殴りに行く。無料・インストールなし。",
+      "detail_description": "ゴーストボクサーズは、幽霊が怖すぎるので、ジムで鍛えて、心霊スポットへ殴りに行く。無料・インストールなし。\n\n## ゲームの内容\n幽霊が怖すぎるので、ジムで鍛えて、心霊スポットへ殴りに行く。無料・インストールなし。\n\n## おすすめポイント\n- ブラウザでそのまま遊べます\n- マウス / タッチで操作します\n\n## 操作方法\nマウス / タッチで操作します。\n\n## 制作者情報\n制作者：@mogumogu_20",
+      "developer": "@mogumogu_20",
+      "developer_x": "@mogumogu_20",
+      "developer_website": "",
+      "official_url": "https://play.solo-made.com/ghost-boxers/",
+      "x_url": "https://x.com/mogumogu_20",
+      "x_post_url": "https://x.com/mogumogu_20/status/2138918010530447505",
+      "thumbnail_url": "https://play.solo-made.com/ghost-boxers/og/000.jpg",
+      "platform": [
+        "PC",
+        "スマートフォン"
+      ],
+      "player_count": "1人",
+      "price_type": "無料",
+      "language": [
+        "日本語"
+      ],
+      "controls": "マウス / タッチ",
+      "genre": "アクション",
+      "is_featured": false,
+      "is_new": true,
+      "published_at": "2027-01-02T00:00:00Z",
+      "related_games": []
+    },
+    {
+      "id": "490",
+      "title": "門松斬り",
+      "slug": "kadomatsu-giri",
+      "description": "落ちてくる竹3本を斬って、門松をつくるお正月のゲーム。スマホでもPCでもすぐ遊べます。",
+      "detail_description": "門松斬りは、落ちてくる竹3本を斬って、門松をつくるお正月のゲーム。スマホでもPCでもすぐ遊べます。\n\n## ゲームの内容\n落ちてくる竹3本を斬って、門松をつくるお正月のゲーム。スマホでもPCでもすぐ遊べます。\n\n## おすすめポイント\n- ブラウザでそのまま遊べます\n- マウス / タッチで操作します\n\n## 操作方法\nマウス / タッチで操作します。\n\n## 制作者情報\n制作者：@enzi__nia",
+      "developer": "@enzi__nia",
+      "developer_x": "@enzi__nia",
+      "developer_website": "",
+      "official_url": "https://enzi-nia.github.io/kadomatsu/",
+      "x_url": "https://x.com/enzi__nia",
+      "x_post_url": "https://x.com/enzi__nia/status/2138832618934210759",
+      "thumbnail_url": "https://enzi-nia.github.io/kadomatsu/thumb.jpg",
+      "platform": [
+        "PC",
+        "スマートフォン"
+      ],
+      "player_count": "1人",
+      "price_type": "無料",
+      "language": [
+        "日本語"
+      ],
+      "controls": "マウス / タッチ",
+      "genre": "アクション",
+      "is_featured": false,
+      "is_new": true,
+      "published_at": "2027-01-02T00:00:00Z",
+      "related_games": []
+    },
+    {
+      "id": "491",
+      "title": "あなたの地雷はどれくらいめずらしい？",
+      "slug": "jirai-check",
+      "description": "イヤなものを2つ選んでみんなと比べよう！",
+      "detail_description": "あなたの地雷はどれくらいめずらしい？は、イヤなものを2つ選んでみんなと比べよう！\n\n## ゲームの内容\nイヤなものを2つ選んでみんなと比べよう！\n\n## おすすめポイント\n- ブラウザでそのまま遊べます\n- マウス / タッチで操作します\n\n## 操作方法\nマウス / タッチで操作します。\n\n## 制作者情報\n制作者：@yomizuregames",
+      "developer": "@yomizuregames",
+      "developer_x": "@yomizuregames",
+      "developer_website": "",
+      "official_url": "https://jirai-check.wordgames.workers.dev/?q=5&s=1.4.13#p",
+      "x_url": "https://x.com/yomizuregames",
+      "x_post_url": "https://x.com/yomizuregames/status/2138954743003418749",
+      "thumbnail_url": "https://jirai-check.wordgames.workers.dev/card.png",
+      "platform": [
+        "PC",
+        "スマートフォン"
+      ],
+      "player_count": "1人",
+      "price_type": "無料",
+      "language": [
+        "日本語"
+      ],
+      "controls": "マウス / タッチ",
+      "genre": "謎解き",
+      "is_featured": false,
+      "is_new": true,
+      "published_at": "2027-01-02T00:00:00Z",
+      "related_games": []
+    },
+    {
+      "id": "492",
+      "title": "あちらのお客様からです",
+      "slug": "achira-no-okyaku",
+      "description": "バーのカウンターをすべる一品を、お客さんの目の前ギリギリで止めろ!無料・登録なし。",
+      "detail_description": "あちらのお客様からですは、バーのカウンターをすべる一品を、お客さんの目の前ギリギリで止めろ!無料・登録なし。\n\n## ゲームの内容\nバーのカウンターをすべる一品を、お客さんの目の前ギリギリで止めろ!無料・登録なし。\n\n## おすすめポイント\n- ブラウザでそのまま遊べます\n- マウス / タッチで操作します\n\n## 操作方法\nマウス / タッチで操作します。\n\n## 制作者情報\n制作者：@gametsukuri",
+      "developer": "@gametsukuri",
+      "developer_x": "@gametsukuri",
+      "developer_website": "",
+      "official_url": "https://game.shirogetsu.workers.dev/games/achira/",
+      "x_url": "https://x.com/gametsukuri",
+      "x_post_url": "https://x.com/gametsukuri/status/2138986031873720329",
+      "thumbnail_url": "https://game.shirogetsu.workers.dev/games/achira/og.jpg",
+      "platform": [
+        "PC",
+        "スマートフォン"
+      ],
+      "player_count": "1人",
+      "price_type": "無料",
+      "language": [
+        "日本語"
+      ],
+      "controls": "マウス / タッチ",
+      "genre": "アクション",
+      "is_featured": false,
+      "is_new": true,
+      "published_at": "2027-01-02T00:00:00Z",
+      "related_games": []
+    },
+    {
+      "id": "493",
+      "title": "自力おみくじ",
+      "slug": "jiriki-omikuji",
+      "description": "出るまで引けるおみくじ。超大吉は1500本に1本。待てない人は、力ずくで。",
+      "detail_description": "自力おみくじは、出るまで引けるおみくじ。超大吉は1500本に1本。待てない人は、力ずくで。\n\n## ゲームの内容\n出るまで引けるおみくじ。超大吉は1500本に1本。待てない人は、力ずくで。\n\n## おすすめポイント\n- ブラウザでそのまま遊べます\n- マウス / タッチで操作します\n\n## 操作方法\nマウス / タッチで操作します。\n\n## 制作者情報\n制作者：@harisen_dev",
+      "developer": "@harisen_dev",
+      "developer_x": "@harisen_dev",
+      "developer_website": "",
+      "official_url": "https://apps.suttosite.com/kuji/",
+      "x_url": "https://x.com/harisen_dev",
+      "x_post_url": "https://x.com/harisen_dev/status/2138940106732085374",
+      "thumbnail_url": "https://apps.suttosite.com/kuji/og.jpg",
+      "platform": [
+        "PC",
+        "スマートフォン"
+      ],
+      "player_count": "1人",
+      "price_type": "無料",
+      "language": [
+        "日本語"
+      ],
+      "controls": "マウス / タッチ",
+      "genre": "謎解き",
+      "is_featured": false,
+      "is_new": true,
+      "published_at": "2027-01-02T00:00:00Z",
+      "related_games": []
+    },
+    {
+      "id": "494",
+      "title": "馬と鹿。",
+      "slug": "umashika",
+      "description": "馬か、鹿か、馬鹿か。",
+      "detail_description": "馬と鹿。は、馬か、鹿か、馬鹿か。\n\n## ゲームの内容\n馬か、鹿か、馬鹿か。\n\n## おすすめポイント\n- ブラウザでそのまま遊べます\n- マウス / タッチで操作します\n\n## 操作方法\nマウス / タッチで操作します。\n\n## 制作者情報\n制作者：@yohaku_muda",
+      "developer": "@yohaku_muda",
+      "developer_x": "@yohaku_muda",
+      "developer_website": "",
+      "official_url": "https://mudafun.com/umashika/",
+      "x_url": "https://x.com/yohaku_muda",
+      "x_post_url": "https://x.com/yohaku_muda/status/2138993425051771300",
+      "thumbnail_url": "https://mudafun.com/umashika/ogp.jpg",
+      "platform": [
+        "PC",
+        "スマートフォン"
+      ],
+      "player_count": "1人",
+      "price_type": "無料",
+      "language": [
+        "日本語"
+      ],
+      "controls": "マウス / タッチ",
+      "genre": "パズル",
+      "is_featured": false,
+      "is_new": true,
+      "published_at": "2027-01-02T00:00:00Z",
+      "related_games": []
+    },
+    {
+      "id": "495",
+      "title": "ねこ路地",
+      "slug": "neko-roji",
+      "description": "猫になって夕方の路地をのんびりおさんぽ。無料で遊べるブラウザゲーム。",
+      "detail_description": "ねこ路地は、猫になって夕方の路地をのんびりおさんぽ。無料で遊べるブラウザゲーム。\n\n## ゲームの内容\n猫になって夕方の路地をのんびりおさんぽ。無料で遊べるブラウザゲーム。\n\n## おすすめポイント\n- ブラウザでそのまま遊べます\n- マウス / タッチで操作します\n\n## 操作方法\nマウス / タッチで操作します。\n\n## 制作者情報\n制作者：@yase_game",
+      "developer": "@yase_game",
+      "developer_x": "@yase_game",
+      "developer_website": "",
+      "official_url": "https://neko-roji.pages.dev",
+      "x_url": "https://x.com/yase_game",
+      "x_post_url": "https://x.com/yase_game/status/2138977617999286531",
+      "thumbnail_url": "https://neko-roji.pages.dev/ogp.jpg",
+      "platform": [
+        "PC",
+        "スマートフォン"
+      ],
+      "player_count": "1人",
+      "price_type": "無料",
+      "language": [
+        "日本語"
+      ],
+      "controls": "マウス / タッチ",
+      "genre": "その他",
+      "is_featured": false,
+      "is_new": true,
+      "published_at": "2027-01-02T00:00:00Z",
+      "related_games": []
     }
   ],
   "genres": [
